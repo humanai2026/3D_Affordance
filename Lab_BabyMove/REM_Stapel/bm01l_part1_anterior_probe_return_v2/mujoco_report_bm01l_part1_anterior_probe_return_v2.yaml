@@ -1,0 +1,71 @@
+report_id: "mujoco_report_bm01l_part1_anterior_probe_return_v2"
+body_api_version: "1.2.7"
+world_spec_sha8: "37575ea4"
+trajectory_sha8: "0a16799f"
+overall_verdict: "PASS"
+compute_wall_time_ms: 35814.20000
+total_frames: 349
+duration_s: 14.54200
+hard_checklist_audit:
+  compiler_angle_radian: true
+  zero_skyhooks_verified: true
+  zero_wrist_axial_rz_verified: true
+  inertial_body_count: 42
+  verified_total_mass_kg: 60.00000
+gates:
+  gate_no_fall_pelvis_above_080m: true
+  gate_zero_anschlag_lila_strain_lt_095: true
+  gate_friction_cone_slip_lt_095: true
+  gate_lumbar_facet_twist_le_8deg: true
+  gate_visor_horizon_tilt_le_12deg: true
+  gate_9_torso_plumb_le_45mm: true
+  gate_nyquist_joint_le_10deg_per_f: true
+  G1_all_phases_P0_to_P6_done: true
+  G2_forward_swing_clearance_ge_25mm: true
+  G3_sustained_600ms_3pad_tripod_probe: true
+  G4_probed_forward_step_in_135_to_220mm: true
+  G5_probed_lateral_lane_in_130_to_220mm: true
+  G6_clean_unweight_and_airborne_retract_ge_20mm: true
+  G7_returned_parallel_50_50_stand_and_arms_stowed: true
+  G8_hill_strain_below_095_anschlag_lila: true
+summary_metrics:
+  min_pelvis_z_m: 0.85590
+  max_torso_plumb_span_mm: 22.36100
+  peak_strain_04: 0.33080
+  peak_slip_ratio: 0.72900
+  max_visor_head_tilt_deg: 1.80900
+  max_lumbar_twist_deg: 0.56100
+  max_joint_delta_deg_per_f: 4.00600
+
+# --- Wake Biological 3-Clock Runtime Audit (v1.1.3) ---
+wake_bio_verdict: "PASS"
+wake_timeline_is_green: true
+wake_mean_attention_hz: 10.833
+wake_attention_cycles: 159
+wake_slew_reduction_pct: 97.61
+wake_muscle_sign_flips: 2
+wake_peak_lag_nm: 13.793
+wake_peak_lag_joint: "knee_R_rx"
+wake_peak_cocontraction_nm: 3.98
+wake_task_gates:
+  G1_all_phases_P0_to_P6_done: true
+  G2_forward_swing_clearance_ge_25mm: true
+  G3_sustained_600ms_3pad_tripod_probe: true
+  G4_probed_forward_step_in_135_to_220mm: true
+  G5_probed_lateral_lane_in_130_to_220mm: true
+  G6_clean_unweight_and_airborne_retract_ge_20mm: true
+  G7_returned_parallel_50_50_stand_and_arms_stowed: true
+  G8_hill_strain_below_095_anschlag_lila: true
+wake_key_metrics:
+  probed_forward_step_dy_m: 0.1679
+  probed_lateral_lane_dx_m: 0.1819
+  final_parallel_dy_m: -0.0054
+  final_parallel_dx_m: 0.1804
+  max_p2_swing_clearance_m: 0.0508
+  max_p4_retract_clearance_m: 0.0452
+  p4b_max_graze_n: 0.0
+  tripod_flush_dwell_s: 0.6048
+  final_left_sole_n: 293.15
+  final_right_sole_n: 295.51
+  final_force_diff_n: 2.36
+  min_stance_right_sole_n: 565.9

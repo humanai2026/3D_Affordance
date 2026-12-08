@@ -1,0 +1,384 @@
+{
+  "bundle_type": "swm-7a-rem-code-baseline-bundle-v1.0",
+  "lab_dir": "./Lab_BabyMove",
+  "file_count": 62,
+  "files": [
+    {
+      "arcname": "REM_Stapel/ab_bio_m1_bm01_shoe/mujoco_report_ab_bio_m1_bm01_shoe.yaml",
+      "category": "learned_ep:ab_bio_m1_bm01_shoe",
+      "size_bytes": 1674,
+      "sha8": "a765cfbb"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m1_bm01_shoe/wake_telemetry_ab_bio_m1_bm01_shoe.yaml",
+      "category": "learned_ep:ab_bio_m1_bm01_shoe",
+      "size_bytes": 594,
+      "sha8": "79023610"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m2_bm01_barefoot/mujoco_report_ab_bio_m2_bm01_barefoot.yaml",
+      "category": "learned_ep:ab_bio_m2_bm01_barefoot",
+      "size_bytes": 1362,
+      "sha8": "418b3413"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m2_bm01_barefoot/wake_telemetry_ab_bio_m2_bm01_barefoot.yaml",
+      "category": "learned_ep:ab_bio_m2_bm01_barefoot",
+      "size_bytes": 602,
+      "sha8": "ecaa9afe"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m3_bm01b_circle/mujoco_report_ab_bio_m3_bm01b_circle.yaml",
+      "category": "learned_ep:ab_bio_m3_bm01b_circle",
+      "size_bytes": 1359,
+      "sha8": "2ff86ab6"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m3_bm01b_circle/wake_telemetry_ab_bio_m3_bm01b_circle.yaml",
+      "category": "learned_ep:ab_bio_m3_bm01b_circle",
+      "size_bytes": 407,
+      "sha8": "aeb78714"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m4_bm01c_outrigger/mujoco_report_ab_bio_m4_bm01c_outrigger.yaml",
+      "category": "learned_ep:ab_bio_m4_bm01c_outrigger",
+      "size_bytes": 1729,
+      "sha8": "cafa83ec"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m4_bm01c_outrigger/wake_telemetry_ab_bio_m4_bm01c_outrigger.yaml",
+      "category": "learned_ep:ab_bio_m4_bm01c_outrigger",
+      "size_bytes": 649,
+      "sha8": "88a84162"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m6_bm01f_lat_rock/mujoco_report_ab_bio_m6_bm01f_lat_rock.yaml",
+      "category": "learned_ep:ab_bio_m6_bm01f_lat_rock",
+      "size_bytes": 1337,
+      "sha8": "61f9b9ca"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m6_bm01f_lat_rock/wake_telemetry_ab_bio_m6_bm01f_lat_rock.yaml",
+      "category": "learned_ep:ab_bio_m6_bm01f_lat_rock",
+      "size_bytes": 435,
+      "sha8": "5454a0e2"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m7_bm01f_sag_rock/mujoco_report_ab_bio_m7_bm01f_sag_rock.yaml",
+      "category": "learned_ep:ab_bio_m7_bm01f_sag_rock",
+      "size_bytes": 1439,
+      "sha8": "5d932f78"
+    },
+    {
+      "arcname": "REM_Stapel/ab_bio_m7_bm01f_sag_rock/wake_telemetry_ab_bio_m7_bm01f_sag_rock.yaml",
+      "category": "learned_ep:ab_bio_m7_bm01f_sag_rock",
+      "size_bytes": 435,
+      "sha8": "978312ae"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m1_bm01_shoe/mujoco_report_ab_leg_m1_bm01_shoe.yaml",
+      "category": "learned_ep:ab_leg_m1_bm01_shoe",
+      "size_bytes": 1674,
+      "sha8": "4ce99f4d"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m1_bm01_shoe/wake_telemetry_ab_leg_m1_bm01_shoe.yaml",
+      "category": "learned_ep:ab_leg_m1_bm01_shoe",
+      "size_bytes": 594,
+      "sha8": "53f7feab"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m2_bm01_barefoot/mujoco_report_ab_leg_m2_bm01_barefoot.yaml",
+      "category": "learned_ep:ab_leg_m2_bm01_barefoot",
+      "size_bytes": 1362,
+      "sha8": "1d5a3dfb"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m2_bm01_barefoot/wake_telemetry_ab_leg_m2_bm01_barefoot.yaml",
+      "category": "learned_ep:ab_leg_m2_bm01_barefoot",
+      "size_bytes": 602,
+      "sha8": "76905272"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m3_bm01b_circle/mujoco_report_ab_leg_m3_bm01b_circle.yaml",
+      "category": "learned_ep:ab_leg_m3_bm01b_circle",
+      "size_bytes": 1358,
+      "sha8": "0ac4255d"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m3_bm01b_circle/wake_telemetry_ab_leg_m3_bm01b_circle.yaml",
+      "category": "learned_ep:ab_leg_m3_bm01b_circle",
+      "size_bytes": 407,
+      "sha8": "851c3935"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m4_bm01c_outrigger/mujoco_report_ab_leg_m4_bm01c_outrigger.yaml",
+      "category": "learned_ep:ab_leg_m4_bm01c_outrigger",
+      "size_bytes": 1729,
+      "sha8": "732d9a43"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m4_bm01c_outrigger/wake_telemetry_ab_leg_m4_bm01c_outrigger.yaml",
+      "category": "learned_ep:ab_leg_m4_bm01c_outrigger",
+      "size_bytes": 650,
+      "sha8": "359e6a41"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m5_bm01e_brush/mujoco_report_ab_leg_m5_bm01e_brush.yaml",
+      "category": "learned_ep:ab_leg_m5_bm01e_brush",
+      "size_bytes": 1181,
+      "sha8": "1daf204a"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m5_bm01e_brush/wake_telemetry_ab_leg_m5_bm01e_brush.yaml",
+      "category": "learned_ep:ab_leg_m5_bm01e_brush",
+      "size_bytes": 409,
+      "sha8": "af23f92f"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m6_bm01f_lat_rock/mujoco_report_ab_leg_m6_bm01f_lat_rock.yaml",
+      "category": "learned_ep:ab_leg_m6_bm01f_lat_rock",
+      "size_bytes": 1337,
+      "sha8": "cfe06743"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m6_bm01f_lat_rock/wake_telemetry_ab_leg_m6_bm01f_lat_rock.yaml",
+      "category": "learned_ep:ab_leg_m6_bm01f_lat_rock",
+      "size_bytes": 435,
+      "sha8": "85ab9f62"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m7_bm01f_sag_rock/mujoco_report_ab_leg_m7_bm01f_sag_rock.yaml",
+      "category": "learned_ep:ab_leg_m7_bm01f_sag_rock",
+      "size_bytes": 1439,
+      "sha8": "8104eece"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m7_bm01f_sag_rock/wake_telemetry_ab_leg_m7_bm01f_sag_rock.yaml",
+      "category": "learned_ep:ab_leg_m7_bm01f_sag_rock",
+      "size_bytes": 435,
+      "sha8": "47150038"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m8_bm01f_arm_diag/mujoco_report_ab_leg_m8_bm01f_arm_diag.yaml",
+      "category": "learned_ep:ab_leg_m8_bm01f_arm_diag",
+      "size_bytes": 1457,
+      "sha8": "7b930e00"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m8_bm01f_arm_diag/wake_telemetry_ab_leg_m8_bm01f_arm_diag.yaml",
+      "category": "learned_ep:ab_leg_m8_bm01f_arm_diag",
+      "size_bytes": 435,
+      "sha8": "3323416d"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m9_bm01k_step_close/mujoco_report_ab_leg_m9_bm01k_step_close.yaml",
+      "category": "learned_ep:ab_leg_m9_bm01k_step_close",
+      "size_bytes": 1533,
+      "sha8": "91442eca"
+    },
+    {
+      "arcname": "REM_Stapel/ab_leg_m9_bm01k_step_close/wake_telemetry_ab_leg_m9_bm01k_step_close.yaml",
+      "category": "learned_ep:ab_leg_m9_bm01k_step_close",
+      "size_bytes": 512,
+      "sha8": "c4b04e97"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/bio_runtime_bm01l_part1_anterior_probe_return_v2.json",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 2572,
+      "sha8": "cd3d8c24"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/blender_guard_render_bm01l_part1_anterior_probe_return_v2.yaml",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 382,
+      "sha8": "7eb9dbf0"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/conscious_step_open.py",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 15996,
+      "sha8": "fb4cd0dd"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/intent_bm01l_part1_anterior_probe_return_v2.yaml",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 18154,
+      "sha8": "9f1b2c83"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/mujoco_report_bm01l_part1_anterior_probe_return_v2.yaml",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 2501,
+      "sha8": "45679b26"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/plantar_qualia_bm01l_part1_anterior_probe_return_v2.yaml",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 608,
+      "sha8": "e83e9eed"
+    },
+    {
+      "arcname": "REM_Stapel/bm01l_part1_anterior_probe_return_v2/wake_telemetry_bm01l_part1_anterior_probe_return_v2.yaml",
+      "category": "learned_ep:bm01l_part1_anterior_probe_return_v2",
+      "size_bytes": 586,
+      "sha8": "ae94e3d0"
+    },
+    {
+      "arcname": "REM_Stapel/intent_bm01l_part1_anterior_probe_return_v2__LEARNED.yaml",
+      "category": "learned_wake_episode",
+      "size_bytes": 22295,
+      "sha8": "928488d3"
+    },
+    {
+      "arcname": "barefoot_rig.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 20640,
+      "sha8": "19eafd99"
+    },
+    {
+      "arcname": "female.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 6268,
+      "sha8": "34f1aa35"
+    },
+    {
+      "arcname": "hannah.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 76187,
+      "sha8": "c60bbc9e"
+    },
+    {
+      "arcname": "hannah_subconscious.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 20331,
+      "sha8": "ac8638d0"
+    },
+    {
+      "arcname": "human.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 60938,
+      "sha8": "8659bd64"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_Bipedal2DWeightRock.yaml",
+      "category": "causal_doc",
+      "size_bytes": 4169,
+      "sha8": "f9385a28"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_BlindFootprintReturn.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2457,
+      "sha8": "2bc49ae6"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_QuietBipedalReset.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2274,
+      "sha8": "f1c804d3"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_ShiftToSingleSupport.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2837,
+      "sha8": "ed60fe3c"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_StepCloseToLighthouse.yaml",
+      "category": "causal_doc",
+      "size_bytes": 3856,
+      "sha8": "072cb6f0"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_UnipedalBarefootTactileBrush.yaml",
+      "category": "causal_doc",
+      "size_bytes": 4122,
+      "sha8": "9ed025d7"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_UnipedalDistalFootCircle.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2300,
+      "sha8": "c2d900e3"
+    },
+    {
+      "arcname": "oo_causal_docs/Atom_UnipedalLiftAndHold.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2067,
+      "sha8": "cae9dd46"
+    },
+    {
+      "arcname": "oo_causal_docs/OO_BM01_SingleLegBalance.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2550,
+      "sha8": "242d9999"
+    },
+    {
+      "arcname": "oo_causal_docs/Servo_BilateralArmBalanceOutrigger.yaml",
+      "category": "causal_doc",
+      "size_bytes": 3122,
+      "sha8": "93979027"
+    },
+    {
+      "arcname": "oo_causal_docs/Servo_PlumbedSpineAndNeck.yaml",
+      "category": "causal_doc",
+      "size_bytes": 2990,
+      "sha8": "8d287556"
+    },
+    {
+      "arcname": "oo_causal_docs/Servo_UnipedalSphericalPillar.yaml",
+      "category": "causal_doc",
+      "size_bytes": 3166,
+      "sha8": "410bed75"
+    },
+    {
+      "arcname": "oo_subconscious_index.yaml",
+      "category": "neocortex_index",
+      "size_bytes": 33244,
+      "sha8": "105b6fad"
+    },
+    {
+      "arcname": "subconscious_atoms.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 41704,
+      "sha8": "592db7d2"
+    },
+    {
+      "arcname": "subconscious_core.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 36383,
+      "sha8": "d6dba183"
+    },
+    {
+      "arcname": "subconscious_distal_atoms.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 35445,
+      "sha8": "3501030f"
+    },
+    {
+      "arcname": "subconscious_rock_atoms.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 30859,
+      "sha8": "f442993c"
+    },
+    {
+      "arcname": "subconscious_step_atoms.py",
+      "category": "body_or_subconscious_py",
+      "size_bytes": 31796,
+      "sha8": "c721304e"
+    },
+    {
+      "arcname": "verify_rem_cycle4_step1_slim_smoke.py",
+      "category": "smoke_reference_py",
+      "size_bytes": 22988,
+      "sha8": "61159135"
+    }
+  ],
+  "included_runtime_extensions": [
+    "wake_runtime.py (v1.1.3)",
+    "verify_rem_cycle4_full_smoke.py (v1.4.0 9/9)",
+    "conscious_step_open.py (BM-01l Part 1/2)"
+  ]
+}

@@ -1,0 +1,40 @@
+# SWM-7a Outsourced Causal Memory v1.4 — Atom_Bipedal2DWeightRock (0 Bytes Runtime Load)
+schema_version: "swm-7a-causal-doc-v1.4"
+rem_cycle_updated: 4
+class_id: "Atom_Bipedal2DWeightRock"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+qualia_anchors:
+  - feeling_id: "FEEL_PLANTAR_BILATERAL_80_20_TETHER_001"
+    mode: "lateral_parallel"
+    summary: "Continuous reciprocal 80/20 lateral plantar load wave across two planted naked soles without liftoff (2.57 mm plumb, 0.0999 slip)."
+  - feeling_id: "FEEL_PLANTAR_SAGITTAL_BALL_TO_HEEL_WAVE_001"
+    mode: "sagittal_parallel"
+    summary: "Symmetric anterior-posterior sole wave between forefoot/hallux (67.5%, +50.3 N hallux grip gain) and heels (78.1%) at 0.0135 slip."
+  - feeling_id: "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+    mode: "diagonal_2d"
+    summary: "2D diagonal 80/20 handover with unclamped dorsiflexion shin-pull (-5.61 Nm), +8.16% trailing forefoot roll, and continuous C2 scapular pole."
+inheritance_split:
+  Human: "Unified 7-phase closed-chain 2D CoM & plantar CoP transfer controller (`rock_mode` in `lateral_parallel` | `sagittal_parallel` | `diagonal_2d`, 0% world coordinates, all rotational Kp <= 57 Nm/rad): quadratic lateral shear relief `wt_ay = w^2/(w_L^2 + w_R^2)` keeping the 20% partner sole flat & scrub-free, unclamped negative `ankle_rx` dorsiflexion pull paired with upper forefoot-lever guard, load-scaled subtalar/yaw compliance (`14 + 36*ws`), and soft-knee secant vaulting."
+  Female: "Day-3 calibrated 15.1 Nm/rad passive frontal hip-capsule feedforward + closed-chain Trendelenburg `(w_R - w_L)*hip_half_x*W_tot` pelvic leveler."
+  Hannah: "Economy-routed (`auto_economy` | `economy_arm_outrigger` | `pure_minimal`): uses 0.0 Nm hanging arms for orthogonal 1D parallel rocks and automatically deploys continuous C2 `Servo_BilateralArmBalanceOutrigger(pole_mode='2d_diagonal_pole')` across diagonal 50/50 traversal when hands are free."
+why_this_cut_exists: "Distills the Wake-Phase-4 discovery that 2D diagonal weight transfer fails when frontal, sagittal, and torsional axes are attacked raw at once, but unlocks cleanly once orthogonal 1D lateral + 1D sagittal plantar laws are fused with quadratic shear relief and a non-switching 2D scapular balance pole."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01f_lat_parallel_weight_rock_v1 (d1bd0cd3) & smoke_rem4_full_m6: First-shot 16/16 PASS, 2.57 mm plumb, 0.0999 slip, 0.0 Nm arms."
+    - "bm01f_sag_parallel_ap_rock_v1 (e32bf946) & smoke_rem4_full_m7: First-shot 18/18 PASS, 7.60 mm plumb, 0.0135 slip, +50.28 N hallux grip gain."
+    - "bm01f_arm_diagonal_rock_v1 (491d79d3) & smoke_rem4_full_m8: First-shot 19/19 PASS, 35.16 mm plumb, 0.8807 slip, DUNKELGRUEN W3."
+  falsified_contrasts:
+    - "bm01f_diagonal_weight_rock_v1..v3: Unassisted diagonal rock coupled unequal leg lengths and cross-axis shear before 1D orthogonal planes were calibrated."
+    - "bm01f_bridge_diagonal_rock_v1 (074d715f): Lower-clamping `ankle_rx >= 0` blocked negative dorsiflexion shin-pull and tipped backward over heels in P3."
+    - "bm01f_bridge_diagonal_rock_v3_r2 (260abebc): Unipedal R->L switching inside `Servo_BilateralArmBalanceOutrigger` snapped across the 50/50 diagonal midpoint -> solved via `pole_mode='2d_diagonal_pole'`."
+wakeup_interrupt_diagnostics:
+  - symptom: "Backward heel tip-over during anterior-diagonal weight shift"
+    root_cause: "Artificial lower clamp applied to `ankle_rx` blocking negative tibialis anterior dorsiflexion pull."
+  - symptom: "20% unloaded partner sole slips > 0.95 during 80/20 diagonal hold"
+    root_cause: "Linear instead of quadratic frontal ankle torque sharing `w^2/(w_L^2+w_R^2)` or rigid unloaded ankle yaw."
+silent_sensory_assumptions:
+  - "Both soles remain continuously planted (>= 55 N) on level ground (`neutral_stand` for parallel modes, `diagonal_stand_L/R_fwd` for `diagonal_2d`)."
+late_binding_llm_meta_questions:
+  - "How does `Atom_Bipedal2DWeightRock(rock_mode='diagonal_2d')` serve as the closed-chain pre-shift lead-in for forward/backward lunges (`BM-03`) and one-handed support (`BM-04`)?"

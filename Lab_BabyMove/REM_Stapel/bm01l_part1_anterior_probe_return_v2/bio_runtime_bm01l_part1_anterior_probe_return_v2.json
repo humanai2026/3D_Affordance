@@ -1,0 +1,77 @@
+{
+  "episode_id": "bm01l_part1_anterior_probe_return_v2",
+  "verdict": "PASS",
+  "timeline_is_green": true,
+  "abort_reason": null,
+  "task_gates": {
+    "G1_all_phases_P0_to_P6_done": true,
+    "G2_forward_swing_clearance_ge_25mm": true,
+    "G3_sustained_600ms_3pad_tripod_probe": true,
+    "G4_probed_forward_step_in_135_to_220mm": true,
+    "G5_probed_lateral_lane_in_130_to_220mm": true,
+    "G6_clean_unweight_and_airborne_retract_ge_20mm": true,
+    "G7_returned_parallel_50_50_stand_and_arms_stowed": true,
+    "G8_hill_strain_below_095_anschlag_lila": true
+  },
+  "key_metrics": {
+    "probed_forward_step_dy_m": 0.1679,
+    "probed_lateral_lane_dx_m": 0.1819,
+    "final_parallel_dy_m": -0.0054,
+    "final_parallel_dx_m": 0.1804,
+    "max_p2_swing_clearance_m": 0.0508,
+    "max_p4_retract_clearance_m": 0.0452,
+    "p4b_max_graze_n": 0.0,
+    "tripod_flush_dwell_s": 0.6048,
+    "final_left_sole_n": 293.15,
+    "final_right_sole_n": 295.51,
+    "final_force_diff_n": 2.36,
+    "min_stance_right_sole_n": 565.9
+  },
+  "bio_metrics": {
+    "mode": "bio_3clock",
+    "runtime_version": "1.1.3",
+    "spinal_foh_enabled": true,
+    "dual_antagonist_enabled": true,
+    "sim_duration_s": 14.677,
+    "phys_hz": 1000.0,
+    "effective_sub_hz": 200.0,
+    "mean_attention_hz": 10.833,
+    "attention_hz_range": [
+      2.0,
+      24.0
+    ],
+    "total_phys_steps": 14677,
+    "total_sub_ticks": 2936,
+    "total_attention_cycles": 159,
+    "max_raw_slew_nm_per_s": 14645.2,
+    "max_muscle_slew_nm_per_s": 349.7,
+    "slew_spike_reduction_pct": 97.61,
+    "total_raw_sign_flips": 286,
+    "total_muscle_sign_flips": 2,
+    "peak_nerve_muscle_lag_nm": 13.793,
+    "peak_lag_joint": "knee_R_rx",
+    "peak_antagonist_cocontraction_nm": 3.98,
+    "integrated_neural_effort_nm_s": 1883.55,
+    "integrated_muscle_effort_nm_s": 1900.76
+  },
+  "wake_telemetry_summary": {
+    "episode_id": "bm01l_part1_anterior_probe_return_v2",
+    "candidates_evaluated": [
+      "Atom_QuietBipedalReset",
+      "Atom_ShiftToSingleSupport",
+      "Atom_BlindFootprintReturn",
+      "Servo_PlumbedSpineAndNeck",
+      "Servo_UnipedalSphericalPillar",
+      "Servo_BilateralArmBalanceOutrigger"
+    ],
+    "physics_verdict": "PASS",
+    "algorithmic_ast_eq": 1.0,
+    "parametric_eq": 1.0,
+    "topological_jaccard_eq": 1.0,
+    "sensor_echo_eq": 1.0,
+    "overall_conscious_delta": 0.0,
+    "adaptation_verdict": "DIRECT_HIT_WHITELIST_BOOST",
+    "ripcord_triggered": false,
+    "sensor_echo_details": []
+  }
+}

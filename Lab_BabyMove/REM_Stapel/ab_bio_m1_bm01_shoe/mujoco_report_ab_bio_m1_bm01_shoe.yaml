@@ -1,0 +1,44 @@
+report_id: "mujoco_report_ab_bio_m1_bm01_shoe"
+body_api_version: "1.2.7"
+world_spec_sha8: "1c17f5a3"
+trajectory_sha8: "0a849de6"
+overall_verdict: "PASS"
+compute_wall_time_ms: 65336.74000
+total_frames: 642
+duration_s: 26.75000
+hard_checklist_audit:
+  compiler_angle_radian: true
+  zero_skyhooks_verified: true
+  zero_wrist_axial_rz_verified: true
+  inertial_body_count: 42
+  verified_total_mass_kg: 60.00000
+gates:
+  gate_no_fall_pelvis_above_080m: true
+  gate_zero_anschlag_lila_strain_lt_085: true
+  gate_friction_cone_slip_le_085: true
+  gate_lumbar_facet_twist_le_5deg: true
+  gate_visor_horizon_tilt_le_6deg: true
+  gate_9_torso_plumb_le_25mm: true
+  gate_nyquist_joint_le_8deg_per_f: true
+  bm01_left_unloaded_lt_5n_before_lift: true
+  bm01_left_knee_released_above_25mm_zero_graze: true
+  bm01_left_world_clearance_15_20cm_ge_2s: true
+  bm01_left_perturbation_response_real_gt_2_5mm: true
+  bm01_right_stance_hip_rz_anchored_le_012rad: true
+  bm01_right_unloaded_lt_5n_before_lift: true
+  bm01_right_knee_released_above_25mm_zero_graze: true
+  bm01_right_world_clearance_15_20cm_ge_2s: true
+  bm01_right_perturbation_response_real_gt_2_5mm: true
+  bm01_left_stance_hip_rz_anchored_le_012rad: true
+  bm01_true_bipedal_center_reset_integrators_zero: true
+  bm01_swing_knee_strictly_0nm_in_holds: true
+  bm01_final_neutral_stand_recovered: true
+  bm01_passive_pendulums_alive_gt_02deg: true
+summary_metrics:
+  min_pelvis_z_m: 0.87150
+  max_torso_plumb_span_mm: 15.08100
+  peak_strain_04: 0.35700
+  peak_slip_ratio: 0.76680
+  max_visor_head_tilt_deg: 0.81100
+  max_lumbar_twist_deg: 0.27000
+  max_joint_delta_deg_per_f: 2.71300

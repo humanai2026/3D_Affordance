@@ -1,0 +1,12 @@
+# SWM-7a Wake Equality Telemetry — ab_leg_m1_bm01_shoe
+episode_id: "ab_leg_m1_bm01_shoe"
+candidates_evaluated: ["OO_BM01_SingleLegBalance"]
+physics_verdict: "PASS"
+algorithmic_ast_eq: 1.0
+parametric_eq: 1.0
+topological_jaccard_eq: 1.0
+sensor_echo_eq: 1.0
+overall_conscious_delta: 0.0
+adaptation_verdict: "DIRECT_HIT_WHITELIST_BOOST"
+ripcord_triggered: false
+sensor_echo_details: [{"metric": "total_frames_24fps", "measured": 619.0, "echo_eq": 1.0}, {"metric": "peak_slip_ratio", "measured": 0.7433, "echo_eq": 1.0}, {"metric": "max_plumb_mm", "measured": 13.179, "echo_eq": 1.0}]

@@ -1,0 +1,28 @@
+# SWM-7a Outsourced Causal Memory v1.4 — Servo_UnipedalSphericalPillar (0 Bytes Runtime Load)
+schema_version: "swm-7a-causal-doc-v1.4"
+rem_cycle_updated: 4
+class_id: "Servo_UnipedalSphericalPillar"
+kind: "continuous_postural_servo"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+inheritance_split:
+  Human: "Single-foot CoP Capture-Point ankle regulator, command-coupled MTP plantar arch, extended stance knee, <9.3% W_tot (55 N) Codman hip_rz rotator latch, signed 1.00x static + 0.55x dynamic sagittal pelvic brace, and automatic anterior-reach midfoot CoP trim."
+  Female: "De-Leva pelvic-width to leg-mass Trendelenburg abductor scaling (~9.5% W_tot * m nominal support) paired with Day-3 calibrated 15.1 Nm/rad passive frontal hip-capsule stiffness knowledge."
+  Hannah: "70/30 right-leg balance preference; rock-solid stationary lighthouse across both flat_shoe and 10-pad barefoot EU-38 anatomy (98.03% Right-pillar load retention at 0.0428 stance slip while Left hallux brushes +10.8 cm laterally in BM-01e v3)."
+why_this_cut_exists: "Once one foot unweights (or transitions into a <22 N tactile feeler), the body balances on a single spherical femoral head over a narrow plantar tripod. Encapsulating this 3-axis lock frees distal open-chain and tactile feeler atoms from stance stabilization."
+ai_scalpel_generalization_note: "1) Standing corridor [0.0..0.075 rad] stays strictly 0.0 Nm sagittal brace while bracing both anterior flexion (<0.0) and posterior extension (>+0.075 rad). 2) Strictly scoped to STATIONARY stance support (0.0 m base translation); multi-step weight transfer is quarantined as a separate future atom (SWM-REM-VALENCE-001)."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01k_baby_step_close_v1 (07a2b02b) & smoke_rem4_full_m9: Carried 91.7..92.8% L1 torque on Left lighthouse leg during airborne pull-up & 200 ms tripod flush + 1-line adapter step_pillar(organism, ..., blend)."
+    - "smoke_barefoot_zeroshot_barefoot_v2 (9a6c1a2c) & smoke_rem3_m2: Zero-shot barefoot EU-38 pass (13.15 mm plumb, 0.7537 slip)."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e): Stationary R-lighthouse held >=98% W_tot with <0.043 slip throughout 6.1 s lateral floor brushing."
+  falsified_contrasts:
+    - "BM-01 v1..v3: Damping-only unlatched hip_rz allowed internal pelvic yaw drift and lateral fall."
+    - "Quarantined Waltz-Box (9x) & BM-01d Sidestep (3x): Confirmed Servo_UnipedalSphericalPillar is 100% healthy for stationary support (`utility_delta: +`); failures came solely from attempting spatial CoM step handover without a dedicated transfer atom."
+wakeup_interrupt_diagnostics:
+  - symptom: "Stance slip > 0.85 or lateral fall when moving CoM outside planted foot polygon"
+    root_cause: "Task attempted spatial step translation using a stationary single-leg pillar servo."
+silent_sensory_assumptions:
+  - "Planted stance foot remains stationary on a flat horizontal support surface (mu >= 0.65)."
+late_binding_llm_meta_questions:
+  - "How should stance ankle/knee/hip impedance unlock smoothly when transitioning from stationary pillar into a deliberate single-step CoM handover?"

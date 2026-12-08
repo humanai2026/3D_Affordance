@@ -1,0 +1,271 @@
+# SWM Kopfbild Schema v1.5 — Wake Cycle 5 (Post-REM-4 v1.4.0)
+# Episode: bm01l_part1_anterior_probe_return_v1 (BM-01l Part 1/2: Anterior Barefoot Step-Probe 600ms & Safe Parallel Return)
+
+0_meta:
+  schema_version: "1.5"
+  action_id: "bm01l_part1_anterior_probe_return_v2"
+  predecessor_falsified_id: "bm01l_part1_anterior_probe_return_v1"
+  correction_round: "curriculum_part_1_of_2_round_2 (Unclamped 21N Coupled Feather Regulator + Zero-Graze Parallel Return)"
+  curriculum_stage: "BM-01l Part 1/2 (Anterior ~17cm Barefoot Step-Probe, Sustained 600ms 3-Pad Tripod Sensing & Safe Parallel Return)"
+  status: "in_loop"
+  wake_curriculum_lineage:
+    parent_goal: "BM-01l Forward Step-Open & Diagonal Stand"
+    stage_index: "1_of_2"
+    next_stage_planned: "bm01l_part2_planted_diagonal_glide_v1 (Part 2/2: Contact-Gated Diagonal 50/50 Weight Transfer)"
+  baby_walk_parameters:
+    routine_overlap: 0.0
+    corner_shave: 0.0
+    pass_mode: "Pass-A_state_confirmed_no_240_frame_corset"
+  single_world_handshake:
+    world_spec_filename: "meta_bm01l_part1_anterior_probe_return_v2_world.json"
+    world_spec_sha256: "GENERATED_NATIVELY_BY_HUMAN_TIMELINE"
+    audit_trace_ref: "PENDING_W2B_EXECUTION"
+  lab_autonomy_law: "Lab First, Scene Follows — 100% film-free BabyMove Lab; comfort corridors and honest physics override any external scene coordinates."
+  time_budget_feasibility:
+    fps: 24
+    max_seconds: 24.0
+    expected_duration_s: [12.0, 16.5]
+    expected_frames: [288, 396]
+    vestibular_angular_limit_deg_per_frame: 2.3
+    verdict: "feasible_unhurried_quasi_static_round_trip"
+  innate_organism_invariants:
+    first_person_embodied_law: "SWM-METHOD-008c (0% world coordinates xpos/xquat/subtree_com in active loop; pure ego-proprioceptive, vestibular, and 10-pad barefoot plantar feedback)"
+    anti_self_deception_law: "SWM-METHOD-008b (all rotational Kp <= 58.0 Nm/rad; 0% skyhooks; 0% force clamping; selective tension zones)"
+    controlled_force_servant_cascade:
+      stage_0_controlled_force_master:
+        intent: "Keep 2D CoM anchored inside Right single-leg pillar polygon (>=85% W_tot) while swinging Left bare foot ~17cm forward (-Y ego), probing the parquet at 8..38N feather normal force for a sustained 600ms 3-pad tripod water-level check, then lifting vertically (<5N -> 0N) without scraping and returning cleanly to quiet 50/50 parallel stand."
+      stage_1_active_contact_pads:
+        right_anchor_pads: ["heel_R", "ball_medial_R", "ball_lateral_R", "hallux_R", "toes_R"]
+        left_feeler_pads: ["heel_L", "ball_medial_L", "ball_lateral_L", "hallux_L", "toes_L"]
+        thumb_participation_gate: "parked_passive (hands empty 0N, arms act purely as 2D scapular balance pole)"
+      stage_2_local_distal_servant_outside_in:
+        rule: "Left 3-DOF ankle and 1-DOF MTP level the bare sole parallel to the floor throughout forward swing, touchdown, 600ms tripod probe, and airborne retraction so heel_L and forefoot balls touch and release simultaneously without toe-dragging."
+      stage_3_proximal_nullspace_servant:
+        rule: "Right standing knee softens gently (~10..15 deg via pillar k0_st) during forward touchdown/probe and straightens smoothly during vertical liftoff/retraction; spine stays plumb via Servo_PlumbedSpineAndNeck; arms form a calm scapular pole and stow to <=0.26 rad in P6."
+    data_space_collections:
+      - "00_Stage_Cams_and_Rig"
+      - "01_Space_Volume"
+      - "02_Space_Muscles"
+      - "03_Space_Extero_Tactile"
+      - "04_Space_Internal_Strain"
+  open_extensions:
+    qualia_focus:
+      primary_gate_qualia: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001 (sustained 600ms 3-pad barefoot water-level verification at ~17cm anterior step target before clean release)"
+
+1_epistemic_context:
+  sources_consulted:
+    llm_priors:
+      - "Climber / barefoot foothold-testing principle: test a new anterior foothold thoroughly with feather tactile pressure (15..25N, 3-pad tripod flush) while keeping 95% mass anchored on the standing leg, and master clean vertical unweighting + zero-scrape retraction before committing full body mass."
+    conscious_episodes:
+      - "Verified P0..P3 breakthrough in bm01l_step_open_p4_glide_v1 & v2: bumpless spindle-equilibrium latch + exact -q['hip_L_ry'] frontal sole leveling achieved immediate 210ms tripod flush at dy=16.4cm, dx=18.5cm, 22.6N, 15mm plumb."
+      - "W0 3-Clock A/B report (ab_runtime_delta_report.yaml): Move 3 chain (Atom_ShiftToSingleSupport -> distal skill -> Atom_BlindFootprintReturn -> Atom_QuietBipedalReset) runs GREEN -> GREEN on bio_3clock with 0 muscle sign flips."
+    subconscious_oo_classes:
+      index_file: "oo_subconscious_index.yaml"
+      schema_version: "swm-7a-subconscious-index-v1.4"
+      index_sha256_seal: "f961da339f2d3d5507e897069ca47738201f1d8029baa244b57296910b96e136"
+      zero_peek_compliance: true
+  oo_gap_bindings:
+    - class_id: "Atom_QuietBipedalReset"
+      role_bound: "P0 initial tare (capture_p0_baseline=True) and P6 final 50/50 parallel stand recovery (is_final_stand=True)"
+      closed_gap: "Clean baseline capture and post-return 50/50 quiet stand"
+      prior_weight: 1.0
+      context_match: "WHITELIST (neutral_stand, verified 0 sign flips on bio_3clock)"
+      expected_conscious_delta: 0.00
+    - class_id: "Atom_ShiftToSingleSupport"
+      role_bound: "P1 lateral shift onto dominant Right pillar (<5N Left unweight, >=15mm clearance)"
+      closed_gap: "Shear-free unipedal transition onto Right bare sole"
+      prior_weight: 1.0
+      context_match: "WHITELIST (stance_side='R', shift_duration_s=2.05)"
+      expected_conscious_delta: 0.00
+    - class_id: "Servo_UnipedalSphericalPillar"
+      role_bound: "P2..P4 continuous Right single-leg anchor (blend=1.0) with softened k0_st during anterior probe and smooth re-extension during P4 retraction"
+      closed_gap: "200Hz 8-DOF spherical pillar stability + Codman yaw lock on standing Right leg"
+      prior_weight: 1.0
+      context_match: "WHITELIST (stance_sole_load_ge_88pct_weight)"
+      expected_conscious_delta: 0.00
+    - class_id: "Servo_PlumbedSpineAndNeck"
+      role_bound: "P0..P6 continuous 6-DOF axial upright carrier and horizon stabilizer"
+      closed_gap: "Torso plumb line and vestibular head horizon stabilization"
+      prior_weight: 1.0
+      context_match: "WHITELIST (unipedal and bipedal stance)"
+      expected_conscious_delta: 0.00
+    - class_id: "Servo_BilateralArmBalanceOutrigger"
+      role_bound: "P1..P5 economy scapular balance bar and P5..P6 smooth cosine stow"
+      closed_gap: "Upper-body rotational inertia buffer + gentle stow <= 0.26 rad"
+      prior_weight: 1.0
+      context_match: "WHITELIST (both_hands_empty)"
+      expected_conscious_delta: 0.00
+    - class_id: "Atom_BlindFootprintReturn"
+      role_bound: "P5 200Hz blind landing & 100/0 -> 50/50 weight return from parallel hover (h=-0.225, k=0.55)"
+      closed_gap: "Proven zero-flip 3-clock return from parallel unipedal hover to 50/50 bipedal stand"
+      prior_weight: 1.0
+      context_match: "WHITELIST (stance_side='R', swing foot hovering >=15mm over parallel footprint)"
+      expected_conscious_delta: 0.00
+    - class_id: "CONSCIOUS_NEW_LEARNING (conscious_step_open.py)"
+      role_bound: "P2a/P2b anterior swing & flat touchdown, P3 sustained 600ms 3-pad barefoot tripod probe at ~17cm, and P4a/P4b pure-vertical unweight & zero-graze airborne retraction to parallel hover"
+      closed_gap: "Single focused new vocabulary: anterior step placement, sustained barefoot tripod floor-testing, and clean reversible withdrawal"
+      prior_weight: 0.0
+      context_match: "HONEST_GAP (1 new motor vocabulary, <=120 LOC)"
+      expected_conscious_delta_on_bound_dofs: 0.00
+  object_familiarity:
+    environment_class: "calibrated_instance (flat lab parquet floor, isotropic friction mu=0.85, 0 obstacles)"
+    context_boundary_check:
+      start_pose: "neutral_stand (parallel feet, dy = 0.0m, dx ~ 0.17m)"
+      probed_pose_mid_move: "anterior_feeler_touch (Left bare sole ~0.165m forward in -Y ego, dx ~ 0.185m, 8..38N 3-pad tripod flush for >=600ms)"
+      target_end_pose: "neutral_stand (returned to parallel footprint |dy| <= 4.5cm, 50/50 bilateral load, arms stowed)"
+      hands_occupied: false
+      arm_assist_permitted: true
+      economy_mode_selected: "economy_arm_outrigger"
+  body_state:
+    entity_id: "Hannah"
+    height_m: 1.68
+    mass_kg: 60.0
+    footwear_mode: "barefoot"
+    laterality_RL:
+      axial: [0.5, 0.5]
+      legs: [0.7, 0.3]
+      hands: [0.9, 0.1]
+    selected_stance_pillar: "R"
+    selected_stepping_foot: "L"
+    fatigue_level: 0.0
+    sensitive_zones_monitored:
+      - "Right standing knee & ankle stability during anterior reach and retraction"
+      - "Left bare sole 3-pad water-level flush (0% toe scraping on liftoff)"
+
+2_intentional_chain:
+  why: "Master Part 1/2 of the forward step-open cleanly without overloading the slow conscious loop: place the bare Left foot ~17cm forward, feel and verify a rock-solid 600ms 3-pad floor tripod while safely anchored on the Right pillar, then unweight vertically without scraping and return calmly to 50/50 parallel stand."
+  what: "Round-trip barefoot anterior step-probe: parallel 50/50 stand -> Right single-leg pillar -> ~17cm forward swing & flat touchdown -> sustained 600ms 3-pad barefoot tripod probe (8..38N) -> pure vertical liftoff & airborne retraction to parallel hover -> 200Hz blind footprint return & arm stow."
+  topology_cot_1st_person_8_steps:
+    - "1. Stand quietly barefoot on both feet, breathe out, and tare my symmetric 50/50 floor baseline (P0)."
+    - "2. Shift my weight smoothly onto my dominant Right foot while raising my arms into my calm balance bar until my Left sole unweights below 5N (P1)."
+    - "3. Fold my Left knee ~5cm clear of the parquet and swing my Left foot ~17cm straight ahead (-Y) along its hip-width lane while keeping its sole level (P2a)."
+    - "4. Soften my Right standing knee slightly so my level Left bare sole descends vertically onto the parquet (P2b)."
+    - "5. Hold feather-light 3-pad barefoot contact (heel, medial ball, lateral ball together at ~20N) for a full 600ms to test the forward foothold while 95% of my weight rests safely on my Right leg (P3)."
+    - "6. Unweight my Left sole straight upward (<5N -> 0N, >=18mm clearance) via coupled knee-fold and Right-knee straightening so my toes never scrape the parquet (P4a)."
+    - "7. Arc my airborne Left foot cleanly back over its original parallel footprint at ~55 deg hover knee bend as my Right leg stands tall again (P4b)."
+    - "8. Let my subconscious landing & reset reflexes set my Left foot back down into an even 50/50 parallel stand and stow my arms softly to my sides (P5-P6)."
+  controlled_force_envelope:
+    feeler_probe_normal_force_n: [8.0, 38.0]
+    pillar_security_floor_n: 500.0
+    retraction_airborne_graze_max_n: 1.0
+    final_bipedal_balance_force_n_each: [270.0, 320.0]
+    max_rotational_stiffness_kp_nm_per_rad: 58.0
+  master_servant_split:
+    master_variable: "Right single-leg CoM anchor + state-confirmed Left bare sole 3-pad tactile probe & zero-scrape airborne return"
+    distal_tactile_servant: "Left bare 5-pad sole pitch/roll water-leveling & 600ms tripod flush sensor"
+    postural_carrier_servants: "Right spherical pillar (200Hz), plumbed spine/neck (200Hz), scapular arm pole (200Hz), and blind footprint return (200Hz)"
+  how_phases:
+    - phase_id: "P0_quiet_bipedal_tare"
+      subconscious_driver: "Atom_QuietBipedalReset(capture_p0_baseline=True, min_dwell_s=0.90)"
+      entry_gate: "timeline settled (0.85s)"
+      exit_gate: "Atom_QuietBipedalReset done"
+    - phase_id: "P1_shift_to_right_pillar"
+      subconscious_driver: "Atom_ShiftToSingleSupport(stance_side='R', shift_duration_s=2.05) + Servo_BilateralArmBalanceOutrigger"
+      entry_gate: "P0 complete"
+      exit_gate: "Atom_ShiftToSingleSupport done (Left sole <5N, clearance >=15mm)"
+    - phase_id: "P2_anterior_swing_and_touchdown"
+      subconscious_driver: "Servo_UnipedalSphericalPillar('R') + Servo_PlumbedSpineAndNeck + Servo_BilateralArmBalanceOutrigger"
+      conscious_driver: "Left min-jerk forward swing (P2a) + vertical descent (P2b) + sagittal/frontal sole leveling + bumpless spindle latch"
+      entry_gate: "P1 complete"
+      exit_gate: "0.145 <= dy <= 0.215m AND soles.left_n >= 8.0N"
+    - phase_id: "P3_sustained_600ms_tripod_probe"
+      subconscious_driver: "Servo_UnipedalSphericalPillar('R') + Servo_PlumbedSpineAndNeck + Servo_BilateralArmBalanceOutrigger"
+      conscious_driver: "Pure-vertical 2-joint feather pressure hold (15..28N) + 3-pad ankle water-level trim"
+      entry_gate: "P2b touchdown"
+      exit_gate: ">= 0.600s confirmed 3-pad barefoot tripod flush at 0.135 <= dy <= 0.220m, 0.130 <= dx <= 0.220m"
+    - phase_id: "P4_vertical_liftoff_and_airborne_retract"
+      subconscious_driver: "Servo_UnipedalSphericalPillar('R', re-extending k0_st) + Servo_PlumbedSpineAndNeck + Servo_BilateralArmBalanceOutrigger"
+      conscious_driver: "P4a pure-vertical 2-joint liftoff (0N, >=18mm clr) -> P4b airborne min-jerk arc back to parallel hover (h=-0.225, k=0.55, |dy|<=4.5cm)"
+      entry_gate: "P3 600ms probe complete"
+      exit_gate: "u_ret >= 0.98 AND soles.left_n == 0.0N AND clearance >= 12mm AND |dy| <= 0.045m"
+    - phase_id: "P5_blind_footprint_return"
+      subconscious_driver: "Atom_BlindFootprintReturn(stance_side='R') + Servo_PlumbedSpineAndNeck + Servo_BilateralArmBalanceOutrigger"
+      entry_gate: "P4b parallel hover confirmed"
+      exit_gate: "Atom_BlindFootprintReturn done (50/50 parallel load recovered)"
+    - phase_id: "P6_final_parallel_50_50_stand"
+      subconscious_driver: "Atom_QuietBipedalReset(min_dwell_s=1.10, is_final_stand=True) + Servo_BilateralArmBalanceOutrigger(is_stowing=True)"
+      entry_gate: "P5 complete"
+      exit_gate: "Atom_QuietBipedalReset done AND arms stowed <= 0.26 rad"
+
+3_active_sensor_gates:
+  visual_and_vestibular_gate:
+    head_horizon_tilt_max_deg: 2.5
+    max_joint_angular_step_deg_per_frame: 3.5
+    torso_plumb_corridor_mm_max: 36.0
+  tactile_probe_gate:
+    qualia_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+    feeler_load_window_n: [8.0, 38.0]
+    heel_min_n: 1.0
+    forefoot_balls_sum_min_n: 1.5
+    medial_ball_min_n: 0.2
+    lateral_ball_min_n: 0.2
+    required_dwell_s: 0.600
+    opposite_pillar_min_share: 0.85
+  perturbation_and_stability_hold_gate:
+    probed_step_length_window_m: [0.135, 0.220]
+    probed_lateral_lane_window_m: [0.130, 0.220]
+    retract_clearance_min_m: 0.020
+    retract_airborne_max_graze_n: 1.0
+    final_parallel_dy_abs_max_m: 0.045
+    final_50_50_force_diff_max_n: 24.0
+  proprioceptive_strain_gate:
+    hill_strain_04_hard_limit: 0.95
+    expected_peak_strain_max: 0.45
+
+4_force_and_physics:
+  gravity_relation: "gegen_g single-leg spherical support on Right leg throughout P1..P4 with ~2cm reversible knee softening, returning to symmetric bipedal parallel arch in P5..P6."
+  counter_inertia_anchor: "Right 5-pad barefoot tripod + Codman hip_rz yaw latch + bilateral 8-DOF scapular arm balance pole (Kp <= 18 Nm/rad)."
+  selective_tension_zones:
+    P0_P1:
+      tense_anchor_zones: ["leg_R_pillar", "spine_neck_axial", "arms_scapular_pole_rising"]
+      relaxed_pendulum_zones: ["leg_L_unloading"]
+    P2_forward_swing:
+      tense_anchor_zones: ["leg_R_pillar", "spine_neck_axial", "arms_scapular_pole"]
+      relaxed_pendulum_zones: ["leg_L_pendulum"]
+    P3_sustained_tripod_probe:
+      tense_anchor_zones: ["leg_R_pillar", "spine_neck_axial", "arms_scapular_pole"]
+      relaxed_pendulum_zones: ["leg_L_tactile_feeler"]
+    P4_airborne_retract:
+      tense_anchor_zones: ["leg_R_pillar", "spine_neck_axial", "arms_scapular_pole"]
+      relaxed_pendulum_zones: ["leg_L_pendulum"]
+    P5_P6_parallel_return:
+      tense_anchor_zones: ["leg_R_pillar", "leg_L_pillar", "spine_neck_axial"]
+      relaxed_pendulum_zones: ["arms_stowing_to_rest"]
+  phase_loads:
+    P1_right_shift: {right_sole_n: [300.0, 588.0], left_sole_n: [0.0, 290.0], peak_slip_max: 0.82}
+    P2_forward_swing: {right_sole_n: [555.0, 605.0], left_sole_n: [0.0, 8.0], swing_clearance_peak_m: [0.040, 0.075]}
+    P3_600ms_tripod_probe: {right_sole_n: [550.0, 585.0], left_sole_n: [12.0, 32.0], left_slip_max: 0.55}
+    P4_airborne_retract: {right_sole_n: [560.0, 605.0], left_sole_n: [0.0, 0.0], retract_clearance_peak_m: [0.030, 0.080]}
+    P5_P6_parallel_50_50: {right_sole_n: [280.0, 310.0], left_sole_n: [280.0, 310.0], steady_slip_max: 0.20}
+
+5_expected_feeling:
+  exteroceptive_skin:
+    right_sole: "Steady, unshakeable 5-pad barefoot compression (~570..590N) anchoring the whole round-trip probe before relaxing back to ~294N in P5..P6."
+    left_sole: "Cool air during forward swing, followed by a calm, unmistakable 600ms 3-pad kiss on the forward parquet (~22N feather water-level), clean vertical release into air with zero toe-scrape, and familiar symmetric ~294N grounding back home."
+    slip_margin_feeling: "Zero tangential scraping on touchdown and zero backward dragging on liftoff."
+  proprioceptive_body:
+    active_muscles_02: "Calm right gluteus medius and quadriceps tone flexing and re-extending smoothly; light left hip-flexor/hamstring/tibialis synergy placing, holding, and retracting the probing foot; effortless arm balance bar."
+    internal_strain_04: "Low, comfortable tendon strain (~0.25..0.40, far below 0.95 Anschlag-Lila) with ~0 muscle sign flips across all 3 biological clocks."
+
+6_ist_and_delta:
+  status_note: "PENDING_W2B_AND_W3_EXECUTION"
+  ist_mensch: null
+  human_qs_timeline: []
+  ist_physik: null
+  ist_taktil: null
+  ist_feeling: null
+  four_layer_cot_root_cause:
+    layer_1_kopfbild_denkfehler: null
+    layer_2_welt_geometriefehler: null
+    layer_3_physik_mapper_artefakt: null
+    layer_4_darstellungs_artefakt: null
+  causal_blame_split:
+    primary_fault_domain: null
+    subconscious_performance_summary: null
+    conscious_fault_summary: null
+  next_wake_routing_decision:
+    selected_strategy: null
+    rationale: null
+  oo_utility_evaluation: []
+  delta_by_block: {}
+  schema_extension_needed: false

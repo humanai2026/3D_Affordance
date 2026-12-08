@@ -1,0 +1,24 @@
+{
+  "episode_id": "bm01l_part1_anterior_probe_return_v2",
+  "footwear_mode": "barefoot",
+  "primary_qualia_id": "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001",
+  "qualia_confirmed": true,
+  "max_tripod_flush_dwell_s": 0.6048,
+  "p3_mean_feeler_load_n": 16.47,
+  "probed_step_xy_m": [
+    0.1819,
+    0.1679
+  ],
+  "final_plantar_pads_n": {
+    "heel_L": 181.68,
+    "ball_medial_L": 42.75,
+    "ball_lateral_L": 42.43,
+    "hallux_L": 12.25,
+    "toes_L": 14.04,
+    "heel_R": 183.31,
+    "ball_medial_R": 44.92,
+    "ball_lateral_R": 40.9,
+    "hallux_R": 12.8,
+    "toes_R": 13.58
+  }
+}

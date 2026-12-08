@@ -1,0 +1,38 @@
+report_id: "mujoco_report_ab_leg_m3_bm01b_circle"
+body_api_version: "1.2.7"
+world_spec_sha8: "ca992181"
+trajectory_sha8: "a2be8c2e"
+overall_verdict: "PASS"
+compute_wall_time_ms: 50778.76000
+total_frames: 520
+duration_s: 21.66700
+hard_checklist_audit:
+  compiler_angle_radian: true
+  zero_skyhooks_verified: true
+  zero_wrist_axial_rz_verified: true
+  inertial_body_count: 42
+  verified_total_mass_kg: 60.00000
+gates:
+  gate_no_fall_pelvis_above_080m: true
+  gate_zero_anschlag_lila_strain_lt_095: true
+  gate_friction_cone_slip_lt_095: true
+  gate_lumbar_facet_twist_le_8deg: true
+  gate_visor_horizon_tilt_le_12deg: true
+  gate_9_torso_plumb_le_45mm: true
+  gate_nyquist_joint_le_10deg_per_f: true
+  bm01b_unloaded_lt_5n_before_lift: true
+  bm01b_airborne_sole_strictly_0n_zero_graze: true
+  bm01b_cw_circle_xy_diameter_22_to_38cm: true
+  bm01b_ccw_circle_xy_diameter_22_to_38cm: true
+  bm01b_cw_neg_and_ccw_pos_chirality_verified: true
+  bm01b_hip_knee_calf_ankle_synergy_active: true
+  bm01b_stance_hip_rz_codman_anchored_le_012rad: true
+  bm01b_final_neutral_stand_recovered: true
+summary_metrics:
+  min_pelvis_z_m: 0.87140
+  max_torso_plumb_span_mm: 9.69300
+  peak_strain_04: 0.48840
+  peak_slip_ratio: 0.82220
+  max_visor_head_tilt_deg: 0.88800
+  max_lumbar_twist_deg: 0.34600
+  max_joint_delta_deg_per_f: 3.04300

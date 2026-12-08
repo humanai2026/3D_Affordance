@@ -1,0 +1,54 @@
+# SWM-REM-001 — Two-Step Offline REM Consolidation, Valence Equilibrium & Plantar Qualia
+spec_id: "SWM-REM-001"
+version: "1.4.0"
+date: "2026-12-06"
+domain: "Continual Embodied Learning / Offline Memory Consolidation"
+status: "VERIFIED_9_OF_9_REGRESSION_PASS"
+
+causal_architecture:
+  two_step_synaptic_pruning_law:
+    id: "SWM-REM-PRUNING-001"
+    rule: >
+      Skill preservation (0.0% skill drift) does not mean code monument preservation. Every REM sleep
+      cycle executes strictly in two stages against a frozen Read-Only body:
+      Step 1 (v1.x-slim): Refactor and compress existing subconscious modules using newly discovered
+      biomechanical invariants (e.g., 15.1 Nm/rad passive hip capsule, 0.038 m barefoot ball lever,
+      central 3-state SoleSense) and pass N/N baseline regression tests.
+      Step 2 (v1.(x+1).0): Weave new orthogonal motor atoms and qualia channels onto the slimmed baseline
+      and verify (N+M)/(N+M) regression tests without catastrophic forgetting.
+
+  valence_equilibrium_at_101pct_edge:
+    id: "SWM-REM-VALENCE-001"
+    problem: >
+      Learning honestly at the 99%..101% capability frontier naturally yields more falsified boundary
+      trials than mastery runs. Flat episodic averaging converts failure density into structural fear
+      (defensive Kp stiffening) and confounded blame against healthy subconscious servos.
+    three_valence_buckets:
+      bucket_1_positive_mastery_and_qualia: "Full kinematic & sensory resolution (__LEARNED episodes + zero-shot transfers)."
+      bucket_2_productive_boundary_calibration: "Extracts quiet upper/lower tactile fairway limits (<0.5 N air gap vs >=22 N premature load dump) with 0% fear stiffening."
+      bucket_3_contained_curriculum_step_down: "Collapses multi-step overload chains into 1 scope/routing card (0.0% motor parameter mutation, 0.0% blame on healthy base servos)."
+
+  differential_blame_routing:
+    id: "SWM-FALSIFIED-ROUTING-001"
+    four_autonomous_paths:
+      - "SWITCH_SUBCONSCIOUS_BLOCKS"
+      - "REPARAMETERIZE_SUBCONSCIOUS"
+      - "KEEP_SUBCONSCIOUS_FIX_CONSCIOUS_DELTA"
+      - "LEARN_FROM_SCRATCH_CONSCIOUS (ripcord scoped strictly to actively bound DOF_SIGNATURE blocks)"
+
+  registered_plantar_qualia_v140:
+    - id: "FEEL_PLANTAR_TACTILE_GLIDE_001"
+      discovery_move: "BM-01e"
+      signature: "0.3..22.0 N feather forefoot/hallux glide while opposite pillar carries >=85% body weight."
+    - id: "FEEL_PLANTAR_BILATERAL_80_20_TETHER_001"
+      discovery_move: "BM-01f_lat"
+      signature: "Continuous bilateral contact (>=60 N unloading foot) up to 80/20 lateral load share with 0 Nm arms."
+    - id: "FEEL_PLANTAR_SAGITTAL_BALL_TO_HEEL_WAVE_001"
+      discovery_move: "BM-01f_sag"
+      signature: "Parallel sagittal CoP wave recruiting +50.3 N active hallux/toe flexor gain at anterior apex."
+    - id: "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+      discovery_move: "BM-01f_arm_diag"
+      signature: "2D diagonal heel-to-ball roll transfer with quadratic shear sharing w^2/(w_L^2 + w_R^2)."
+    - id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+      discovery_move: "BM-01k & BM-01l"
+      signature: ">=200 ms simultaneous 3-pad barefoot level contact (heel + medial ball + lateral ball at 8..38 N) prior to position-driven CoM weight acceptance w_sw(cx)."

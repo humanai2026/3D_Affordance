@@ -1,0 +1,35 @@
+report_id: "mujoco_report_ab_leg_m5_bm01e_brush"
+body_api_version: "1.2.7"
+world_spec_sha8: "ec80b879"
+trajectory_sha8: "8c00c01b"
+overall_verdict: "PASS"
+compute_wall_time_ms: 37231.10000
+total_frames: 376
+duration_s: 15.66700
+hard_checklist_audit:
+  compiler_angle_radian: true
+  zero_skyhooks_verified: true
+  zero_wrist_axial_rz_verified: true
+  inertial_body_count: 42
+  verified_total_mass_kg: 60.00000
+gates:
+  gate_no_fall_pelvis_above_080m: true
+  gate_zero_anschlag_lila_strain_lt_095: true
+  gate_friction_cone_slip_lt_095: true
+  gate_lumbar_facet_twist_le_8deg: true
+  gate_visor_horizon_tilt_le_12deg: true
+  gate_9_torso_plumb_le_45mm: true
+  gate_nyquist_joint_le_10deg_per_f: true
+  bm01e_coach_brush_all_gates_pass: true
+  bm01e_stance_pillar_ge_95pct_weight: true
+  bm01e_qualia_glide_active_ge_70pct: true
+  bm01e_tuck_exit_clearance_ge_32mm: true
+  bm01e_final_stand_and_arm_stow_ok: true
+summary_metrics:
+  min_pelvis_z_m: 0.85860
+  max_torso_plumb_span_mm: 14.87900
+  peak_strain_04: 0.28190
+  peak_slip_ratio: 0.71370
+  max_visor_head_tilt_deg: 1.75500
+  max_lumbar_twist_deg: 0.57600
+  max_joint_delta_deg_per_f: 3.90500

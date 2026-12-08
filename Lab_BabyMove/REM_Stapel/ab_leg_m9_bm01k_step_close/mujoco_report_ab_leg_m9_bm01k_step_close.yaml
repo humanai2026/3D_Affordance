@@ -1,0 +1,42 @@
+report_id: "mujoco_report_ab_leg_m9_bm01k_step_close"
+body_api_version: "1.2.7"
+world_spec_sha8: "2bcf3d46"
+trajectory_sha8: "c057555c"
+overall_verdict: "PASS"
+compute_wall_time_ms: 23786.16000
+total_frames: 237
+duration_s: 9.87500
+hard_checklist_audit:
+  compiler_angle_radian: true
+  zero_skyhooks_verified: true
+  zero_wrist_axial_rz_verified: true
+  inertial_body_count: 42
+  verified_total_mass_kg: 60.00000
+gates:
+  gate_no_fall_pelvis_above_080m: true
+  gate_zero_anschlag_lila_strain_lt_095: true
+  gate_friction_cone_slip_lt_095: true
+  gate_lumbar_facet_twist_le_8deg: true
+  gate_visor_horizon_tilt_le_12deg: true
+  gate_9_torso_plumb_le_45mm: true
+  gate_nyquist_joint_le_10deg_per_f: true
+  gate_all_6_phases_completed: true
+  gate_liftoff_gated_below_5n: true
+  gate_swing_foot_clean_airborne_0n_and_ge_35mm_clr: true
+  gate_lighthouse_continuously_planted: true
+  gate_full_sole_tripod_flush_200ms_before_settle: true
+  gate_net_forward_pull_up_ge_8cm: true
+  gate_no_overstep_relaxed_sagittal_corridor: true
+  gate_relaxed_baby_lateral_span_115_to_260mm: true
+  gate_p5_relaxed_bipedal_share_and_0nm_arms: true
+  gate_arm_pole_deployed_and_stowed: true
+  gate_track_4_flight_recorder_present: true
+  gate_track_5_bio_runtime_present: true
+summary_metrics:
+  min_pelvis_z_m: 0.85060
+  max_torso_plumb_span_mm: 21.79500
+  peak_strain_04: 0.31440
+  peak_slip_ratio: 0.91560
+  max_visor_head_tilt_deg: 1.66000
+  max_lumbar_twist_deg: 0.67000
+  max_joint_delta_deg_per_f: 3.97000

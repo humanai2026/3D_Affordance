@@ -1,0 +1,26 @@
+# SWM-7a Outsourced Causal Memory v1.4 — Atom_QuietBipedalReset (0 Bytes Runtime Load)
+schema_version: "swm-7a-causal-doc-v1.4"
+rem_cycle_updated: 4
+class_id: "Atom_QuietBipedalReset"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+inheritance_split:
+  Human: "Bilateral standing reflex, exponential controller-integrator bleed to 0.0, passive 0-Nm arm relaxation check, tactile self-weighing (W_tot = soles.total_n), and proprioceptive P0 footprint tare (dx_lr0, dy_lr0) across all 10 plantar pads + optional post-step `re_tare_from_current=True` for arbitrary 2D foot stances."
+  Female: "Plumbed sagittal equilibrium over midfoot (cy ~ -0.042 m) across barefoot, socks, and flat_shoe wrappers."
+  Hannah: "Personal P0 neutral signature (dx_lr0 ~ 0.190 m) with >= 0.88..0.95 s calm 10-pad settle prior to EU-38 barefoot or flat_shoe weight shifts; verified 3.01 N final symmetry after BM-01e barefoot brush."
+why_this_cut_exists: "True zero-momentum, zero-windup equilibrium bottleneck allowing drift-free concatenation of bipedal, unipedal, distal-circle, and barefoot-tactile skills."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m1..m5 (v1.4.0): 100% drift-free P0 tare and final stand recovery across flat_shoe and barefoot moves."
+    - "smoke_rem3_m1..m5: Clean P0 tare and final stand recovery across all 5 moves (flat_shoe & barefoot)."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e): 3.007 N final L/R force difference, dx_lr = 0.1863 m."
+  falsified_contrasts:
+    - "BM-01d v1 (cdda8a24): Entering Atom_QuietBipedalReset cold from >90% single-leg load triggered a -68 Nm bilateral centering snap -> enforce both_soles > 35 N per pad and CoM near midfoot before entry."
+wakeup_interrupt_diagnostics:
+  - symptom: "Sudden lateral slip spike immediately upon entering Atom_QuietBipedalReset"
+    root_cause: "Entered directly from unilateral stance (>90% load on one foot) without running Atom_BlindFootprintReturn first."
+silent_sensory_assumptions:
+  - "Both soles are planted on level ground (>35 N per macro pad) with CoM near midfoot."
+late_binding_llm_meta_questions:
+  - "Can Atom_QuietBipedalReset serve as the top-of-squat tare and recovery anchor for BM-02?"

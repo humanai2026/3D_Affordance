@@ -1,0 +1,30 @@
+# SWM-7a Outsourced Causal Memory v1.4 — Servo_BilateralArmBalanceOutrigger (0 Bytes Runtime Load)
+schema_version: "swm-7a-causal-doc-v1.4"
+rem_cycle_updated: 4
+class_id: "Servo_BilateralArmBalanceOutrigger"
+kind: "optional_assist_servo"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+resource_and_economy_contract:
+  required_free_limbs: ["arm_L", "arm_R"]
+  zero_decay_guarantee: "Optional economy/comfort helper ONLY (SWM-CAPABILITY-ECONOMY-001). Never overwrites or degrades pure minimal 0-Nm arm capability. Instantaneously bypassed whenever hands are occupied."
+  tightrope_pole_physics_law: "Spans a calm, compliant bilateral scapular-plane inertia bar (~6.5x upper-body roll moment of inertia, Kp <= 18 Nm/rad, clav_ff = 0.18) without bird-flapping, while central tilt/twist runs through Servo_PlumbedSpineAndNeck."
+inheritance_split:
+  Human: "Dual-mode tightrope inertia bar (`pole_mode=unipedal` load-gated >=0.68..0.86 W_tot OR `pole_mode=2d_diagonal_pole` continuous C2 scapular span across 50/50 midpoint without R->L snap + optional `anterior_pitch_trim_nm`); load-gated (>= 0.68..0.86 W_tot on stance sole) smooth scapular-plane deployment (|sh_ry| ~ 1.06..1.12 rad, sh_rx ~ -0.085 rad, elbow_flex ~ 0.25 rad) and eccentric post-touchdown stow braking (< 4.5 deg/frame at 24 FPS)."
+  Female: "Scapular-plane elevation avoids glenohumeral impingement and couples cleanly with Female unilateral T6/arm sagittal bowstring compensation."
+  Hannah: "Promoted to invariante_multi_move in REM Cycle 3: verified across both alternating unipedal holds (BM-01c, flat_shoe) and dynamic barefoot lateral floor brushing (BM-01e v3 & smoke_rem3_m5, p4_arms_stowed_ok = true)."
+why_this_cut_exists: "Captures the natural human instinct to spread free arms into a quiet balance pole during demanding unipedal or barefoot tasks while keeping upper-limb recruitment 100% modular."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01f_arm_diagonal_rock_v1 (491d79d3) & bm01k_baby_step_close_v1 (07a2b02b): Continuous C2 2D pole (39.5..50.9 deg) eliminated P3 midpoint slip spike; -2.15 Nm anterior trim stabilized lighthouse step-close."
+    - "bm01c_unipedal_arm_balance_v1 (551514de) & smoke_rem3_m4: 18.38 mm plumb, 0.7196 slip, 0.0 delta."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e) & smoke_rem3_m5: Calm outrigger support throughout barefoot toe brushing + clean P4 stow."
+  falsified_contrasts:
+    - "BM-01c Attempt 1 (clav_girdle_ff_ratio = 0.72): Triggered >20% delta shoulder-shrugging ripcord -> hard D2-No-Go cap < 0.50."
+wakeup_interrupt_diagnostics:
+  - symptom: "Nyquist optical guard > 8.0 deg/frame on sh_L_ry / sh_R_ry during return"
+    root_cause: "Outriggers dropped under unbraked gravity instead of eccentric cosine stow (stow_duration_s >= 1.45 s)."
+silent_sensory_assumptions:
+  - "Both hands are empty (0 N load) and lateral shoulder workspace (~0.75 m per side) is unobstructed."
+late_binding_llm_meta_questions:
+  - "How does a single free arm act as a unilateral counterbalance in BM-04 when the opposite hand lightly touches a support block?"

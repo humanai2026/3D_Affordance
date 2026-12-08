@@ -1,0 +1,26 @@
+# SWM-7a Outsourced Causal Memory v1.4 — Atom_BlindFootprintReturn (0 Bytes Runtime Load)
+schema_version: "swm-7a-causal-doc-v1.4"
+rem_cycle_updated: 4
+class_id: "Atom_BlindFootprintReturn"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+inheritance_split:
+  Human: ">=35 mm entry hover-align check, airborne-only (<1 N) 2D inter-ankle (dx, dy) footprint trim frozen on contact, cushioned abduction support (35..40 N gate) preventing medial collapse at First-Touch (16..28 N), contact-gated CoM-driven bilateral pillar blend (fn_sw >= 14 N), and post-First-Touch outrigger stow trigger."
+  Female: "Smooth Trendelenburg abductor retention across First-Touch preventing pelvic drop."
+  Hannah: "Returns within 2..9.5 mm of her P0 footprint completely blind (0% world coordinates) across all 5 consolidated moves (BM-01 shoe, BM-01 barefoot, BM-01b post-circle, BM-01c arm outriggers, and BM-01e post-tactile-brush)."
+why_this_cut_exists: "Couples blind vertical touch-down, contact-confirmed medial CoM return, and eccentric assist-arm stowing into one bumpless unit."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m1..m5 (v1.4.0): Seamless blind return across all 5 unipedal, circle, outrigger, and tactile-brush moves."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e) & smoke_rem3_m5: Native DEFAULT_PARAMS accepted P2_unweight_tuck (48.2 mm hover) with zero code patches and settled to 3.01 N bipedal symmetry."
+  falsified_contrasts:
+    - "bm01e_v2_r3 (963dea1f): Forcing subphase='return' directly with an untucked/extended leg caused lateral wedging -> validated the >=35 mm unloaded hover-tuck precondition."
+    - "REM-3 Step-1 Diag (Report 2): Dropping touchdown abduction cushion from 35 N to 6.5 N dropped the 12.5 kg leg medially on First-Touch -> asymmetric physics law: unweight < 6.5 N on liftoff, cushion < 35..40 N on landing."
+wakeup_interrupt_diagnostics:
+  - symptom: "Lateral skating or fall during P4b/P9c return"
+    root_cause: "Bypassed P4a/P9a >= 35 mm hover descent or shifted CoM before fn_sw >= 14..16 N contact confirmation."
+silent_sensory_assumptions:
+  - "Landing floor height matches planted stance foot height (delta_z == 0)."
+late_binding_llm_meta_questions:
+  - "How cleanly does Atom_BlindFootprintReturn adapt to BM-03 (backward lunge) by replacing (dx_lr0, dy_lr0) with a posterior step target + forefoot-first touch-down?"

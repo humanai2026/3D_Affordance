@@ -1,0 +1,40 @@
+report_id: "mujoco_report_ab_leg_m7_bm01f_sag_rock"
+body_api_version: "1.2.7"
+world_spec_sha8: "101d95ec"
+trajectory_sha8: "767de808"
+overall_verdict: "PASS"
+compute_wall_time_ms: 36629.77000
+total_frames: 364
+duration_s: 15.16700
+hard_checklist_audit:
+  compiler_angle_radian: true
+  zero_skyhooks_verified: true
+  zero_wrist_axial_rz_verified: true
+  inertial_body_count: 42
+  verified_total_mass_kg: 60.00000
+gates:
+  gate_no_fall_pelvis_above_080m: true
+  gate_zero_anschlag_lila_strain_lt_095: true
+  gate_friction_cone_slip_lt_095: true
+  gate_lumbar_facet_twist_le_8deg: true
+  gate_visor_horizon_tilt_le_12deg: true
+  gate_9_torso_plumb_le_45mm: true
+  gate_nyquist_joint_le_10deg_per_f: true
+  gate_all_7_phases_completed: true
+  gate_both_soles_continuously_planted_ge_250n: true
+  gate_all_4_heel_ball_pads_grounded_ge_32n: true
+  gate_bilateral_50_50_symmetry_le_6pct_drift: true
+  gate_p2_forefoot_ball_ratio_66_to_84pct: true
+  gate_p4_heel_anchor_ball_ratio_15_to_27pct: true
+  gate_p2_vs_p4_hallux_grip_gain_ge_12n: true
+  gate_p6_final_midfoot_32_to_44pct: true
+  gate_arms_strictly_0nm_pure_minimal: true
+  gate_max_world_sole_clearance_ok: true
+summary_metrics:
+  min_pelvis_z_m: 0.87310
+  max_torso_plumb_span_mm: 7.59800
+  peak_strain_04: 0.19140
+  peak_slip_ratio: 0.01350
+  max_visor_head_tilt_deg: 0.53000
+  max_lumbar_twist_deg: 0.01100
+  max_joint_delta_deg_per_f: 0.17700

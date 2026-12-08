@@ -1,0 +1,55 @@
+# SWM-SELF-TOUCH-001 — Supine Bidirectional Self-Perception & Somatosensory Body-Schema Roadmap
+spec_id: "SWM-SELF-TOUCH-001"
+related_qualia_spec: "SWM-QUALIA-002"
+version: "0.9-roadmap"
+date: "2026-12-08"
+domain: "Developmental Embodied AI / Self-Touch & Physical Empathy Grounding"
+status: "ROADMAP_SPECIFICATION (Stage W0 Preparation)"
+
+motivation_and_gap_in_current_ai:
+  standard_benchmark_blindspot: >
+    In conventional humanoid simulation benchmarks, self-collision is either disabled or penalized as a
+    failure state, and manipulation is trained exclusively against inert external rigid blocks. An inert
+    steel block is sensorily mute; a fragile object breaks irreversibly on first error.
+  developmental_biology_insight: >
+    Human infants calibrate their body schema and force sensitivity in supine posture (0% balance/fall
+    load) by bringing their legs into their visual field and touching, grasping, and gently pulling their
+    own shins, feet, and toes — where active motor sender (hand) and passive tissue receiver (foot/joint
+    capsule) belong to the same nervous system at the exact same millisecond.
+
+architectural_mechanism:
+  posture_and_w0_unlocks:
+    base_pose: "supine_mat (back and occiput stably supported on lab mat; 0% toppling risk)"
+    hand_morphology: "hand_mode='5finger' (outside-in CMC-1 thumb opposition, biological wrist Kp <= 65 Nm/rad, arm <= 58 Nm/rad)"
+    selective_self_collision_whitelist: >
+      Explicit MuJoCo contact pairs enabled in W0 between active hand/thumb/finger pads and lower-limb
+      segments (shank, dorsal foot, plantar sole pads, forefoot ball, hallux).
+  closed_loop_bidirectional_qualia:
+    equation: "Actio_Sender(Hand) == Eigen_Reactio_Receiver(Foot)"
+    active_sender_channels:
+      - "02_Space_Muscles: active finger/thumb/arm actuator effort"
+      - "03_Space_Extero_Tactile (palmar/fingertip pads -Y_pad): outbound normal contact force F_N"
+    passive_receiver_channels:
+      - "03_Space_Extero_Tactile (plantar/hallux pads): simultaneously felt inbound pressure distribution"
+      - "04_Space_Internal_Strain (MTP, ankle, knee, hip capsules): continuous elastic tissue resistance below pain threshold (< 0.85, strictly below 0.95 'Anschlag Lila')"
+      - "Dorsal mat pressure pads: pelvic rolling feedback during gentle leg pull"
+    selective_tension_partition: >
+      Reaching arm/hand operates in active `tense_anchor_zones`, while the grasped leg MUST remain in
+      passive `relaxed_pendulum_zones` (0 Nm active resistance) so the brain measures true tissue compliance
+      rather than fighting its own position controller.
+
+subconscious_impact_in_rem_sleep:
+  1_closed_body_metric_calibration: >
+    Fuses visual gaze (`Eye_Rig_2DOF <= 25 deg`), arm forward kinematics, and leg forward kinematics at the
+    shared contact point, eliminating kinematic chain drift without external world-coordinate cheats.
+  2_internal_force_to_strain_prior_physical_empathy: >
+    During subsequent REM consolidation, co-occurring sender force (N) and receiver capsule strain (04)
+    distill into an intrinsic somatic scale of how mechanical force feels on living tissue — forming the
+    subconscious foundation for gentle object manipulation and safe human-robot physical interaction.
+
+curriculum_stepping_stones:
+  BM_S0: "Supine mat tare & effortless leg lift into <= 25 deg visual comfort cone (Strain < 0.45)."
+  BM_S1: "Collision-free U-funnel hand approach & gentle First-Touch (0.5..4.0 N) on own sole/hallux."
+  BM_S2: "Opposed thumb-finger grasp & compliant MTP toe mobilization against elastic capsule resistance (< 0.85 Strain)."
+  BM_S3: "Closed self-force loop: gentle 10..20 N hand pull on passive relaxed leg with coupled pelvic roll on dorsal pads."
+  BM_S4: "Symmetric bimanual two-hand-two-foot hold (foundational closed-chain precursor to bimanual counter-hold BM-06)."

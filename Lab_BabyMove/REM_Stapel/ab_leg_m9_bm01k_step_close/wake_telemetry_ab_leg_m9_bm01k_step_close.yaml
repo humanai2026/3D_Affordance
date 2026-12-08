@@ -1,0 +1,12 @@
+# SWM-7a Wake Equality Telemetry — ab_leg_m9_bm01k_step_close
+episode_id: "ab_leg_m9_bm01k_step_close"
+candidates_evaluated: ["Atom_StepCloseToLighthouse", "Servo_UnipedalSphericalPillar", "Servo_PlumbedSpineAndNeck", "Servo_BilateralArmBalanceOutrigger"]
+physics_verdict: "PASS"
+algorithmic_ast_eq: 1.0
+parametric_eq: 1.0
+topological_jaccard_eq: 1.0
+sensor_echo_eq: 1.0
+overall_conscious_delta: 0.0
+adaptation_verdict: "DIRECT_HIT_WHITELIST_BOOST"
+ripcord_triggered: false
+sensor_echo_details: []

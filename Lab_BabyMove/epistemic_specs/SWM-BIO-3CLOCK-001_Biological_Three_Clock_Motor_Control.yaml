@@ -1,0 +1,61 @@
+# SWM-BIO-3CLOCK-001 — Biological Three-Clock Real-Time Motor Control & Sawhorse Truss Law
+spec_id: "SWM-BIO-3CLOCK-001"
+version: "1.1.3"
+date: "2026-12-07"
+domain: "Embodied Motor Control / Multi-Rate Neuromuscular Physics"
+status: "VERIFIED_IN_MUJOCO_AND_BLENDER"
+
+epistemic_arc:
+  1_blind_baseline_null_hypothesis:
+    assumption: >
+      Standard RL and robotics controllers sample exact simulator state and command instantaneous
+      joint torques at a flat 1000 Hz physics rate, assuming cortical planning and spinal reflexes
+      share one synchronous, zero-lag clock.
+    observed_failure_mode: >
+      Produces thousands of unbiological 1 -> 0 -> 1 torque sign flips per episode, masks cortical
+      phase lag (~70 ms at 10-14 Hz), and causes violent D-term oscillation or unloaded foot kick-out
+      when conscious controllers attempt to stabilize a 60 kg inverted pendulum directly.
+
+  2_measurement_methodology:
+    setup: >
+      Wrapped frozen Read-Only subconscious v1.4.0 (9 moves) and conscious wake controller BM-01l Part 1/2
+      in BioNerveMuscleBridge (wake_runtime.py v1.1.3) with dual 24-FPS flight-recorder telemetry
+      (track_4_conscious_vs_subconscious + track_5_bio_runtime).
+    clock_domains:
+      clock_0_physics_and_muscle_1000hz:
+        dt_s: 0.001
+        model: "Dual Agonist-Antagonist Hill activation pair per DOF (tau_act = 20 ms, tau_deact = 45 ms; tau_net = m_pos - m_neg)"
+      clock_1_spinal_subconscious_bus_200hz:
+        dt_s: 0.005
+        model: "Strict 0% MuJoCo reads between 5 ms ticks; causal Ia-spindle & vestibular First-Order Hold (q(t) = q0 + qvel0*dt_since) + strict 200 Hz contact ZOH"
+      clock_2_cortical_attention_1_to_24hz:
+        resting_hz: 2.0
+        active_peak_hz: 24.0
+        model: "Relativistic setpoint rate ceiling (gamma = attention_hz / 24.0) + ascending thalamic gate-completion interrupt (1/24 s refractory period)"
+
+  3_empirical_ist_findings:
+    ab_baseline_on_unmodified_v140:
+      zero_shot_green_moves: ["M1_shoe", "M2_barefoot", "M3_foot_circle", "M4_arm_outrigger", "M6_lat_rock", "M7_sag_rock"]
+      slew_spike_reduction_pct: "95.0 .. 98.5"
+      muscle_sign_flips_per_episode: "0 .. 2 (down from >1000 raw sample oscillations)"
+      scheduled_rem5_phase_lead_recalibration: ["M5_brush", "M8_diagonal_2d", "M9_step_close (~30-40 ms earlier CoM velocity braking lead)"]
+    native_3clock_milestone_bm01l_part1:
+      episode_id: "bm01l_part1_anterior_probe_return_v2"
+      verdict: "15/15 GATES GREEN PASS"
+      anterior_probe_step_cm: 16.79
+      tripod_flush_dwell_ms: 604.8
+      mean_attention_hz: 10.83
+      slew_spike_reduction_pct: 97.61
+
+  4_derived_causal_laws:
+    SWM_SPINDLE_LATCH_001: >
+      At swing-to-tactile touchdown, never latch spinal spindle targets onto measured joint angle q_now
+      (which annihilates active spring preload Kp*(q_des - q_now) and pulls the foot off the floor).
+      Latch bumplessly onto filtered q_des (0.000 Nm force jump) and modulate vertical probe force via
+      post-clamp coupled 2-joint kinematics (dh = -0.50 * dk_act, 0.0 mm horizontal scrub).
+    SWM_CLOCK_DOMAIN_TRUSS_001: >
+      Never place stiff 60 kg inverted-pendulum or derivative (D) feedback inside the slow 10-24 Hz
+      cortical loop (~70 ms phase lag induces instability). Fast stabilization belongs exclusively in
+      200 Hz spinal spindles: two planted feet with softly flexed knees (~8-20 deg, never 0.0 rad
+      hyperextension lock) form a closed sawhorse truss (~1,670 N/m passive restoring stiffness > 2.3x
+      gravitational toppling rate 718 N/m), across which 10-12 Hz consciousness smoothly shifts equilibrium.

@@ -1,0 +1,10 @@
+guard_id: "swm_rsi2_24fps_guard_swm_bm01l_part1_anterior_probe_return_v2"
+world_spec_sha8: "37575ea4"
+overall_guard_verdict: "PASS"
+max_joint_delta_deg_per_frame: 4.00629
+worst_joint_name: "sh_R_ry"
+worst_joint_frame: 63
+joint_limit_deg_per_frame: 8.00000
+max_head_vestibular_delta_deg_per_frame: 0.49558
+worst_head_frame: 180
+head_vestibular_limit_deg_per_frame: 2.30000
