@@ -1,0 +1,258 @@
+# SWM Versiegeltes Kopfbild v1.5 (LEARNED) — Wake-7: Full Chained Barefoot Forward Step (Part 1: 0 -> 50/50)
+# Episode ID: bm01l_full_chained_step_v1 | World SHA8: 456454a4 | Trajectory SHA8: 178b9eef
+0_meta:
+  schema_version: "1.5"
+  action_id: "bm01l_full_chained_step_v1"
+  curriculum_stage: "Wake-7 (BM-01l/n Full Chained Barefoot Forward Step Part 1: neutral_stand -> +16.31cm Probe -> 50/50 Diagonal Stand)"
+  status: "gelernt"
+  sealed_date: "2026-12-14"
+  baby_walk_parameters:
+    law: "SWM-METHOD-008a"
+    routine_overlap: 0.0
+    corner_shave: 0.0
+    no_240_frame_corset: true
+    state_confirmed_phase_transitions_only: true
+  single_open_layer_declaration:
+    law: "SWM-SINGLE-OPEN-LAYER-001 & SWM-BLACKBOX-API-001"
+    open_layer: "CONSCIOUS_ONLY (conscious_bm01l_chained_step.py, 94 core LOC)"
+    body_stack_read_only: "human.py v1.2.7 + hannah.py v1.2.0 + barefoot_rig.py v1.1.0 (READ-ONLY)"
+    subconscious_read_only: "oo_subconscious_index.yaml v1.5.1 (Seal d25cc7ca, 13 blocks READ-ONLY)"
+    wake_runtime_read_only: "wake_runtime.py v1.2.0 (bio_3clock 1000/200/2..24 Hz READ-ONLY)"
+  single_world_handshake:
+    world_spec_filename: "meta_bm01l_full_chained_step_v1_world.json"
+    world_spec_sha256: "456454a4"
+    audit_trace_ref: "mujoco_report_bm01l_full_chained_step_v1.yaml (trajectory_sha8: 178b9eef)"
+    start_pose: "neutral_stand"
+    footwear_mode: "barefoot"
+    tier: "baby"
+  lab_autonomy_law:
+    rule: "Lab First, Scene Follows"
+    enforcement: "100% freestanding barefoot motor-learning lab on unmanipulated parquet; 0% film coordinates, 0% world-coordinate sensors in controller (SWM-METHOD-008c)."
+  time_budget_feasibility:
+    fps: 24
+    settle_seconds: 0.85
+    max_seconds: 19.0
+    measured_duration_s: 10.833
+    measured_frames: 260
+    measured_max_joint_delta_deg_per_frame: 6.187
+    verdict: "VERIFIED_FIRST_SHOT_GREEN_PASS"
+  innate_organism_invariants:
+    controlled_force_servant_cascade:
+      level_0_controlled_force_master: "Shifted body weight smoothly from 100% right barefoot stance onto a newly probed +16.31 cm anterior left barefoot tripod up to 2.78 N 50/50 diagonal equilibrium without slip spike or rear heel liftoff."
+      level_1_active_contact_pads: "10-pad EU-38 naked soles: right heel maintained >= 250.01 N throughout P2; left sole transitioned AIRBORNE_HOVER (51.9 mm clearance) -> 605 ms 3-pad tripod flush (17.0 N mean) -> 295.51 N / 292.73 N diagonal stand."
+      level_2_distal_foot_and_ankle_servant: "Unclamped right ankle dorsiflexion + subtalar roll (ankle_rom boundary stress 0.9079 triggering healthy 200 Hz vigilance boost 0.7899 while keeping Hill strain low at 0.2904)."
+      level_3_proximal_nullspace_servant: "2-joint knee-hip suspension keeping front knee >= 0.1279 rad (0% hyperextension lock), torso plumb 21.15 mm, visor tilt 2.947 deg, and bilateral arm outrigger stowed cleanly at end of P3."
+    cmc1_rotary_saddle_and_thumb_gate_law:
+      thumb_participation_gate: "parked_passive"
+      hands_state: "Both hands empty (0.0 N external contact); wrists and forearms in relaxed_zones."
+    data_space_collections:
+      - "00_Stage_Cams_and_Rig"
+      - "01_Space_Volume"
+      - "02_Space_Muscles"
+      - "03_Space_Extero_Tactile"
+      - "04_Space_Internal_Strain (peak 0.2904 << 0.95 Anschlag-Lila)"
+  open_extensions:
+    dual_embodied_perspectives:
+      shared_physical_invariant: "Part 1 (0 -> 50/50 load acceptance) of a cautious barefoot forward step preserves a flat rear heel (measured heel_R >= 250.01 N) as a reversible static safety triangle while advancing the CoM onto a confirmed 3-pad anterior tripod (+16.31 cm dy, +18.72 cm dx) into a sprung 2D diagonal 50/50 stance (295.51 N vs. 292.73 N)."
+      human_carbon_embodiment: "During cautious conscious stepping (Froude -> 0), the rear right foot stays completely flat on the floor and forward CoM progression rides over progressive passive calf/Achilles dorsiflexion stretch until the front left foot accepts load; as subconscious walking speed increases toward brisk walking, jogging, and sprinting, rear MTP Heel-Off phase advances progressively earlier and stride length scales upward."
+      silicon_3clock_embodiment: "P0/P1 ran at 2.0 Hz resting window gaze via Atom_QuietBipedalReset and Atom_UnipedalAnteriorStepProbe(return_to_parallel=False); P2 bridged 17.0 N -> 94.46 N at 10.0 Hz base attention (modulated by 200 Hz ankle_rom vigilance boost up to 0.7899) via 200 Hz rear Servo_UnipedalSphericalPillar(blend=1.0, |x_goal| <= 0.050 m) against 8 bumplessly latched 200 Hz front-leg ConsciousSpindleTargets (Kp <= 44 Nm/rad, min knee 0.1279 rad); at 94.46 N front load, P3 released 100% of conscious spindles at 2.0 Hz into Atom_QuietBipedalReset(re_tare_from_current=True) + parallel is_stowing=True arm stow, finishing in 72 total cortical cycles (6.591 Hz mean) with 0 muscle sign flips and 2.78 N final symmetry."
+    locomotion_heel_off_phase_continuum:
+      observation_origin: "Thomas somatic desk check (2026-12-14)"
+      froude_scaling_hypothesis: "Heel-off timing phi_heel_off(v) shifts continuously with Froude number Fr = v^2/(g*L): post-touchdown (>50% front load) in cautious conscious stepping (verified here in Wake-7 with min heel_R = 250.01 N), pre-50/50 push-off in brisk subconscious walking (BM-03), zero double-support in jogging, and pure forefoot SLIP without heel contact in sprinting."
+1_epistemic_context:
+  sources_consulted:
+    llm_priors: "Broad Froude phase-advance continuum and capture-point corridor heuristic."
+    conscious_episodes:
+      - "bm01l_part1_anterior_probe_return_v2 (REM-5)"
+      - "bm01n_stepdown_early_subconscious_handover_v1 (REM-6)"
+    subconscious_oo_classes: "oo_subconscious_index.yaml v1.5.1 (Seal d25cc7ca, zero-peek SWM-BLACKBOX-API-001)."
+  oo_gap_bindings:
+    - class_id: "Atom_QuietBipedalReset"
+      usage_phases:
+        - "P0_quiet_parallel_tare"
+        - "P3_diagonal_sprung_settle"
+      closed_gap: "Parallel p0_baseline tare + live abs(dy_lr)=0.1631m > 0.06m branch into 200 Hz 2D diagonal sprung-mass 50/50 settle (2.78 N final force diff)."
+      provenance_status: "PROVEN_REM_STAIR"
+      trust_capture_basin:
+        front_sole_load_n:
+          - 88.0
+          - 240.0
+        measured_entry_front_n: 94.46
+        release_attention_hz: 2.0
+    - class_id: "Atom_UnipedalAnteriorStepProbe"
+      usage_phases:
+        - "P1_anterior_step_probe_stitch"
+      closed_gap: "+16.31 cm forward probe, 605 ms 3-pad barefoot tripod flush @ 17.0 N mean, stitch handoff to bus.ctx['handoff']."
+      provenance_status: "PROVEN_REM_STAIR"
+      trust_capture_basin:
+        probe_sole_n_window:
+          - 8.0
+          - 38.0
+        measured_mean_n: 17.0
+        release_attention_hz: 2.0
+    - class_id: "Servo_UnipedalSphericalPillar + 8 ConsciousSpindleTargets (P2 Bridge)"
+      usage_phases:
+        - "P2_dual_embodied_glide_bridge"
+      closed_gap: "Bridged 17.0 N stitch touch to 94.46 N capture basin while preserving 250.01 N flat right heel and >= 0.1279 rad front knee flexion."
+      provenance_status: "UNCONSOLIDATED_FRONTIER -> VERIFIED_CANDIDATE_FOR_REM7_STEP_OPEN_ATOM"
+      trust_capture_basin:
+        cortical_attention_hz: 10.0
+        exit_front_load_gate_n: 88.0
+        measured_exit_n: 94.46
+    - class_id: "Servo_BilateralArmBalanceOutrigger + Servo_PlumbedSpineAndNeck"
+      usage_phases:
+        - "P0..P3_continuous_carriers"
+      closed_gap: "21.15 mm torso plumb, 2.947 deg max visor tilt, and full 0 Nm arm stow at end of P3."
+      provenance_status: "PROVEN_REM_STAIR"
+      trust_capture_basin:
+        arm_kp_max: 18.0
+        stow_in_p3: true
+  object_familiarity:
+    environment_class: "calibrated_instance (flat lab parquet, barefoot EU-38 5-pad sole rig)"
+    context_boundary_check: "Verified freestanding transition from symmetric neutral_stand into staggered 2D diagonal footprint (dy=0.1631 m, dx=0.1872 m)."
+  body_state:
+    entity: "Hannah (1.68 m, 60.0 kg, +1.20 kg T6 anterior preload)"
+    laterality: "Right-dominant (R pillar, L anterior step foot)"
+    measured_strain_safety: "peak_strain_04 = 0.2904 (70% safety margin below 0.95 Anschlag-Lila)."
+2_intentional_chain:
+  why: "Complete and seal Wake-7 full chained barefoot forward step (Part 1: 0 -> 50/50) with high cortical economy."
+  what: "Stepped left foot +16.31 cm forward / +18.72 cm lateral, confirmed 605 ms 3-pad tripod, glided CoM into 94.46 N capture basin over a flat 250.01 N rear heel, and settled at 295.51 N / 292.73 N (2.78 N diff) with arms stowed."
+  trust_handover_corridor:
+    law: "SWM-AI-TRUST-001 & SWM-AI-TRUST-001b"
+    measured_handover_front_n: 94.46
+    measured_handover_rear_heel_n: 250.01
+    measured_mean_attention_hz: 6.591
+    measured_total_attention_cycles: 72
+    measured_overall_conscious_delta_on_bound_blocks: 0.0
+  controlled_force_envelope:
+    max_rotational_kp_nm_per_rad: 58.0
+    controller_max_kp_used: 44.0
+    p2_rear_pillar_x_goal_cap_m: 0.05
+  how_phases:
+    - phase_id: "P0_quiet_parallel_tare"
+      frames_approx:
+        - 0
+        - 43
+      verdict: "PASS"
+    - phase_id: "P1_anterior_step_probe_stitch"
+      frames_approx:
+        - 44
+        - 180
+      verdict: "PASS (605 ms tripod @ 17.0 N)"
+    - phase_id: "P2_dual_embodied_weight_glide_bridge"
+      frames_approx:
+        - 181
+        - 218
+      verdict: "PASS (94.46 N capture basin, 250.01 N rear heel)"
+    - phase_id: "P3_diagonal_sprung_settle_and_arm_stow"
+      frames_approx:
+        - 219
+        - 259
+      verdict: "PASS (2.78 N final force diff, arms stowed)"
+3_active_sensor_gates:
+  all_13_gates_green: true
+  gate_results:
+    gate_no_fall_pelvis_above_080m: true
+    gate_zero_anschlag_lila_strain_lt_095: true
+    gate_friction_cone_slip_lt_095: true
+    gate_lumbar_facet_twist_le_8deg: true
+    gate_visor_horizon_tilt_le_12deg: true
+    gate_9_torso_plumb_le_45mm: true
+    gate_nyquist_joint_le_10deg_per_f: true
+    p1_anterior_stitch_reached: true
+    p2_capture_basin_88n_reached: true
+    p2_flat_rear_heel_preserved: true
+    p2_front_knee_no_hyperext: true
+    p3_diagonal_50_50_settled: true
+    strain_below_anschlag_lila: true
+4_force_and_physics:
+  gravity_relation: "quer_zu_g_and_mit_g_controlled_transfer (588.24 N verified total ground reaction at end)"
+  counter_inertia_anchor: "Flat right EU-38 barefoot tripod (min heel_R = 250.01 N) -> 2D diagonal two-foot sprung-mass truss (dy=0.1631 m, dx=0.1872 m)."
+  measured_loads:
+    p1_mean_feeler_load_n: 17.0
+    p2_handover_front_n: 94.46
+    p2_min_rear_heel_n: 250.01
+    p3_final_left_n: 295.51
+    p3_final_right_n: 292.73
+    p3_final_force_diff_n: 2.78
+5_expected_feeling:
+  exteroceptive_skin:
+    qualia_primary: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001 (confirmed 0.605 s @ 17.0 N)"
+    qualia_secondary: "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001 (confirmed 94.46 N -> 295.51 N / 292.73 N)"
+  proprioceptive_body:
+    muscles_02: "Smooth Hill agonist-antagonist actuation (96.7% slew reduction, 0 muscle sign flips, peak cocontraction 4.262 Nm)."
+    internal_strain_04: "Peak internal strain 0.2904 (calm, green/amber comfort zone); right ankle inversion/dorsiflexion reached 0.9079 normalized ROM boundary stress, eliciting an authentic 0.7899 200 Hz vigilance wakeup."
+6_ist_and_delta:
+  status_note: "SEALED_LEARNED_FIRST_SHOT_WAKE_7_PASS"
+  ist_mensch: "Authentic cautious baby forward step (10.833 s / 260 frames): calm weight shift onto right leg with smooth arm outrigger spread, clean +16.31 cm left foot placement, noticeable cute 'baby wobble' double arm-pump around t=7.3..8.5 s during the P1->P2 seam plus slightly wide 18.72 cm lateral lane, followed by rock-solid 50/50 diagonal settling and clean arm lowering."
+  human_qs_timeline:
+    - "f_000..f_043 (0.00..1.80s): DUNKELGRUEN [Quiet symmetric neutral_stand tare]"
+    - "f_044..f_174 (1.80..7.25s): DUNKELGRUEN [Smooth right-pillar shift, scapular arm spread, +16.31cm swing & soft 3-pad barefoot touchdown]"
+    - "f_175..f_205 (7.25..8.55s): GELB_BABY_CHARAKTER [Authentic BabyMove seam wobble: internal outrigger inside Atom_UnipedalAnteriorStepProbe began stowing when tripod load 17.0 N crossed return_touch_stow_gate_n=16.0 N, then re-opened smoothly when P2 activated bus outrigger False->True; zero physics violation, ideal REM-7 seam-smoothing target]"
+    - "f_206..f_259 (8.55..10.83s): DUNKELGRUEN [Smooth diagonal CoM arrival, 2.78 N 50/50 two-foot equilibrium & clean bilateral arm stow]"
+  ist_physik:
+    overall_verdict: "PASS"
+    duration_s: 10.833
+    total_frames: 260
+    min_pelvis_z_m: 0.8557
+    max_torso_plumb_span_mm: 21.15
+    max_visor_head_tilt_deg: 2.947
+    max_lumbar_twist_deg: 0.472
+    max_joint_delta_deg_per_f: 6.187
+    min_front_knee_rad: 0.1279
+    peak_strain_04: 0.2904
+    wake_mean_attention_hz: 6.591
+    wake_attention_cycles: 72
+    wake_peak_vigilance: 0.7899
+    wake_peak_boundary_stress: 0.9079
+    wake_peak_boundary_channel: "ankle_rom"
+    wake_slew_reduction_pct: 96.7
+    wake_muscle_sign_flips: 0
+    wake_peak_lag_nm: 10.244
+    wake_peak_lag_joint: "ankle_R_ry"
+    wake_peak_cocontraction_nm: 4.262
+    overall_conscious_delta: 0.0
+    adaptation_verdict: "DIRECT_HIT_WHITELIST_BOOST"
+  ist_taktil:
+    probed_dy_m: 0.1631
+    probed_dx_m: 0.1872
+    tripod_flush_dwell_s: 0.605
+    p1_mean_feeler_load_n: 17.0
+    p2_handover_front_n: 94.46
+    p2_min_rear_heel_n: 250.01
+    final_left_n: 295.51
+    final_right_n: 292.73
+    final_force_diff_n: 2.78
+    peak_slip_ratio: 0.7121
+  ist_feeling: "Clear barefoot 3-pad water-level confirmation under left sole (17.0 N for 605 ms), deep grounded security in right heel (250.01 N) accompanied by noticeable lateral/dorsiflexion ankle stretch on the right pillar (ankle_rom boundary stress 0.908 waking 200 Hz vigilance to 0.79 without tendon pain, strain=0.29), yielding effortlessly into an almost dead-even 2.78 N 50/50 two-foot stand."
+  four_layer_cot_root_cause:
+    layer_1_kopfbild_denkfehler: "No balance or physics error (13/13 gates PASS on shot 1). Visual seam finding for REM-7: Atom_UnipedalAnteriorStepProbe(return_to_parallel=False) uses default return_touch_stow_gate_n=16.0 N on its internal arm outrigger; at 17.0 N tripod feeler load (t=7.3..7.9 s), the arms started lowering prematurely and re-spread on P2 bus outrigger activation (False->True reset). In REM-7, fusing P1+P2+P3 into Atom_BarefootAnteriorStepOpen or disabling internal stow when return_to_parallel=False eliminates the double arm pump completely."
+    layer_2_welt_geometriefehler: "None (0.0 — unmanipulated flat parquet world 456454a4)."
+    layer_3_physik_mapper_artefakt: "None (0% skyhooks, 96.7% Hill slew reduction, 0 muscle sign flips)."
+    layer_4_darstellungs_artefakt: "None (Blender WORKBENCH hull, sole pads, spine, and visor ray rendered cleanly)."
+  causal_blame_split: null
+  next_wake_routing_decision: null
+  oo_utility_evaluation:
+    - class_id: "Atom_QuietBipedalReset"
+      utility_delta: "+"
+      verdict: "WHITELIST_BOOST (REM-6 live abs(dy_lr)>0.06m 2D diagonal suspension settled freestanding post-step stance to 2.78 N force diff!)"
+    - class_id: "Atom_UnipedalAnteriorStepProbe"
+      utility_delta: "+"
+      verdict: "WHITELIST_BOOST (+16.31 cm probe & 605 ms tripod stitch spot-on; REM-7 note: suppress internal return_touch_stow_gate_n arm stow when return_to_parallel=False)."
+    - class_id: "Servo_UnipedalSphericalPillar"
+      utility_delta: "+"
+      verdict: "WHITELIST_BOOST (carried P2 diagonal glide within |x_goal|<=0.050 m while preserving 250.01 N flat right heel)."
+    - class_id: "Servo_BilateralArmBalanceOutrigger"
+      utility_delta: "+"
+      verdict: "WHITELIST_BOOST (clean final P3 stow via REM-6 is_stowing_override fix)."
+    - class_id: "Servo_PlumbedSpineAndNeck"
+      utility_delta: "+"
+      verdict: "WHITELIST_BOOST (21.15 mm max plumb span, 0.472 deg max lumbar twist)."
+  delta_by_block:
+    block_0_time_and_meta: "Completed in 10.833 s (260 frames), right inside expected [9.0, 14.5] s window."
+    block_1_provenance_and_economy: "0.0 conscious delta on all 5 bound subconscious blocks; 72 cortical cycles (6.591 Hz mean)."
+    block_2_trust_handover: "Handed over at 94.46 N front load (target >= 88.0 N) with 100% spindle release; double arm-pump seam at P1->P2 logged for REM-7."
+    block_3_sensor_gates: "13/13 gates PASS; min front knee 0.1279 rad (target >= 0.125 rad)."
+    block_4_forces: "Final symmetry 2.78 N (target <= 45.0 N — 16x tighter than required!); min rear heel 250.01 N (target >= 25.0 N — 10x margin)."
+    block_5_feeling_and_vigilance: "Peak internal strain 0.2904 (below expected 0.35..0.62); 200 Hz ankle_rom vigilance channel woke up organically to 0.7899 during diagonal ankle roll."
+  schema_extension_needed: false

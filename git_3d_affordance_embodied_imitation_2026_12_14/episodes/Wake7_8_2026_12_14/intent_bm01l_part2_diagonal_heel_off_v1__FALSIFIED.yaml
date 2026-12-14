@@ -1,0 +1,120 @@
+# SWM Versiegeltes Kopfbild v1.5 (FALSIFIED) — Wake-8 Attempt 1: Sequential Flat-Shift Trap
+# Episode ID: bm01l_part2_diagonal_heel_off_v1 | World SHA8: 8806aad2 | Trajectory SHA8: 03086bf9
+0_meta:
+  schema_version: "1.5"
+  action_id: "bm01l_part2_diagonal_heel_off_v1"
+  curriculum_stage: "Wake-8 Attempt 1 (FALSIFIED in P1: Flat-Sole Shift Trap & Diagonal Boundary Mismatch before MTP Heel-Off)"
+  status: "falsified_episode"
+  sealed_date: "2026-12-14"
+  single_world_handshake:
+    world_spec_filename: "meta_bm01l_part2_diagonal_heel_off_v1_world.json"
+    world_spec_sha256: "8806aad2"
+    audit_trace_ref: "mujoco_report_bm01l_part2_diagonal_heel_off_v1.yaml (trajectory_sha8: 03086bf9)"
+    start_pose: "diagonal_stand_L_fwd"
+    footwear_mode: "barefoot"
+    tier: "baby"
+  time_budget_feasibility:
+    fps: 24
+    settle_seconds: 0.85
+    max_seconds: 22.0
+    measured_duration_s: 2.875
+    measured_frames: 69
+    verdict: "FALSIFIED_AT_2P875S_DURING_P1_FLAT_SHIFT"
+1_epistemic_context:
+  sources_consulted:
+    subconscious_oo_classes: "oo_subconscious_index.yaml v1.5.1 (Seal d25cc7ca)"
+    observed_video_inversion: "http://www.youtube.com/watch?v=STid7VpllMY (SWM-EMBODIED-IMITATION-001)"
+  oo_gap_bindings:
+    - class_id: "Atom_QuietBipedalReset"
+      usage_phases:
+        - "P0_diagonal_50_50_tare"
+      provenance_status: "PROVEN_REM_STAIR"
+      observed_outcome: "PASS (Frames 0..20 calm 309.95 N / 278.68 N diagonal tare, plumb 17.89 mm)."
+    - class_id: "Atom_ShiftToSingleSupport"
+      usage_phases:
+        - "P1_upright_hip_glide_to_front_pillar"
+      provenance_status: "MISCLASSIFIED_AS_PROVEN_STAIR (actually UNCONSOLIDATED_FRONTIER for feeler_handoff_mode=True in staggered diagonal_stand_L_fwd!)"
+      observed_outcome: "FAIL (Frames 21..68: stalled at 492.96 N / 83.92 N due to flat rear ankle dorsiflexion tether -0.433 rad, built -34.74 Nm hip_L_ry lateral shear, and toppled rightwards onto ball_lateral_R = 192.44 N)."
+2_intentional_chain:
+  why: "Attempted sequential staging: flat-sole shift to >=98.5% front load in P1 first, followed by MTP Heel-Off in P2."
+  what_went_wrong_in_chain: "In a 17 cm x 17 cm staggered diagonal stance, flat-sole weight shift >=98.5% onto the front foot is geometrically blocked by the rear calf/ankle dorsiflexion tether (-0.433 rad); MTP Heel-Off must occur SYNCHRONOUSLY with forward CoM progression from 50/50 -> 88%, not sequentially after 98.5%."
+3_active_sensor_gates:
+  failed_gates:
+    - "gate_no_fall_pelvis_above_080m (min_pelvis_z_m = 0.5024 m)"
+    - "gate_friction_cone_slip_lt_095 (peak_slip_ratio = 1.0000 at Frame 60)"
+    - "p1_front_pillar_reached (false — P2 never entered)"
+4_force_and_physics:
+  stalled_diagonal_wedge_physics:
+    p0_end_frame_20:
+      left_sole_n: 309.95
+      right_sole_n: 278.68
+      ankle_R_rx_rad: -0.2483
+      knee_R_rx_rad: 0.2214
+    p1_stall_frame_54:
+      left_sole_n: 492.96
+      right_sole_n: 83.92
+      ankle_R_rx_rad: -0.4326
+      knee_R_rx_rad: 0.5357
+      hip_L_ry_tau_nm: -34.74
+    p1_collapse_frame_66:
+      left_sole_n: 194.6
+      right_sole_n: 86.45
+      hip_L_ry_rad: -0.6751
+      hip_R_ry_rad: -0.6674
+5_expected_feeling:
+  expected_vs_felt_divergence: "Expected smooth arrival on front left pillar before peeling right heel; actually felt an extreme rear-calf dorsiflexion wedge (-0.433 rad) locking the rear foot against the floor at 84 N while frontal hip torque (-34.7 Nm) pry-barred the body sideways off the front foot."
+6_ist_and_delta:
+  status_note: "SEALED_FALSIFIED_WAKE_8_V1_ROOT_CAUSE_VERIFIED"
+  ist_mensch: "Hannah stood calmly in 50/50 diagonal stance until t=0.875s, began shifting forward-left with spreading arms, got geometrically wedged by her flat rear right foot at ~84/16 load (deep rear knee bend 31 deg & extreme rear ankle dorsiflexion -25 deg), and at t=2.4..2.88s snapped laterally to the right over the outer edge of her right forefoot."
+  human_qs_timeline:
+    - "f_000..f_020 (0.00..0.83s): DUNKELGRUEN [Calm 50/50 diagonal_stand_L_fwd tare: 309.95 N / 278.68 N, 17.89 mm plumb]"
+    - "f_021..f_054 (0.88..2.25s): GELB [Flat-sole diagonal shift stalls at 493 N / 84 N; rear ankle_R_rx hits -0.433 rad dorsiflexion tether while hip_L_ry torque ramps to -34.74 Nm]"
+    - "f_055..f_068 (2.29..2.88s): ROT [Frontal plane snap: hip_L_ry collapses from +0.062 to -0.675 rad, slip_ratio hits 1.0, left foot loses contact to 0.0 N, lateral fall onto ball_lateral_R = 192.44 N]"
+  ist_physik:
+    overall_verdict: "FAIL"
+    duration_s: 2.875
+    total_frames: 69
+    min_pelvis_z_m: 0.5024
+    max_torso_plumb_span_mm: 20.314
+    peak_strain_04: 0.7051
+    peak_slip_ratio: 1.0
+    wake_mean_attention_hz: 10.697
+    wake_attention_cycles: 31
+    wake_peak_vigilance: 0.9982
+    wake_peak_boundary_stress: 1.5473
+    wake_peak_boundary_channel: "vestibular"
+    wake_slew_reduction_pct: 90.9
+    wake_muscle_sign_flips: 16
+    wake_peak_lag_nm: 88.918
+    wake_peak_lag_joint: "hip_L_ry"
+    overall_conscious_delta: 0.0
+  ist_taktil:
+    max_achieved_left_sole_n: 492.96
+    min_achieved_right_sole_n_before_slip: 49.11
+    final_left_n: 0.0
+    final_right_n: 192.44
+    final_contact_pad: "ball_lateral_R (192.44 N)"
+  ist_feeling: "Strong rear-ankle dorsiflexion lock (-0.433 rad) waking 200 Hz vigilance from 2.0 Hz to 23.78 Hz by Frame 62, followed by sudden lateral loss of left-foot purchase and vestibular roll breach (1.547)."
+  four_layer_cot_root_cause:
+    layer_1_kopfbild_denkfehler: "Dual causal insight: (1) Sequential cart-before-horse error: in a dy=16.8 cm diagonal stride (where rear ankle_R_rx already starts at -0.248 rad in 50/50), shifting 98.5% weight onto the front foot BEFORE peeling the rear heel forces rear ankle_R_rx into a -0.433 rad dorsiflexion wedge and rear knee into 0.544 rad flexion, mechanically blocking unloading at 84 N. Rear MTP Heel-Off MUST be coupled synchronously with the 50/50 -> 95% forward hip glide! (2) Over-Trust provenance error (SWM-AI-TRUST-001b): Atom_ShiftToSingleSupport(stance_side='L', feeler_handoff_mode=True) was only REM-consolidated for parallel neutral_stand (dy=0, stance='R' in BM-01e). In closed-chain diagonal stance without quadratic frontal shear relief, its un-hiked frontal hip loop built -34.74 Nm lateral pry torque until slip=1.0 triggered a rightward lateral collapse."
+    layer_2_welt_geometriefehler: "None (0.0 — unmanipulated flat parquet world 8806aad2)."
+    layer_3_physik_mapper_artefakt: "None (honest 1000 Hz closed-chain friction & kinematic tether)."
+    layer_4_darstellungs_artefakt: "None (not rendered due to MuJoCo FAIL gate)."
+  causal_blame_split:
+    primary_fault_domain: "SUBCONSCIOUS_BOUNDARY_MISMATCH"
+    subconscious_performance_summary: "100% of torques in Frames 0..68 came from subconscious blocks (overall_conscious_delta = 0.0, effort_share = 1.0). Atom_QuietBipedalReset passed P0 cleanly (Frames 0..20), whereas Atom_ShiftToSingleSupport(stance_side='L', feeler_handoff_mode=True) operated outside its parallel-stance REM domain, stalling at 493N/84N (Frame 54) with -34.74 Nm hip_L_ry lateral shear and -0.433 rad rear ankle dorsiflexion."
+    conscious_fault_summary: "P2 conscious heel-off code never executed (0 ticks), because W1 misclassified Atom_ShiftToSingleSupport(feeler_handoff_mode=True) as PROVEN_REM_STAIR in diagonal_stand_L_fwd and staged MTP Heel-Off sequentially after flat-sole unloading instead of synchronously during the 50/50 -> 95% forward hip glide."
+  next_wake_routing_decision:
+    selected_strategy: "LEARN_FROM_SCRATCH_CONSCIOUS"
+    rationale: "Drop Atom_ShiftToSingleSupport in P1 completely. Immediately after P0 (50/50 diagonal tare via Atom_QuietBipedalReset), run a synchronous conscious 2D diagonal hip-glide + progressive rear MTP Heel-Off peel (using 2d_diagonal_pole arm assist or soft 200 Hz bilateral closed-chain truss transitioning smoothly to anterior Servo_UnipedalSphericalPillar('L') once rear heel frees and rear forefoot drops into <22 N feeler range) so rear ankle plantarflexion relieves the -0.25..-0.43 rad dorsiflexion wedge AS the upright hip glides forward."
+  oo_utility_evaluation:
+    - class_id: "Atom_QuietBipedalReset"
+      utility_delta: "+"
+      verdict: "WHITELIST_CONFIRMED (held 50/50 diagonal_stand_L_fwd calmly at 310N/279N, 17.89 mm plumb)."
+    - class_id: "Atom_ShiftToSingleSupport"
+      utility_delta: "-"
+      verdict: "BLACKLIST_CONTEXT_ADDED: d2_no_go_blacklist += 'staggered_diagonal_feeler_handoff_onto_anterior_leg_without_synchronous_rear_heel_off_dy_gt_010m'."
+  delta_by_block:
+    block_1_provenance: "Corrected provenance of Atom_ShiftToSingleSupport(feeler_handoff_mode=True) in diagonal stance from PROVEN_REM_STAIR to out-of-domain."
+    block_2_phase_topology: "Falsified sequential [flat-shift -> heel-off]; established synchronous [upright hip glide <-> rear MTP heel peel]."
+  schema_extension_needed: false

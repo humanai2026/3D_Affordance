@@ -1,0 +1,8 @@
+feat(babymove): Embodied Imitation law (SWM-EMBODIED-IMITATION-001), Wake-7 chained barefoot step LEARNED & Froude/Heel-Off boundary laws
+
+- Add SWM-EMBODIED-IMITATION-001: 4-stage causal mirror-neuron video inversion vs. pose-tracking diffusion (0% pose-tracking loss firewall, week-1 toddler developmental index diagnosis)
+- Add Wake-7 milestone intent_bm01l_full_chained_step_v1__LEARNED.yaml (First-Shot 13/13 bio_3clock GREEN PASS, +16.31cm step, 250.01N flat rear heel, 2.78N final 50/50 diagonal symmetry, 72 cortical cycles @ 6.591Hz, 0 muscle flips)
+- Add Popperian boundary anchors v1/v2 __FALSIFIED.yaml & three quantitative gait laws:
+  * SWM-3D-FROUDE-HEEL-OFF-001 ('Foot leads Hip' -> 'Hip leads Foot' & Froude heel-off continuum)
+  * SWM-3D-HEEL-OFF-TRADEOFF-001 (Proprioceptive calf comfort +7.9 deg vs. narrow lateral point-hinge stability)
+  * SWM-3D-CAPTURE-CONE-BIDIR-001 & SWM-SLEEP-PRESSURE-001 (0.053m bidirectional sole cone & frontal four-bar parallelogram K_lat=291.5 N/m < K_grav=668.9 N/m wake-abort criterion)

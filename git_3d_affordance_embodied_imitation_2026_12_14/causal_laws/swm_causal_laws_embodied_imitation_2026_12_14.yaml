@@ -1,0 +1,117 @@
+# SWM Public Causal Training Dataset — Embodied Imitation & Stride Phase Laws (2026-12-14)
+# Repository: humanai2026/3D_Affordance | License: MIT
+schema_version: "swm-git-causal-dataset-v1.5"
+repository: "humanai2026/3D_Affordance"
+release_id: "SWM-RELEASE-2026-12-14-EMBODIED-IMITATION"
+date: "2026-12-14"
+license: "MIT"
+physics_and_runtime_substrate:
+  physics_engine: "MuJoCo 4.1 (1000 Hz Clock 0 + dual agonist-antagonist Hill muscle dynamics tau_act=20ms, tau_deact=45ms)"
+  visual_auditor: "Blender 5.1 WORKBENCH 4-dataspace coupling (01_Volume, 02_Muscles, 03_Extero_Tactile, 04_Internal_Strain)"
+  biological_runtime: "wake_runtime.py v1.2.0 (Clock 0: 1000 Hz physics, Clock 1: 200 Hz spinal FOH + asymmetric vigilance_boost, Clock 2: 1..24 Hz relativistic cortical attention)"
+  organism_rig: "adult_humanoid_rig_1p68m_60kg_eu38_5pad_barefoot (40 canonical actuators, rotational Kp <= 58.0 Nm/rad, 0% world-coordinate sensors in control loop)"
+  subconscious_baseline: "oo_subconscious_index.yaml v1.5.1 (SHA256 d25cc7ca, 13 consolidated blocks, 13/13 bio_3clock @ 2.0Hz GREEN PASS)"
+epistemic_breakthroughs:
+  - law_id: "SWM-EMBODIED-IMITATION-001"
+    title: "Understanding Imitation via Causal Mirror-Neuron Inversion (Anti-Pose-Copying Firewall)"
+    contrast_to_mass_video_diffusion:
+      conventional_paradigm: "Extracts external 2D/3D joint kinematics theta_video(t) from mass video corpora and enforces pose-tracking losses ||theta_sim(t) - theta_video(t)|| (Pose Retargeting / Diffusion Policies)."
+      why_tracking_fails_understanding: "Optical pixels contain zero Newton ground-reaction thresholds, zero plantar pressure distribution, zero Achilles tendon strain (04_Space), zero friction-cone margin, and zero clock-domain latency constraints (200 Hz spinal vs. 10 Hz cortical). Tracking mimics the optical shadow without causal grounding."
+      swm_embodied_inversion_paradigm: "Uses external video exclusively as a mirror-neuron diagnostic trigger projected onto the agent's own consolidated subconscious index, inverts the visible motion into a falsifiable 1st-person internal force/qualia hypothesis, and tests it freestanding under 1000 Hz gravity with 0.0% pose-tracking loss."
+    four_stage_inversion_loop:
+      - stage: "1_W0_Coach_Subconscious_Index_Mirroring"
+        direction: "Outside-In Diagnostic Projection"
+        mechanism: "Map observed external video behaviors onto oo_subconscious_index.yaml to partition the movement into PROVEN_REM_STAIR capabilities vs. the exact missing UNCONSOLIDATED_FRONTIER vocabulary."
+      - stage: "2_W1_Causal_Inversion_Into_1st_Person_Intent"
+        direction: "Outer Appearance -> Inner Force/Qualia Hypothesis"
+        mechanism: "Infer unseen muscle anchor zones vs. relaxed pendulum zones, plantar Newton/Qualia transition gates, passive tendon energy storage, and 3-clock domain ownership."
+      - stage: "3_W2_Anti_Pose_Copying_Firewall"
+        direction: "Pure Inside-Out Execution (0% Tracking Loss)"
+        mechanism: "Prohibit any video joint curves, keyframes, or timestamps in conscious_*.py (<= 95-115 LOC, Kp <= 58 Nm/rad, 0% world coordinates). If the inner causal hypothesis is wrong, the agent falls honestly (FALSIFIED)."
+      - stage: "4_W3_Emergent_Somatic_Mirror_Verification"
+        direction: "Inner Feeling -> Emergent Outer Form"
+        mechanism: "Compare resulting Blender video and telemetry (plantar_qualia, strain_04, vigilance_boost) against the observed video. When external kinematic signatures (e.g., wide safety track, post-touchdown tripod pause, high-guard balance arms) emerge spontaneously from physical necessity, the movement is understood through own feeling."
+    empirical_case_study_toddler_vs_ai_index:
+      observed_reference: "https://www.youtube.com/watch?v=STid7VpllMY (10s clip: week-1 human toddler first independent steps toward parent's hands)"
+      cross_substrate_developmental_matrix:
+        axial_horizon_anchor:
+          subconscious_block: "Servo_PlumbedSpineAndNeck"
+          toddler_state: "CONSOLIDATED (gaze locked on parent's hands as optical horizon anchor while pelvis rolls underneath)"
+          ai_rig_state_v1_5_1: "PROVEN_REM_STAIR (21.15 mm max torso plumb span, 2.95 deg max visor tilt in Wake-7)"
+        arm_balance_economy:
+          subconscious_block: "Servo_BilateralArmBalanceOutrigger vs. pure_minimal"
+          toddler_state: "PERMANENT_HIGH_GUARD_LOCK (arms abducted at chest height throughout stepping and still unable to stow to 0 Nm upon stopping at t=8s)"
+          ai_rig_state_v1_5_1: "AHEAD_OF_TODDLER (possesses both 0 Nm pure_minimal unipedal balance from REM-1 and automatic is_stowing=True 0 Nm arm lowering upon 50/50 diagonal capture)"
+        flat_tripod_stepping_and_alternation:
+          subconscious_block: "Atom_UnipedalAnteriorStepProbe + Wake-7 P2 Bridge + Atom_QuietBipedalReset"
+          toddler_state: "ONE_REM_CYCLE_AHEAD_ON_ALTERNATION (chains R->L->R->L alternating steps using wide ~18-20 cm safety track, flat-block 3-pad placement without heel-off, and discrete CoM braking per step)"
+          ai_rig_state_v1_5_1: "WAKE_7_FIRST_SHOT_MASTERED_SINGLE_STRIDE (+16.31 cm anterior step, +18.72 cm safety lane, 605 ms 3-pad tripod @ 17.0 N, 250.01 N flat rear heel, 2.78 N final 50/50 symmetry)"
+        shared_unconsolidated_frontier:
+          missing_vocabulary: "Synchronous Posterior MTP Heel-Off & Continuous Upright Hip Carriage ('Hip leads Foot')"
+          diagnostic_proof: "Both week-1 toddler and v1.5.1 AI rig operate in 'Foot leads Hip' discrete capture mode (routine_overlap = 0.0) because trailing MTP Heel-Off propulsion across the 50/50 -> 95% boundary is not yet consolidated."
+  - law_id: "SWM-3D-FROUDE-HEEL-OFF-001"
+    title: "Master-Servant Inversion of Mature Gait ('Foot leads Hip' -> 'Hip leads Foot') & Froude Heel-Off Phase Continuum"
+    introspection_opacity_insight: "After decades of biological REM consolidation (~10^7 strides), conscious human introspection perceives only the Stage-0 master invariant — smooth, constant-velocity upright hip/torso translation (v_hip ~= const, a ~= 0) — while subcortical spinal loops adapt limb loading underneath, masking how novice locomotion felt."
+    froude_phase_scaling_continuum:
+      dimensionless_control_parameter: "Froude number Fr = v^2 / (g * L_leg)"
+      regimes:
+        - regime: "1_cautious_conscious_stepping"
+          froude_range: "Fr -> 0.00..0.05"
+          heel_off_phase: "Post-load-acceptance (> 50% anterior load; rear heel stays flat >= 25 N..250 N throughout Part 1)"
+          physical_role: "Flat rear heel + passive Achilles dorsiflexion stretch acts as a reversible static safety tether allowing instant abort/rebound onto the rear foot if anterior footing fails (verified in Wake-7)."
+        - regime: "2_brisk_subconscious_walking"
+          froude_range: "Fr ~ 0.15..0.35"
+          heel_off_phase: "Advances forward across and ahead of 50/50 midpoint"
+          physical_role: "Pivoting around the MTP ball-and-hallux hinge geometrically lengthens the trailing leg (+3.5..+6.5 cm) and converts stored Achilles stretch into horizontal push-off so the upright hip glides forward without vertical drop or braking jerk."
+        - regime: "3_jogging_to_sprinting_limit"
+          froude_range: "Fr > 0.50 -> 1.0+"
+          heel_off_phase: "Double-support shrinks through 0 ms into flight phase; in sprinting, rear heel contact disappears completely (100% forefoot spring-mass rebound)."
+  - law_id: "SWM-3D-HEEL-OFF-TRADEOFF-001"
+    title: "Proprioceptive Comfort vs. Lateral Polygon Stability Trade-Off & Foot-Lever Scaling"
+    tradeoff_mechanics:
+      flat_dual_tripod_state: "High passive 2D support-polygon roll/yaw stability (6 active plantar pad anchors), paid for by steep rise in passive rear calf/Achilles dorsiflexion strain (wedging at ankle_rx = -0.4326 rad / -24.8 deg in Wake-8 v1; torque scales linearly with anatomical arch lever tau = F_ball * L_arch)."
+      mtp_heel_off_prop_state: "Immediate calf/Achilles dorsiflexion relief (ankle_rx relaxed from -0.2483 rad to -0.1108 rad = +7.9 deg comfort relief upon heel_R = 0.0 N in Wake-8 v2), paid for by collapsing the rear tripod into a narrow forefoot/hallux point-hinge that shifts lateral roll stabilization onto the 200 Hz anterior pillar and scapular arm pole."
+  - law_id: "SWM-3D-CAPTURE-CONE-BIDIR-001"
+    title: "Bidirectional Single-Sole Capture-Cone Invariant (|cx_st| <= 0.053 m)"
+    invariant: "A single-sole spherical balance pillar (Servo_UnipedalSphericalPillar) is bounded by its medial sole edge (|cx_st| <= 0.053 m on EU-38 barefoot rig) in BOTH directions: it can neither push the CoM outward past 0.053 m when departing a stance foot (REM-6) nor pull the CoM inward from |cx_st| = 0.0844 m > 0.053 m when entering from a 50/50 staggered diagonal stance (Wake-8 v2)."
+    violation_signature: "Engaging unipedal pillar control while |cx_st| > 0.053 m pries the lateral edge of the receiving sole off the floor (ball_lateral_L -> 0.0 N) while unipedal Trendelenburg hip abduction accelerates the pelvis laterally away from the receiving foot."
+  - law_id: "SWM-SLEEP-PRESSURE-001"
+    title: "Quantitative Subconscious-Blocker Abort Criterion & Amortized Wake/REM Cycle Economy"
+    frontal_four_bar_parallelogram_proof:
+      geometry: "When lateral foot span matches pelvic hip joint spacing (dx_feet ~= 2 * hip_half_span ~= 0.17 m), the closed frontal chain (Hip_L - Hip_R - Foot_R - Foot_L) forms a four-bar parallelogram with zero first-order axial knee compression (dz/dx = 0) despite high sagittal axial leg stiffness (K_axial = 9,960..26,500 N/m)."
+      stiffness_inequality: "Under biological rotational stiffness caps (Kp <= 58.0 Nm/rad), passive 200 Hz frontal parallelogram stiffness K_lat_spindle = (Kp_hip_L_ry + Kp_hip_R_ry + Kp_ankle_L_ry + Kp_ankle_R_ry) / h^2 ~= 291.5 N/m (196 Nm/rad) < K_grav = m*g/h ~= 668.9 N/m (518 Nm/rad)."
+    abort_and_reroute_rule: "Whenever a movement phase requires traversing |cx_st| > 0.053 m AND K_lat_spindle < K_grav without an exposed 200 Hz closed-loop 2D bipedal mover in oo_subconscious_index.yaml, halt further conscious wake retries immediately (0 wasted attempts), log the subconscious interface requirement for the next REM cycle, and reroute wake learning to orthogonal unblocked motor atoms (targeting 2-3 LEARNED milestones per REM consolidation cycle)."
+empirical_episode_ledger_2026_12_14:
+  - episode_id: "bm01l_full_chained_step_v1"
+    verdict: "LEARNED (First-Shot 13/13 bio_3clock GREEN PASS)"
+    world_sha8: "456454a4"
+    trajectory_sha8: "178b9eef"
+    key_metrics:
+      duration_s: 10.833
+      frames: 260
+      probed_dy_m: 0.1631
+      probed_dx_m: 0.1872
+      tripod_dwell_s: 0.605
+      p2_min_rear_heel_n: 250.01
+      handover_front_n: 94.46
+      final_left_n: 295.51
+      final_right_n: 292.73
+      final_force_diff_n: 2.78
+      max_torso_plumb_mm: 21.15
+      peak_strain_04: 0.2904
+      wake_mean_attention_hz: 6.591
+      wake_attention_cycles: 72
+      wake_slew_reduction_pct: 96.7
+      wake_muscle_sign_flips: 0
+      overall_conscious_delta_on_bound_blocks: 0.0
+  - episode_id: "bm01l_part2_diagonal_heel_off_v1"
+    verdict: "FALSIFIED (Popperian Boundary Anchor 1: Sequential Flat-Sole Dorsiflexion Wedge)"
+    world_sha8: "8806aad2"
+    trajectory_sha8: "03086bf9"
+    falsified_premise: "Staged flat-sole shift to >=98.5% front load prior to rear MTP Heel-Off using parallel-domain Atom_ShiftToSingleSupport(feeler_handoff_mode=True); wedged rear ankle_R_rx at -0.4326 rad (-24.8 deg) at 492.96 N / 83.92 N and built -34.74 Nm frontal shear."
+  - episode_id: "bm01l_part2_diagonal_heel_off_v2"
+    verdict: "FALSIFIED (Popperian Boundary Anchor 2 @ 2-Round Limit: Bidirectional 0.053m Cone & 5.1mm Chord Slack)"
+    world_sha8: "fbce7c02"
+    trajectory_sha8: "37245084"
+    positive_partial_discovery: "Successfully unloaded rear heel_R to 0.0 N (ball_ratio_R = 1.0) and confirmed +7.9 deg calf dorsiflexion relief (-0.2483 -> -0.1108 rad) plus +mtp_rx toe-dorsiflexion windlass sign."
+    falsified_premise: "Blended unipedal front pillar at |cx_L| = 0.0844 m > 0.053 m single-sole cone while exhausting 5.1 mm rear-leg straight-knee slack."

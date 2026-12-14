@@ -1,0 +1,149 @@
+# SWM Versiegeltes Kopfbild v1.5 (FALSIFIED @ 2-Round Limit) — Wake-8 Round 2
+# Episode ID: bm01l_part2_diagonal_heel_off_v2 | World SHA8: fbce7c02 | Trajectory SHA8: 37245084
+0_meta:
+  schema_version: "1.5"
+  action_id: "bm01l_part2_diagonal_heel_off_v2"
+  predecessor_falsified_id: "bm01l_part2_diagonal_heel_off_v1"
+  curriculum_stage: "Wake-8 Round 2 (FALSIFIED at 2-Round Limit SWM-REM-VALENCE-001: Single-Sole Capture-Cone Violation & Rear Knee Straight-Leg Exhaustion)"
+  status: "falsified_episode"
+  sealed_date: "2026-12-14"
+  single_world_handshake:
+    world_spec_filename: "meta_bm01l_part2_diagonal_heel_off_v2_world.json"
+    world_spec_sha256: "fbce7c02"
+    audit_trace_ref: "mujoco_report_bm01l_part2_diagonal_heel_off_v2.yaml (trajectory_sha8: 37245084)"
+    start_pose: "diagonal_stand_L_fwd"
+    footwear_mode: "barefoot"
+    tier: "baby"
+  time_budget_feasibility:
+    fps: 24
+    settle_seconds: 0.85
+    max_seconds: 22.0
+    measured_duration_s: 2.333
+    measured_frames: 56
+    verdict: "FALSIFIED_AT_2P333S_ROUND_2_LIMIT_REACHED"
+  open_extensions:
+    comfort_vs_stability_heel_off_tradeoff_law:
+      law_id: "SWM-3D-HEEL-OFF-TRADEOFF-001"
+      empirical_confirmation_in_v2: "Frames 20..42 confirmed both halves of Thomas's law: lifting heel_R to 0.0 N (p2_mtp_heel_off_unloaded=True) immediately relieved rear ankle dorsiflexion from -0.2483 rad (-14.2 deg, vs -0.4326 rad wedge in v1) to -0.1108 rad (-6.3 deg, +7.9 deg comfort relief), while narrowing lateral roll stability so premature unipedal pillar engagement outside the 0.053 m sole cone toppled the pelvis rightwards."
+    bidirectional_single_sole_capture_cone_law:
+      law_id: "SWM-3D-CAPTURE-CONE-BIDIR-001"
+      invariant: "Servo_UnipedalSphericalPillar can neither push CoM outward past |cx_st| > 0.053 m (REM-6 forward step handover) NOR pull CoM inward from |cx_st| = 0.084 m > 0.053 m (Wake-8 v2 diagonal 50/50 start). Traversing |cx_st| in [0.053 m, 0.090 m] requires a closed-chain two-foot 200 Hz diagonal truss (differential knee/ankle push-off with quadratic lateral shear relief) before unipedal pillar activation."
+1_epistemic_context:
+  sources_consulted:
+    subconscious_oo_classes: "oo_subconscious_index.yaml v1.5.1 (Seal d25cc7ca)"
+    conscious_episodes:
+      - "bm01l_full_chained_step_v1 (Wake-7 LEARNED)"
+      - "bm01l_part2_diagonal_heel_off_v1 (Wake-8 Round 1 FALSIFIED)"
+  oo_gap_bindings:
+    - class_id: "Atom_QuietBipedalReset"
+      usage_phases:
+        - "P0_diagonal_50_50_tare"
+      provenance_status: "PROVEN_REM_STAIR"
+      observed_outcome: "PASS (Frames 0..20: 309.95 N / 278.68 N, 17.89 mm plumb, identical reproducible baseline)."
+    - class_id: "Servo_UnipedalSphericalPillar(stance_side='L', blend=0.37->1.0)"
+      usage_phases:
+        - "P1_sync_hip_glide_and_mtp_peel"
+      provenance_status: "BOUNDARY_VIOLATION_AT_50_50_ENTRY (engaged at cx_L = -0.0844 m outside single_sole_x_goal_cap_m = 0.053 m)"
+      observed_outcome: "FAIL (clamped cx_c=-0.048 m created a +3.6 cm t=0 step error; ankle_L_ry pried lateral edge of left foot off floor by 5.4 mm while Trendelenburg hip_L_ry abduction -11.9..-26.1 Nm accelerated pelvis rightwards to -0.7003 rad)."
+2_intentional_chain:
+  why: "Tested synchronous coupling of forward hip glide and rear MTP Heel-Off directly after P0."
+  what_succeeded_vs_failed: "Succeeded in unloading rear heel_R cleanly to 0.0 N (Frames 40..46, ball_ratio_R = 1.0) and relieving rear calf dorsiflexion (-0.248 -> -0.111 rad). Failed laterally and sagittally because (a) unipedal front pillar L was blended in at cx_L = -0.084 m outside its 0.053 m single-sole cone, and (b) clamping cx0/cy0 jumped pelvis forward at u=0..0.23 before phi_peel ramped (0.020 rad), exhausting the remaining 5.1 mm rear-leg slack (hypot 0.8249 -> 0.8543 m > 0.830 m) into a -0.0002 rad straight-knee lock at Frame 40."
+3_active_sensor_gates:
+  passed_gates:
+    - "p2_mtp_heel_off_unloaded (true: min_rear_heel_n = 0.0 N, max_ball_ratio_right = 1.0)"
+    - "gate_zero_anschlag_lila_strain_lt_095 (true: peak_strain_04 = 0.6405)"
+    - "gate_9_torso_plumb_le_45mm (true: max_torso_plumb_span_mm = 30.419 mm)"
+  failed_gates:
+    - "knees_and_strain_safe (false: knee_R_rx hit -0.0002 rad hyperextension lock at Frame 40)"
+    - "gate_friction_cone_slip_lt_095 (false: peak_slip_ratio = 1.0 at Frame 54)"
+    - "gate_no_fall_pelvis_above_080m (false: min_pelvis_z_m = 0.5433 m)"
+4_force_and_physics:
+  forensic_key_frames:
+    F20_p0_end:
+      u: 0.0
+      fn_L: 309.95
+      fn_R: 278.68
+      hip_L_ry: 0.0356
+      knee_R_rx: 0.2214
+      ankle_R_rx: -0.2483
+    F22_p1_start_step_clamp:
+      u: 0.0
+      blend: 0.37
+      fn_L: 338.26
+      fn_R: 252.53
+      heel_R: 174.6
+      tau_hip_L_ry: -11.91
+    F40_heel_off_and_knee_lock:
+      u: 0.232
+      blend: 1.0
+      fn_L: 515.81
+      fn_R: 50.6
+      heel_R: 0.0
+      hip_L_ry: -0.2065
+      knee_R_rx: -0.0002
+      ankle_R_rx: -0.1221
+    F52_rightward_hip_limit:
+      u: 0.623
+      blend: 0.81
+      fn_L: 213.11
+      fn_R: 185.68
+      hip_L_ry: -0.7003
+      clr_L_m: 0.005
+5_expected_feeling:
+  felt_qualia_trace: "Brief authentic rear heel liftoff (heel_R = 0.0 N, ball_ratio_R = 1.0 across Frames 40..46) with noticeable rear calf comfort relief, immediately spoiled by rear knee snapping straight (-0.0002 rad) and front left outer sole edge peeling up (ball_lateral_L = 0.0 N) as the pelvis tipped rightwards."
+6_ist_and_delta:
+  status_note: "SEALED_FALSIFIED_WAKE_8_V2_TWO_ROUND_LIMIT_HONORED"
+  ist_mensch: "Hannah started cleanly in 50/50 diagonal stance, relieved rear calf tension and lifted her right heel to 0.0 N at t=1.67s, but locked her rear right knee straight while her pelvis tipped rightwards over the medial edge of her front left foot and lateral edge of her right forefoot."
+  human_qs_timeline:
+    - "f_000..f_020 (0.00..0.83s): DUNKELGRUEN [Calm 50/50 diagonal tare: 309.95 N / 278.68 N]"
+    - "f_021..f_042 (0.88..1.75s): GELB [Rear heel_R unloads to 0.0 N & calf relaxes -0.248 -> -0.111 rad, but rear knee_R_rx locks straight to -0.0002 rad and front hip_L_ry drifts to -0.277 rad]"
+    - "f_043..f_055 (1.79..2.33s): ROT [Lateral collapse to the right: front left lateral sole lifts 5.4 mm (ball_lateral_L = 0 N), hip_L_ry hits -0.7003 rad stop, slip = 1.0]"
+  ist_physik:
+    overall_verdict: "FAIL"
+    duration_s: 2.333
+    total_frames: 56
+    min_pelvis_z_m: 0.5433
+    max_torso_plumb_span_mm: 30.419
+    peak_strain_04: 0.6405
+    peak_slip_ratio: 1.0
+    min_knee_both_rad: -0.0002
+    wake_mean_attention_hz: 14.031
+    wake_attention_cycles: 33
+    wake_slew_reduction_pct: 96.2
+    wake_muscle_sign_flips: 7
+    wake_peak_lag_nm: 32.777
+    wake_peak_lag_joint: "hip_L_ry"
+  ist_taktil:
+    p2_min_rear_heel_n: 0.0
+    p2_max_ball_ratio_right: 1.0
+    peak_front_left_sole_n: 515.81
+    final_left_pads_n:
+      heel_L: 54.76
+      ball_medial_L: 29.8
+      ball_lateral_L: 0.0
+    final_right_pads_n:
+      ball_lateral_R: 118.72
+  ist_feeling: "Confirmed calf dorsiflexion relief during heel-off (-0.248 -> -0.111 rad), paired with sharp rear straight-knee lock sensation and front-foot medial-edge tipping."
+  four_layer_cot_root_cause:
+    layer_1_kopfbild_denkfehler: "Two coupled defects in P1: (A) Bidirectional Single-Sole Capture-Cone Violation: at 50/50 diagonal stance, CoM relative to front left foot is cx_L = -0.0844 m, which lies 3.1 cm OUTSIDE the front sole's -0.053 m inner edge. Blending Servo_UnipedalSphericalPillar('L', blend=0.37->1.0) while |cx_L| > 0.053 m caused ankle_L_ry (+0.061 rad) to pry the outer edge of the left foot off the floor (ball_lateral_L=0 N) while unipedal Trendelenburg hip abduction (tau_hip_L_ry = -11.9..-26.1 Nm) pushed the pelvis rightwards (-0.7003 rad). (B) Rear Straight-Leg Exhaustion: at Frame 20, rear hip-to-ankle chord (0.8249 m) had only 5.1 mm slack below 2*lseg (0.8300 m). Clamping cx0/cy0 at u=0 shifted the pelvis forward before delayed phi_peel ramped (0.020 rad at u=0.232), stretching hypot(y_des, z_des) to 0.854 m > 0.830 m and locking knee_R_rx to -0.0002 rad at Frame 40."
+    layer_2_welt_geometriefehler: "None (0.0)."
+    layer_3_physik_mapper_artefakt: "Minor metric tare bug in summarize_key_metrics: subtracted Hill equilibrium _ql_r['ankle_R_rx'] (+0.099 rad) instead of P0 qpos (-0.248 rad), reporting 0.0 instead of the true +0.1375 rad plantarflexion."
+    layer_4_darstellungs_artefakt: "None."
+  causal_blame_split:
+    primary_fault_domain: "MIXED"
+    subconscious_performance_summary: "Atom_QuietBipedalReset passed P0 cleanly (Frames 0..20). Servo_UnipedalSphericalPillar('L') behaved per its unipedal design, but lacks a built-in |cx_st| <= 0.053 m capture-cone guard when blended in from wide 50/50 diagonal stance; meanwhile, the 200 Hz closed-chain 2D diagonal mover (compute_2d_diagonal_bipedal_suspension_cmd) is currently locked inside subconscious_rock_atoms.py and not exposed as a parameterized 50/50 -> 85/15 bridge in oo_subconscious_index.yaml."
+    conscious_fault_summary: "Conscious v2 controller (1) clamped cx0/cy0 from (-0.084, +0.084) to (-0.048, +0.048) at u=0, creating an immediate step jump, (2) blended Servo_UnipedalSphericalPillar('L') at |cx_L|=0.084 m > 0.053 m, and (3) delayed phi_peel behind forward hip translation so rear leg exhausted its 5.1 mm chord slack into knee_R_rx = 0.0 rad hyperextension."
+  next_wake_routing_decision:
+    selected_strategy: "VARIANT_3_MID_WAKE_CURRICULUM_STEP_DOWN (or REM-7 2D-Diagonal Bridge Exposure)"
+    rationale: "Honor the 2-round limit (SWM-REM-VALENCE-001) on bm01l_part2_diagonal_heel_off without a rushed v3 hack. Either (Option A — REM-7 first) consolidate today's Wake-7 LEARNED step + expose a clean 200 Hz 2D diagonal 50/50->85/15 CoM-arrival helper in REM-7 so Wake-8 starts inside |cx_L| <= 0.035 m, OR (Option B — Curriculum Step-Down BM-01p) keep Servo_UnipedalSphericalPillar 100% disabled (blend=0.0) during 50/50->88/12 and lead with rear knee flexion (+0.18 rad) + ankle plantarflexion (+0.32 rad) inside a pure 16-DOF closed-chain 200 Hz spindle truss until |cx_L| <= 0.032 m."
+  oo_utility_evaluation:
+    - class_id: "Atom_QuietBipedalReset"
+      utility_delta: "+"
+      verdict: "WHITELIST_CONFIRMED (rock-solid 50/50 diagonal tare)."
+    - class_id: "Servo_UnipedalSphericalPillar"
+      utility_delta: "0"
+      verdict: "BLACKLIST_SHARPENED: d2_no_go_blacklist += 'blending_unipedal_pillar_while_abs_cx_st_gt_0050m_outside_receiving_sole_medial_edge'."
+  delta_by_block:
+    block_0_new_causal_law: "Discovered SWM-3D-CAPTURE-CONE-BIDIR-001 (0.053 m single-sole cone is bidirectional: applies to both leaving AND entering a unipedal pillar)."
+    block_3_heel_off_proof: "First-ever bare heel_R = 0.0 N unload in diagonal stance achieved at Frame 40, exposing the exact 5.1 mm rear-knee chord slack constraint."
+  schema_extension_needed: false
