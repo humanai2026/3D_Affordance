@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/humanai2026/3D_Affordance/schemas/sensory_timeline_4track_schema.json",
+  "title": "SWM-HI-001 4-Track Monotonic Human-Interface Timeline Schema",
+  "description": "Perception-centric millisecond synchronization schema marrying wall-clock ISO-8601 timestamps with monotonic hardware perf_counter_ns across API compute, visual stage rendering, multi-voice headphone output, and human multimodal input.",
+  "type": "object",
+  "required": [
+    "seq_no",
+    "timestamp_iso",
+    "t_session_ms",
+    "t_round_ms",
+    "round_number",
+    "phase_tag",
+    "track",
+    "event_type"
+  ],
+  "properties": {
+    "seq_no": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Monotonic event sequence number within the session."
+    },
+    "timestamp_iso": {
+      "type": "string",
+      "description": "Wall-clock ISO-8601 timestamp with millisecond precision anchored at session start."
+    },
+    "t_session_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Drift-free elapsed milliseconds since session clock anchor (perf_counter_ns)."
+    },
+    "t_round_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Drift-free elapsed milliseconds since the start of the current round."
+    },
+    "round_number": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "0 for pre-session calibration/kickoff; >= 1 for active commitment rounds."
+    },
+    "phase_tag": {
+      "type": "string",
+      "description": "State-machine phase identifier (e.g., WAIT_DRAW_WORD, WINNER_VOTING, EXEC_ACTIVE, STEP4_AFTERMATH, STEP5_PAUSE)."
+    },
+    "track": {
+      "type": "string",
+      "enum": [
+        "TRACK_API",
+        "TRACK_STAGE_UI",
+        "TRACK_AUDIO_OUT",
+        "TRACK_HUMAN_IN"
+      ],
+      "description": "One of the four synchronized perception/execution tracks."
+    },
+    "event_type": {
+      "type": "string",
+      "description": "Canonical event type (e.g., API_CALL_START, API_CALL_DONE, DECISION_INTERFEROMETER, STAGE_DIRECTIVE_RENDER, STAGE_CLICK_PREVIEW_0MS, STAGE_TIMED_REVEAL, CLOCK_VISUAL_STATE, AUDIO_PLAY_START, AUDIO_VOICE_HANDOVER, AUDIO_PLAY_END, USER_ACTION_SUBMIT, MIC_RECORD_START, MIC_VOICE_ONSET, MIC_RECORD_END, CAM_FRAME_CAPTURED, USER_TAG_PINNED)."
+    },
+    "actor_or_target": {
+      "type": "string",
+      "description": "Neutral role or subsystem identifier (e.g., Human_Participant, Agent_Alpha, Agent_Beta, Arbiter_VAR, STAGE_BILD_2)."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Concise human-readable description of the event."
+    },
+    "duration_ms": {
+      "type": "number",
+      "minimum": 0.0,
+      "description": "Measured or nominal duration of the event in milliseconds (0.0 for instantaneous state edges)."
+    },
+    "artifact_ref": {
+      "type": "string",
+      "description": "Optional relative archive reference (e.g., forensic strip, audio clip, or frame index)."
+    },
+    "meta": {
+      "type": "object",
+      "description": "Structured event payload (e.g., sub-segment syllable offsets, voice_onset_ms, System-1 probability distribution, or clock jitter_ms).",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": false
+}

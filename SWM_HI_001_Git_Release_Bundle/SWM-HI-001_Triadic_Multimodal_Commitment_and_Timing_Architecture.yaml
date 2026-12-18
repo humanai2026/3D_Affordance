@@ -1,0 +1,230 @@
+# ==============================================================================
+# SWM-HI-001: Triadic Multimodal Human-Interface, Commitment & Timing Architecture
+# Repository: humanai2026/3D_Affordance
+# Scope: Domain-agnostic HCI / Multi-Agent Cognitive Architecture & Training Seed
+# Safety & Privacy: SFW / FSK-0, zero personal data, zero executable game scripts
+# ==============================================================================
+
+schema_id: "SWM-HI-001"
+version: "1.0.0"
+date: "2026-12-18"
+domain: "Human_Interface_Architecture_and_Multi_Agent_Synchronization"
+related_specs:
+  - "SWM_KOPFBILD_EPISTEMOLOGY.md"
+  - "SWM-METHOD-003_Haptic_Grounding_and_Somatosensory_Bridge.yaml"
+  - "SWM-METHOD-007_Autonomous_RSI_Embodied_Pipeline.yaml"
+  - "SWM-METHOD-009_Isolated_Multi_Agent_Perspective_Cascade.yaml"
+
+epistemic_overview:
+  core_problem: >
+    Contemporary conversational and multimodal AI systems are predominantly trained as
+    dyadic (1-to-1), conflict-averse assistants operating in timeless turn-based text or
+    voice loops. When deployed in multi-party social environments, high-presence interactive
+    simulations, or tasks where the human participant experiences real cognitive or reversible
+    somatic load, naive 1-to-1 assistant priors typically fail across four axes:
+    (1) sycophantic de-escalation dissolves voluntary game commitment,
+    (2) prefrontal rendering bandwidth collapses when the human's sensory or motor channels are occupied,
+    (3) uncoordinated API latencies (>= 800 ms) fracture comic and dramatic timing, and
+    (4) unsealed multi-session character memories flatten distinct agent personas into generic agreement.
+
+  reference_experimental_paradigm: >
+    A symmetric 3-party tabletop commitment and poker-face negotiation paradigm
+    (1 Human_Participant via widescreen A/V link + 2 distinct embodied AI peers, Agent_Alpha
+    and Agent_Beta, sharing a stylized 3D virtual stage + 1 neutral multimodal referee, Arbiter_VAR).
+    Participants enter a voluntary, reversible task ladder (e.g., calibrated sensory blind-tasting
+    such as citrus/capsaicin intensity tiers or timed isometric hold challenges) governed by
+    cryptographic lotteries, 2-vs-1 coalition voting, and strict temporal execution gates.
+
+# ------------------------------------------------------------------------------
+# COMPLETE EPISTEMIC ARC: BLIND SOLL -> METHODOLOGY -> IST FAILURES -> CAUSAL LAWS
+# ------------------------------------------------------------------------------
+epistemic_learning_arc:
+  1_blind_null_baseline_soll:
+    assumption_a_dyadic_extrapolation: >
+      Initial hypothesis assumed two AI personas could be driven by a single shared prompt
+      or standard turn-taking chat loop while the human imagines the room from text/voice cues.
+    assumption_b_wallclock_timers: >
+      Initial hypothesis assumed starting a countdown timer at the same timestamp as a spoken
+      TTS instruction would feel synchronous to the human participant.
+    assumption_c_single_model_decisions: >
+      Initial hypothesis assumed a frontier language model generating in-character dialogue
+      could simultaneously output unbiased game-theoretic probabilities without persona drift.
+    assumption_d_unstructured_logs: >
+      Initial hypothesis assumed separate API telemetry logs, raw webcam frames, and audio files
+      would suffice for post-session reconstruction of interpersonal dynamics.
+
+  2_measurement_methodology:
+    apparatus:
+      - "4-Track Monotonic Master Clock marrying ISO-8601 wall time with hardware perf_counter_ns"
+      - "Optical Two-Phase Foveal Interferometer (2.5 FPS face-crop stream split into T1 pre-cut vs. T2 social-cut)"
+      - "Local 0-token NumPy PCM waveform auditor measuring speech RMS, SNR, click transients, and voice_onset_ms"
+      - "Parallel System-1 Decision Interferometer running concurrently with stateful character cortex sessions"
+      - "Post-session collaborative human-AI retrospective ('Debrief / Coffee Retro') comparing sealed agent hidden thoughts against human subjective markers"
+
+  3_observed_ist_failures_and_engineering_corrections:
+    failure_1_somatic_bandwidth_collapse:
+      observed_ist: >
+        Under real sensory or motor load (and whenever the human's mouth or breathing is occupied
+        by the task), the human prefrontal cortex stops rendering mental imagery from text, while
+        standard voice agents fall awkwardly silent or require manual button-skipping.
+      engineering_correction: >
+        Externalized stylized 3D stage avatars (readable in < 50 ms peripheral glances), proactive
+        timekeeper audio cues pre-synthesized into RAM, phase-exclusive microphone windows, and
+        hardware-level suppression of user microphone self-playback during active sessions.
+
+    failure_2_instruction_steals_task_time:
+      observed_ist: >
+        When a 5-to-13 second task timer starts simultaneously with a 3.5 second spoken instruction,
+        nearly half the nominal window expires before the human finishes listening, breaking perceived fairness.
+      engineering_correction: >
+        Speech-Gated Netto Timer: visual indicator enters GOLD ('Instruction Speaking') while TTS plays,
+        and transitions to RED ('Net Countdown') strictly after the final PCM sample of the announcement
+        plus a 120 ms perceptual settle margin.
+
+    failure_3_causal_visual_lag_and_dead_air:
+      observed_ist: >
+        Waiting for cloud image or TTS synthesis after a user click creates 1.5-4.0 s dead-air gaps
+        or visual anachronisms (e.g., an agent still seated visually while audio already reads a drawn lot).
+      engineering_correction: >
+        0-ms RAM causal click-preview (switching immediately on button press to a pre-warmed standing lot-draw
+        frame), acoustic latency cloaking via 4-beat dramatic unfolding with deliberate PCM pauses, and automated
+        Dead-Air detection flagging uncloaked human-to-stage gaps >= 800 ms.
+
+    failure_4_prosodic_lookahead_leakage_and_cutoff:
+      observed_ist: >
+        Synthesizing multi-stage suspense reveals in a single TTS prompt leaks the final punchline into
+        early sentence prosody; conversely, calling sequential `PlaySound` clips asynchronously truncates
+        earlier voices, and implicit reasoning budgets on fast models cause unexpected token cutoffs.
+      engineering_correction: >
+        Isolated per-beat TTS calls stitched locally in 24 kHz 16-bit mono PCM with exact silence buffers
+        and exported `sub_segments` millisecond offsets; explicit `thinking_budget=0` on fast subconscious
+        models paired with generous output ceilings (`8192` tokens) on high-thinking cortex sessions.
+
+    failure_5_backchannel_nagging_fatigue:
+      observed_ist: >
+        Having an agent comment on the human's webcam feed after every round produces robotic repetition
+        and spurious remarks on clothing or background lighting.
+      engineering_correction: >
+        Strict facial-action focus (`AU6`/`AU12` vs. brow/nose tension) during the `BILD_2` peak cut,
+        classified into `NEUTRAL_POKERFACE` (0 backchannel comment), `GRIN_CAUGHT` (feigned-mercy callout +
+        logged receipt), or `SYMPATHY_WINCE` (appreciative nod).
+
+# ------------------------------------------------------------------------------
+# DERIVED CAUSAL & ARCHITECTURAL LAWS FOR FUTURE HI MODELS
+# ------------------------------------------------------------------------------
+derived_hi_laws:
+
+  SWM-HI-LAW-001_Triadic_Coalition_and_Directed_Mirror_Matrix:
+    title: "3-Body Coalition Shifts & Sign-Inverted Competitive Empathy"
+    structural_principle: >
+      In a symmetric 3-party commitment game without initial power asymmetry, every round dynamically
+      partitions participants into 1 active candidate (obligated performer) and 2 co-winners (dry-shore observers).
+      Empathy in voluntary competitive play does not vanish; it inverts its valence sign (`Empathy * -1`)
+      proportional to the observer's own vulnerability to the drawn task and the directed pair-history capacitor.
+    mathematical_skeleton:
+      directed_pair_capacitors: "6 directed state variables Q_{victim <- winner} in [-0.65, +2.50], distinct from physical solo load B_i(r)"
+      winner_mirror_surge: "D^+_w(r | l) = B_w(r) * (1 - Remorse_w) * M_echo(Q_{w <- l}, SelfHistory_w) * M_tactic"
+      contractual_honor_rucksack: >
+        Delta_R^-_l = sum_{w in Winners} [ 0.40 * (0.55 + 0.65 * PrideShield_l) * D^+_w * HonorDebt_{l,w} ].
+        Captures the non-physical cognitive load of maintaining composure while granting co-players their fair amusement.
+    training_implication: >
+      Teaches future multi-agent models to separate physical task difficulty from relational history,
+      enabling organic coalition shifts (2-vs-1 alliance -> peer rivalry -> tactical endgame vetoes).
+
+  SWM-HI-LAW-002_Voluntary_Commitment_and_No_Way_Out_Arbiter:
+    title: "Cryptographic Fairness, De-Damped Politeness & Independent VAR Enforcement"
+    structural_principle: >
+      Authentic human presence requires closing cheap verbal escape routes within an explicitly safe,
+      reversible frame. If an AI softens outcomes out of trained politeness, suspense collapses ($E_{pot} -> 0$).
+    mechanisms:
+      commit_reveal_rng: "Server pre-commits SHA-256(seed) before human input; outcome derives from SHA-256(seed : human_word : round)."
+      de_damped_corridor_rule: "Within safe reversible bounds, agents do not covertly downgrade task intensity ('equal or sharper, no secret softening')."
+      bounded_escape_mechanics:
+        - "1x Mild-Roll Grace Cap: minimum escalation roll is honored once per participant per session; subsequent minimum rolls re-roll to medium/high."
+        - "1x 50:50 Double-or-Nothing ('Alles-oder-Nix'): winning returns drawn lots to active pools (creating boomerang karma); losing enforces 2x full execution."
+        - "Endgame No-Retreat Lock: if one pool empties while high-tier lots (>= Tier 3) remain in the paired pool, consumed lots refill blindly and early exit votes lock."
+      independent_multimodal_var: >
+        Decoupling enforcement from peer agents via an androgynous/neutral `Arbiter_VAR` role prevents peer personas
+        from sounding bureaucratic. Operates under strict 'in dubio pro reo' optical thresholds: 1st clear breach -> Yellow Card;
+        2nd breach -> Red Card (mandatory candidate in round r+1 without mild-roll grace).
+
+  SWM-HI-LAW-003_Somatic_Bandwidth_Collapse_and_Peripheral_Stage:
+    title: "Stage-3 UI Laws Under Human Sensory/Motor Occupation"
+    structural_principle: >
+      Text-based and pure voice HIs implicitly borrow the human's prefrontal and visual cortex as a rendering GPU.
+      Under acute sensory, motor, or social stress, brainstem/insular load confiscates working memory.
+    interface_invariants:
+      - "Fullscreen-First 16:9 stage with slim lower-third bar (~12-14% height) keeping agent eye-contact zones unobstructed"
+      - "Expressive stylized 3D character poses encoding autonomic leakage (brow/nose tension, posture, hands, feet) without clinical uncanny valley"
+      - "Speech-Gated Netto Countdown (Gold Announcement -> Red Active Net Timer -> Green Completion)"
+      - "Runtime live-lock during active timers paired with user self-voice playback suppression"
+
+  SWM-HI-LAW-004_Multi_Tier_Cognitive_Organism_and_Decision_Interferometer:
+    title: "2+2+2+Sys1 Architecture & Quantitative Emotion-vs-Optimum Delta"
+    layer_topology:
+      shared_environment_physics:
+        stage_renderer: "Master-reference anchored image generator with 3-step expressive fallback ladder (SHARP -> NORMAL -> SAFE)"
+        voice_synthesizer: "SHA-256 voice-DNA locked TTS engine with 24 kHz mono PCM normalization and sub-segment offset ledger"
+      individual_subconscious_layer:
+        role: "Fast stateless sensory & brainstem reflex per agent (~300 ms conceptual lead, thinking_budget=0)"
+        asymmetry: "Agent_Alpha_Sub scans geometric/facial cues with high threshold; Agent_Beta_Sub scans vocal prosody and breath with low threshold"
+      individual_conscious_cortex:
+        role: "Append-only stateful session per agent (leveraging implicit system-prefix caching)"
+        information_firewall: "Strict split between audible `SPOKEN_LINE` (shared on table) and `HIDDEN_THOUGHT` (sealed until post-session debrief)"
+      parallel_system1_decision_interferometer:
+        role: "Dedicated low-latency probabilistic decision model running in parallel thread on discrete choices (50:50 risk, alliance pot choice, endgame veto)"
+        metric: "Delta_bias = I(actual_character_choice == target_option) - P_System1(target_option)"
+    training_implication: >
+      Prevents split-brain dialogue artifacts while producing clean ground-truth labels for how pride,
+      domain sensitivity, or accumulated social grievances pull an embodied persona away from cold game-theoretic optimality.
+
+  SWM-HI-LAW-005_Two_Phase_Optical_Interferometer_and_Cross_Screen_Counter:
+    title: "Separating Solo Task Load (T1) from Social Mirror Load (T2)"
+    protocol:
+      phase_t1_baseline: "Human performs initial task seconds against static announcement stage (measures solo physical/cognitive load)"
+      phase_t2_social_cut: "Synchronized cut to amused co-winner stage + double-pass commentary (measures social mirror rucksack spike T2 - T1)"
+      cross_screen_backchannel: >
+        When an AI agent is the obligated performer, the human's webcam stream is audited at the `BILD_2` highlight peak.
+        Only verified affective leakage (`GRIN_CAUGHT` or `SYMPATHY_WINCE`) triggers a 1-sentence direct eye-contact counter in Step 5.
+
+  SWM-HI-LAW-006_Loriot_Timing_Law_and_4Track_Monotonic_Timeline:
+    title: "Millisecond Perception Logging, Dead-Air Detection & Inter-Tick Affect Simulation"
+    structural_principle: >
+      In humor, negotiation, and high-presence interaction, timing is a primary semantic carrier:
+      a 400 ms pause before a counter is dry wit; a 2,300 ms pause caused by an uncloaked API call is an immersion fracture.
+      Machine-centric API logs cannot diagnose human-perceived pacing unless unified with stage pixels, headphone syllables, and human sensor onset.
+    four_synchronized_tracks:
+      TRACK_API: "Start, end, gross latency, acoustic/cut cover window, effective perceived wait, token/cache telemetry, and System-1 decision readings"
+      TRACK_STAGE_UI: "Exact UI render timestamp of every visual cut (0-ms click preview, timed reveals), clock color state edges, and lock releases"
+      TRACK_AUDIO_OUT: "Actual headphone playback start/end plus sample-exact speaker handover windows (`offset_ms`, `duration_ms`) inside stitched multi-voice WAVs"
+      TRACK_HUMAN_IN: "Button/keystroke submits, live `#USER_TAG#` pins, microphone window + `voice_onset_ms` hesitation latency, and every 2.5 FPS webcam frame"
+    post_session_capabilities:
+      dead_air_detector: "Flags intervals >= 800 ms between `USER_ACTION_SUBMIT`/`MIC_RECORD_END` and first `AUDIO_PLAY_START`/`STAGE_DIRECTIVE_RENDER`"
+      continuous_affect_reconstruction: >
+        Enables an offline high-reasoning model during post-session review to reconstruct the continuous second-by-second
+        internal state trajectory of all agents between discrete live cortex calls (e.g., mapping an agent's internal composure shift
+        at t = 14.0 s when observing a human micro-smile 420 ms after a visual peak cut).
+
+  SWM-HI-LAW-007_Seal_Preserving_Longitudinal_Character_Evolution:
+    title: "Immutable DNA Core + Offline REM Consolidation + Additive Nuance Overlay"
+    three_tier_memory_hygiene:
+      tier_1_immutable_dna_seal: "Core personality, sensory gain profile, visual traits, and voice lock remain SHA-256 sealed across seasons."
+      tier_2_offline_rem_relational_update: "Only completed LIVE sessions update relational scores and episodic memories via an offline high-thinking REM pass (DRY_RUN and REHEARSAL remain Read-Only)."
+      tier_3_post_retro_nuance_overlay: >
+        Subtle interpersonal micro-nuances discovered during the 4-track post-session retrospective (e.g., sensitivity to a >1 s pause,
+        learned human hesitation tells, subtle running callbacks) are stored in an additive `char_nuance_overlay.json` injected at session init
+        without mutating the base DNA seal.
+
+# ------------------------------------------------------------------------------
+# BENCHMARK & TELEMETRY TARGET CORRIDORS (EMPIRICAL CALIBRATION TEMPLATE)
+# ------------------------------------------------------------------------------
+benchmark_targets:
+  timing_and_immersion:
+    causal_click_preview_switch_ms: "<= 15 ms (local RAM buffer)"
+    target_perceived_dead_air_ms: "< 800 ms (flagged in timeline_sync_summary.json)"
+    acoustic_latency_cloaking_ratio: "typically >= 70% of gross image/cortex compute hidden behind 4-beat draw or prep windows"
+    speech_gated_clock_jitter_ms: "typically <= 50 ms via monotonic perf_counter scheduling"
+  cost_and_caching:
+    stateful_cortex_prefix_cache_hit_ratio: "typically 85-95% input tokens cached from round 2 onward"
+    post_round_forensic_audit_overhead: "low single-digit cent fraction per round (stateless low-res 4-panel strip)"
+    forensic_session_archive_compression: "typically 90-95% size reduction into self-contained upload bundle preserving 4-track JSONL, waveform audits, and proof strips"
