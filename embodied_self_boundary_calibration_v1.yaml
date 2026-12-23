@@ -1,0 +1,151 @@
+# ==============================================================================
+# Embodied Self-Boundary Calibration (Efference-Copy Self-Tickle & Load-Switch)
+# Repository: https://github.com/humanai2026/3D_Affordance
+# License: MIT | Content Rating: FSK-0 | Pillars: 4 (Physical Affordance), 5 (Organism Cascade)
+# ==============================================================================
+
+schema_version: "1.0.0"
+artifact_id: "embodied_self_boundary_calibration_v1"
+date: "2026-12-23"
+repo_target: "humanai2026/3D_Affordance"
+license: "MIT"
+content_rating: "FSK-0"
+research_pillars:
+  - "pillar_4_physical_anatomical_affordance_and_balance"
+  - "pillar_5_bidirectional_organism_cascade_and_honest_rem"
+related_concepts:
+  - "SWM-SELF-TOUCH-001"
+  - "SWM-SELF-TICKLE-001"
+  - "SWM-BIO-3CLOCK-001"
+  - "SWM-SINGLE-OPEN-LAYER-001"
+
+dual_provenance:
+  human_embodied_intuition: >
+    Empirical observation that minimal travelling touch on the hollow medial
+    arch of the bare foot triggers intense reflex ticklishness (analogous to
+    an insect walking across an immobilized sole), whereas thicker lateral
+    torso tissue requires higher pressure; plus the hypothesis that an
+    uncalibrated infant-like agent starts without self-touch suppression.
+  silicon_control_synthesis: >
+    Translation into a three-clock sensorimotor architecture pairing
+    superficial travelling tangential shear sensors, fingertip shear feedback,
+    a spinal load-switch separating unloaded reflex alarm from loaded 3D
+    profile sensing, and REM-consolidated efference-copy cancellation as a
+    falsifiable test for bodily self-boundary emergence.
+
+core_thesis:
+  summary: >
+    Adults normally cannot self-tickle because cerebellar forward models
+    match efference copies of voluntary hand commands against incoming
+    cutaneous signals and attenuate predictable shear before conscious
+    awareness. An uncalibrated embodied agent starts without a hand-to-sole
+    forward model; therefore, its first voluntary touch on its own unloaded
+    medial arch should trigger a measurable startle/tickle micro-withdrawal
+    and cortical vigilance spike. When self-generated shear cancels after
+    offline consolidation while identical external shear continues to trigger
+    the reflex, the organism demonstrates a falsifiable bodily self-boundary.
+  falsifiable_marker: "self_tickle_extinction_with_preserved_external_sensitivity"
+
+tissue_damping_and_receptor_model:
+  current_baseline_gap: >
+    Load-bearing plantar pads (heel, medial ball, lateral ball, hallux, toes)
+    are optimized for high-force stance support and leave the hollow medial
+    arch sensorily uninstrumented.
+  proposed_extensions:
+    medial_arch_array:
+      zones: "2-3 sequential superficial zones along hollow medial arch"
+      stimulus_modality: "knismesis_minimal_travelling_tangential_shear"
+      normal_force_band_n: [0.2, 3.0]
+      tissue_damping_class: "low_damping_thin_skin_over_superficial_receptors"
+      contrast_zone_note: >
+        Lateral torso/flank regions act as mechanical low-pass filters with
+        deeper tissue damping, suppressing millinewton surface noise and
+        requiring higher normal pressure to recruit protective flank reflexes.
+    hand_sender_array:
+      mode: "5finger_inner_pad_shear"
+      required_channels:
+        - "normal_force_n"
+        - "tangential_friction_shear_vector"
+        - "motor_efference_command_copy"
+      rationale: >
+        Normal contact force alone cannot disambiguate active skin gliding;
+        matching tangential fingertip shear against arch zone-to-zone shear
+        supplies the minimal correlation basis for self-attribution.
+
+spinal_load_switch:
+  design_problem: >
+    Using the same medial arch sensor array for both light-touch protection
+    and upright balance must never trigger spurious tickle buckling during
+    squats, walking, or climbing.
+  gating_rule:
+    total_foot_load_low_n: 35.0
+    total_foot_load_high_n: 50.0
+    unloaded_regime:
+      condition: "total_foot_load_n < 35.0"
+      role: "protective_tickle_alarm_and_self_boundary_calibration"
+      micro_withdrawal_active: true
+    transition_band:
+      condition: "35.0 <= total_foot_load_n <= 50.0"
+      role: "smooth_spinal_inhibition_hysteresis"
+    loaded_regime:
+      condition: "total_foot_load_n > 50.0"
+      role: "3d_profile_tactile_surface_sensing"
+      micro_withdrawal_active: false
+      examples: ["ladder_rung", "rounded_edge", "curved_shell_support"]
+
+blocked_withdrawal_resonance_loop:
+  phenomenon: "zero_escape_dof_amplification"
+  mechanism:
+    - "Unpredicted travelling shear arrives on unloaded medial arch."
+    - "Spinal loop commands immediate reflex withdrawal."
+    - "Mechanical immobilization keeps proprioceptive displacement near zero."
+    - "Travelling shear persists across sequential arch zones."
+    - "Unresolved prediction error loops back and locks cortical attention at peak frequency."
+  system_mapping:
+    attention_hz_transition: "2.0 Hz resting -> 24.0 Hz sustained fixation"
+    structural_analog: "zero_exit_homeostatic_alert_loop"
+
+artificial_delay_falsification_test:
+  purpose: "Confirm self-suppression relies on causal timing rather than global desensitization."
+  protocol:
+    baseline_after_rem: "0 ms lag between hand efference and arch shear -> reflex suppressed."
+    perturbation_probe: "100-200 ms injected lag between hand command and arch shear -> tickle reflex re-emerges."
+    external_probe: "0 ms external actor/disturbance shear -> tickle reflex fully active."
+
+three_clock_mapping:
+  clock_0_physics_hz: 1000
+  clock_1_spinal_hz: 200
+  clock_2_cortical_hz_range: [1.0, 24.0]
+  flow:
+    - "Clock 0 resolves low-force travelling shear and fingertip friction."
+    - "Clock 1 checks spinal load-switch and efference-copy residual; triggers micro-withdrawal only when unloaded and unpredicted."
+    - "Clock 2 receives ascending vigilance wakeup only on prediction-error residual, conserving cortical attention once self-touch is consolidated."
+
+developmental_curriculum_sequencing:
+  order:
+    - step: 1
+      phase: "upright_leg_foundation"
+      rationale: "Stabilize stance, deep squat, and forefoot balance on the existing sensor rig before changing plantar receptors."
+    - step: 2
+      phase: "supine_self_touch_and_boundary_calibration"
+      posture: "supine_mat (zero fall risk)"
+      rationale: >
+        Insert self-calibration BEFORE rigid external object grasping. A rigid
+        block gives no bidirectional sensory echo, whereas one's own responsive
+        foot calibrates fingertip force, tissue yield, and self-boundary in one loop.
+    - step: 3
+      phase: "rigid_external_object_grasping"
+      rationale: "Transfer calibrated fingertip shear and impedance bounds to external tools and structures."
+    - step: 4
+      phase: "optional_social_balance_integration"
+      concept: "crouching_ball_of_foot_object_handover"
+      rationale: >
+        Couple forefoot crouch equilibrium, extended-arm counterbalance, gentle
+        head tilt, and compliant release upon delicate external pull—bridging
+        biomechanics directly into calm everyday human-robot interaction.
+
+success_criteria:
+  - "Pre-calibration supine first-touch triggers micro-withdrawal and 24 Hz vigilance boost."
+  - "Post-REM self-touch attenuates withdrawal while external shear retains full reflex gain."
+  - "Injected 100-200 ms sensory delay reliably restores self-tickle response."
+  - "Loaded stance and squat cycles (> 50 N) show zero false tickle triggers."

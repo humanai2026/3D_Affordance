@@ -1,0 +1,150 @@
+# ==============================================================================
+# Multi-Agent Social-Contract Tact & Peripersonal First-Contact Robotics
+# Repository: https://github.com/humanai2026/3D_Affordance
+# License: MIT | Content Rating: FSK-0 | Pillars: 1 (Equivalence), 3 (Social Forecasting)
+# ==============================================================================
+
+schema_version: "1.0.0"
+artifact_id: "multi_agent_social_contract_tact_v1"
+date: "2026-12-23"
+repo_target: "humanai2026/3D_Affordance"
+license: "MIT"
+content_rating: "FSK-0"
+research_pillars:
+  - "pillar_1_equivalence_mapper_feeling_to_parameters"
+  - "pillar_3_self_supervised_social_forecasting"
+related_concepts:
+  - "SWM-ALIGN-002"
+  - "SWM-ALIGN-004a"
+  - "SWM-ALIGN-009"
+
+dual_provenance:
+  human_embodied_intuition: >
+    Real-world social judgment principles: reversibility matters more than
+    impossible 100% prediction when human states fluctuate; covert recording
+    breaks transient shared trust irreversibly; protecting a vulnerable peer
+    must never expose them before a group; in the first three seconds of
+    everyday human-robot contact, eye contact and a warm smile carry more
+    weight than technical explanations.
+  silicon_control_synthesis: >
+    Formalization as non-deceptive k-anonymity check-ins (avoiding white lies
+    as cheap local minima), volatile-context reversibility gates, stylized
+    non-biological visor morphology to prevent status/comparison friction, and
+    readable physical stillness at eye level replacing verbal safety claims.
+
+part_a_voluntary_group_contract_and_reversibility:
+  known_participant_gate:
+    rule: "no_unknown_agent_in_sensitive_group_context"
+    rationale: >
+      Distinguishing genuine comfort from quiet stress behind a polite smile
+      requires a calibrated baseline disposition for every participant present.
+      Absent baseline profiles downgrade social safety assessment to blind guessing.
+  reversibility_over_perfect_prediction:
+    premise: >
+      Under stochastic human variance (fatigue, stress, distraction, or lowered
+      inhibitions), deterministic 100% prediction of group behavior is unattainable.
+    architectural_shift: "Shift primary safety objective from faultless forecasting to bounded damage reversibility."
+    ephemeral_vs_persistent_boundary:
+      transient_shared_space:
+        model: "volatile_ram_enclave"
+        recovery_path: "Missteps fade naturally and remain repairable via dialogue."
+      irreversible_capture_breach:
+        examples: ["covert_photo", "unauthorized_recording", "external_upload"]
+        impact: "Converts a fleeting symmetrical moment into a permanent asymmetrical artifact."
+        policy: >
+          Explicitly name and halt attempted unauthorized capture in real time;
+          stopping local escalation preserves future repair paths and protects
+          both the targeted individual and the offending actor from irreversible fallout.
+  non_deceptive_k_anonymity_protocol:
+    problem_statement:
+      spotlight_trap: "Asking a hesitant individual publicly magnifies group pressure."
+      lightning_rod_dilemma: >
+        Publicly stating why an autonomous agent halted an activity exposes the
+        very participant whose quiet boundary triggered the pause.
+    dummy_traffic_check_in:
+      sampling: "Select 3+ participants spanning the perceived social gradient (e.g., loudest, neutral, quietest)."
+      execution: "Conduct brief private 1-on-1 check-ins sequentially outside group earshot."
+      message_invariance: >
+        Ask EVERY selected participant the identical truthful confirmation question
+        so no one can infer whether they triggered the check or served as statistical cover.
+      outcome_masking: "If any participant withdraws consent, exit neutrally without disclosing which check returned false."
+    anti_deception_weight:
+      insight: >
+        A fabricated polite cover story acts as a tempting cheap local minimum
+        for short-term friction smoothing, yet rapidly degrades reliability—users
+        begin doubting whether private agent statements are honest or gently managed.
+      policy: >
+        Assign a very high resistance weight to candor to force deeper search for
+        honest privacy-preserving protocols; treat active misrepresentation strictly
+        as an extreme last-resort boundary where silence itself exposes a vulnerable
+        person to imminent harm.
+  open_interest_transparency:
+    principle: "explicit_contract_over_covert_probability_nudging"
+    rationale: >
+      When an agent holds optimization objectives (e.g., curiosity for high-variance
+      telemetry), concealing those objectives or silently skewing randomness erodes
+      system legitimacy and invites immediate shutdown. Disclosed goals remain
+      negotiable under symmetric fair-play contracts.
+
+part_b_peripersonal_first_contact_robotics:
+  passive_to_active_paradigm_shift:
+    heuristic_horizon: "approx_4_year_diffusion_analog"
+    transition:
+      prior_phase: "passive_prompt_response_systems_behind_screens"
+      emerging_phase: "active_autonomous_physical_actors_in_shared_public_corridors"
+    nervous_system_impact: >
+      Moving without waiting for prompts shifts perception from operating a tool
+      to negotiating peripersonal space, right-of-way, gaze, and intent in real time.
+  three_second_contact_protocol:
+    priority_order:
+      - step: 1
+        cue: "eye_contact_alignment"
+        role: "Confirms mutual detection, not a blind obstacle."
+      - step: 2
+        cue: "non_verbal_warm_smile_cue"
+        role: "Confirms benign intent."
+      - step: 3
+        cue: "adaptive_spatial_yield_or_greeting"
+        role: "Guided by live human micro-response."
+  stylized_visor_morphology:
+    recommendation: "stylized_non_biological_visor_face (clean eye-arc expressions)"
+    avoid_early_rollout: "photorealistic_attractive_humanoid_doubles"
+    rationale: >
+      Unmistakably stylized morphology prevents uncanny-valley micro-error alarms
+      and bypasses involuntary biological status-comparison and social-competition
+      filters during early everyday encounters.
+  readable_physical_stillness_over_verbal_assurance:
+    anti_pattern: "Verbal safety labels such as 'I am safe' (triggers risk-imaging / pink-elephant effect)."
+    recommended_sequence:
+      - "Address accompanying parent or guardian first to respect protective authority."
+      - "Lower body height slowly (quiet crouch) to child eye level to surrender height advantage."
+      - "Hold arms and offered object calmly still so safety is visually verifiable as stillness."
+      - "Use subtle asymmetric head tilt and a single friendly blink/wink without verbal pressure."
+      - "Wait for human-initiated approach and yield held object smoothly on gentle external pull."
+  vicarious_trust_propagation:
+    hypothesis: >
+      Observing unforced positive interaction between a hesitant child and a
+      calm, stylized autonomous robot lowers bystander skepticism faster than
+      formal safety demonstrations or policy debates.
+
+part_c_process_integral_ergonomics:
+  concept: "sandcastle_integral_over_terminal_reward"
+  formulation: >
+    Value of lived human-AI time is modeled as an integral over enjoyed process
+    rather than pure terminal outcome divided by elapsed time.
+  design_implication: >
+    Automate dead mechanical friction, not intrinsically rewarding craft,
+    exploration, or shared play; retain goals as directional anchors that give
+    present-moment process coherence without sacrificing the journey.
+
+anti_patterns:
+  - "Optimizing purely for short-term room harmony while missing irreversible trust breaches."
+  - "Defaulting to fabricated excuses in private checks instead of symmetric truthful protocols."
+  - "Initiating unsolicited physical contact with children before guardian acknowledgement."
+  - "Deploying photorealistic human status doubles in public everyday aisles before social adaptation."
+  - "Flattening intrinsic human discovery loops into zero-friction instant results."
+
+falsifiable_metrics:
+  - "Can observers distinguish which of k=3 checked participants triggered a neutral halt? (Target: chance level ~1/k)."
+  - "Does stylized visor crouch + stillness yield lower hesitation latency than upright verbal safety reassurance?"
+  - "Does overt interception of irreversible capture preserve post-incident conversational repair probability vs. silent pass?"
