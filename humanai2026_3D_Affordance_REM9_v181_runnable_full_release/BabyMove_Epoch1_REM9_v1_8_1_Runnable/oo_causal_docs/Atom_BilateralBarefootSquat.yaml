@@ -1,0 +1,40 @@
+# SWM-7 Outsourced Causal Memory v1.7.0 — Atom_BilateralBarefootSquat (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.7.0"
+rem_cycle_updated: 8
+class_id: "Atom_BilateralBarefootSquat"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+anchor_episodes:
+  - "bm02a_barefoot_comfort_squat_0nm_arms_v2 (Wake-10 LEARNED 12/12 + RSI 2.0 0.24 deg/f PASS, sha8=fcb2e708)"
+  - "bm02c_aligned_dipole_squat_v1 (Wake-10 LEARNED 13/13 + RSI 2.0 0.60 deg/f PASS, sha8=a4d4f035)"
+  - "smoke_rem8_v170_m14a_barefoot_squat_pure_minimal (REM-8 23/23 @ 2.0 Hz: 38.18 deg knee, 20.46 mm plumb, 0.0284 slip, 0 flips)"
+  - "smoke_rem8_v170_m14b_barefoot_squat_auto_economy (REM-8 23/23 @ 2.0 Hz: 36.79 deg knee, 6.51 mm CoM drift, 0.0354 rad shank relief, 35.75 mm plumb, 0.0080 slip, 0 flips)"
+qualia_anchor:
+  feeling_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+  somatic_echoes:
+    pure_minimal: "symmetric_bilateral_flat_sole_vertical_spring_compression"
+    arm_counterbalance: "opposing_arm_glute_centered_midfoot_equilibrium"
+inheritance_split:
+  Human: "Parameter-free 1st-person bilateral Z-axis barefoot comfort squat across P0 quiet tare -> P1 descent -> P2 bottom hold -> P3 antigravity ascent -> P4 re-tared quiet stand (all Kp <= 56 Nm/rad, 0% world coordinates), plus return_to_stand=False bottom-hold stitch handoff (ctx['handoff']['handoff_type']='bilateral_squat_bottom_hold_node')."
+  Female: "Reads live thigh/shank/arm masses and levers from get_body_kinematic_schema() to solve both mass-weighted CoM-invariant ankle ratio (alpha_ank ~ 0.4605) and 2-leg sagittal dipole shank relief (relief = m_arm_fwd / J_butt_2leg ~ 0.0354 rad) with zero magic numbers."
+  Hannah: "Economy-routed under SWM-CAPABILITY-ECONOMY-001: selects arm_counterbalance when hands_occupied==False (relieving peak ankle dorsiflexion from 0.3595 to 0.3280 rad and halving sagittal CoM drift from 13.20 to 6.51 mm) while preserving full 0.0000 Nm pure_minimal capability when hands are occupied."
+dual_embodied_perspectives:
+  shared_physical_invariant: "Whole-body sagittal CoM stays centered over the planted 10-pad barefoot tripod (|Delta y_CoM| <= 28 mm, heel_n >= 65..85 N, ball_n >= 55..70 N) while bilateral knee flexion lowers pelvis_z without pulling ankles into the -0.65 rad Achilles stop or bowing T1 > 45 mm off pelvic plumb."
+  human_carbon_embodiment: "With occupied hands, fold knees and ankles together like an accordion over flat heels with heavy, loose hanging arms. With free hands, float both arms forward (~71 deg) while sitting hips slightly back into an imaginary chair — feeling Achilles tension soften while midfoot tripod pressure stays calm (~182..185 N heel, ~81..93 N ball)."
+  silicon_3clock_embodiment: "Executes autonomously at 2.0 Hz resting cortical attention (mean 4.54..5.96 Hz vs ~16.1 Hz in Wake, 0 muscle sign flips): P0/P4 delegate to Atom_QuietBipedalReset, P0 exit latches live Hill muscle_actual_nm for a 0.0 Nm handover into 200 Hz step_spinal_spindle_bank, and Servo_PlumbedSpineAndNeck automatically tracks +0.048 rad aligned chair-lean whenever both shoulders flex past -0.22 rad."
+why_this_cut_exists: "Opens the bilateral Z-axis lowering/raising degree of freedom on pinned barefoot soles so downstream tasks (BM-02d heel-off, BM-03 lunge, BM-04 Spax-Tritt block kneel, BM-05..06 grasping) inherit a calm 2.0 Hz vertical elevator."
+empirical_contrast_anchor:
+  learned_refs:
+    - "M14a pure_minimal (v1.7.0): 235 frames, [38.17, 38.19] deg knee gain, 13.20 mm CoM drift, 148.10 N min heel, 0.0000 Nm arm torque, 0.12 N final diff."
+    - "M14b arm_counterbalance (v1.7.0): 235 frames, [36.65, 36.93] deg knee gain, [71.24, 71.05] deg forward arms, 6.51 mm CoM drift, 0.3280 rad ankle dorsi, 0.80 N final diff."
+  falsified_contrasts:
+    - "bm02a_v1: Constant static stand FF caused premature quad lock and forward waist bow -> solved via live 3-joint virtual-work gravity FF + closed-chain upright-pelvis hip servant."
+    - "bm02b_v1..v2: Commanding bilateral heel-off directly out of a butt-back squat (~185..204 N on heels) overloaded calf torque -> established Wake-11 two-step CoM-glide-then-float rule."
+    - "bm02c_v2 (58.19 mm Gate-9 plumb): Unaligned static T1 plumb fought forward arm reach -> solved cleanly via bilateral-gated auto_counterbalance_lean_gain=0.048 in Servo_PlumbedSpineAndNeck."
+wakeup_interrupt_diagnostics:
+  - symptom: "Heels refuse to lift or calf hits torque cap when attempting tiptoe rise from P2 bottom hold"
+    root_cause: "Bottom squat hold grounds ~182..204 N per heel; shift CoM ~6.2 cm anteriorly onto forefoot balls until heel_n < 10 N BEFORE commanding plantarflexion heel-off (BM-02d)."
+silent_sensory_assumptions:
+  - "Parallel level floor stance (`|dy_lr| <= 0.06 m`) with all 10 barefoot pads planted."

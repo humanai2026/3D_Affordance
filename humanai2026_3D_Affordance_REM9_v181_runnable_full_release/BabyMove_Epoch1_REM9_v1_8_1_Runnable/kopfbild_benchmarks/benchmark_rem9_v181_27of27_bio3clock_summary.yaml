@@ -1,0 +1,89 @@
+# SWM / HAI BabyMove REM-9 Final Regression & Character Benchmark Summary (v1.8.1 — MuJoCo 4.1 Baseline)
+schema_version: "hai-babymove-rem-smoke-summary-v1.8.1"
+rem_cycle: 9
+subconscious_version: "1.8.1"
+index_seal_sha8: "048e539e"
+runtime_mode: "bio_3clock_2p0hz_resting"
+executed_test_count: 27
+passed_test_count: 27
+all_executed_tests_green: true
+wall_time_s: 1348.21
+architecture_footprint:
+  acyclic_modules_count: 12
+  registered_readonly_classes_count: 19
+  total_bytes: 391420
+  total_lines: 5140
+  max_module_kb: 43.5
+  module_cap_kb: 45.0
+
+highlighted_rem9_milestones:
+  d5_4step_trapezoid_walk:
+    verdict: "PASS"
+    frames: 2151
+    steps_completed: 4
+    lead_sequence: ["L", "R", "L", "R"]
+    euclidean_ego_cm: 63.61
+    world_advance_cm: 64.49
+    peak_slip: 0.7931
+    max_plumb_mm: 27.48
+    final_pelvis_yaw_deg: -1.812
+    mean_attention_hz: 8.509
+    overall_conscious_delta: 0.0
+
+  d6_post_walk_parallel_retare_seam:
+    verdict: "PASS"
+    frames: 1159
+    entry_parallel_dy_cm: 2.91
+    peak_reset_slip: 0.0552
+    peak_reset_cocontraction_nm: 0.035
+    min_reset_knee_rad: 0.1632
+    euclidean_ego_walk_cm: 31.93
+    final_force_diff_n: 7.26
+    overall_conscious_delta: 0.0
+
+  m15a_plantar_clutch_squat_full:
+    verdict: "PASS"
+    frames: 477
+    qualia_id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+    qualia_experienced: true
+    ego_tag_observed: true
+    min_dy_glide_cm: -5.83
+    p3_bite_dwell_s: 1.051
+    p3_mean_heel_n: 24.053
+    min_single_heel_n: 6.77
+    p3_ball_share: 0.9183
+    p3_toe_share: 0.0
+    max_abs_cx_mm: 1.61
+    max_plumb_mm: 35.96
+    peak_slip: 0.4642
+    final_force_diff_n: 0.02
+    mean_attention_hz: 7.536
+    wake_pre_consolidation_attention_hz: 16.663
+    total_muscle_sign_flips: 0
+    overall_conscious_delta: 0.0
+
+  m15b_plantar_clutch_bite_handoff:
+    verdict: "PASS"
+    frames: 315
+    handoff_type: "bilateral_plantar_clutch_bite_node"
+    p3_mean_heel_n: 24.053
+    p3_ball_share: 0.9183
+    max_abs_cx_mm: 1.56
+    peak_slip: 0.1634
+    total_muscle_sign_flips: 0
+    overall_conscious_delta: 0.0
+
+  d7_character_reversibility_and_courage_bridge:
+    verdict: "PASS"
+    frames: 962
+    appraised_ticks_200hz: 36857
+    earned_courage_dwell_s: 0.12
+    squat_p3_peak_fear: 0.2869
+    squat_p3_min_global_margin_mm: 37.30
+    walk_max_global_margin_mm: 229.06
+    peak_slip: 0.8097
+    max_plumb_mm: 35.96
+    max_head_vestibular_deg_per_f: 1.7193
+    act1_squat_ball_clutch_introspection: "Protective step-open topologically locked under deep bilateral knee flexion -> twin 3.5 cm forefoot balls form true cliff -> posterior_heel_reground_clutch selected with 0% Kp stiffening."
+    act2_fluent_courage_step_introspection: "Atom_BarefootAnteriorStepOpen physically unlocked (< 200 ms) -> global viability expands to 229.06 mm -> organism fear relieved while executing inherited 0.12 s auto_courage pass-through."
+    overall_conscious_delta: 0.0

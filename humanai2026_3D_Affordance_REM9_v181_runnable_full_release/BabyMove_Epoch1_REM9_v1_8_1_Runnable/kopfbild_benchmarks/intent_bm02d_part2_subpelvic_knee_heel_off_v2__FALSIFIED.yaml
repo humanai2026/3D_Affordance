@@ -1,0 +1,106 @@
+# SWM-7 BabyMove Sealed Falsified Episode (Schema v1.5 — Wake-11 / Takt W3)
+# [AB AUF DEN REM-STAPEL] -> REM_Stapel/bm02d_part2_subpelvic_knee_heel_off_v2/
+"0_meta":
+  schema_version: "1.5"
+  action_id: "bm02d_part2_subpelvic_knee_heel_off_v2"
+  predecessor_falsified_ids:
+    - "bm02d_part2_courage_heel_off_v1"
+    - "bm02d_part2_courage_heel_off_v2"
+    - "bm02d_part2_subpelvic_knee_heel_off_v1"
+  predecessor_learned_ids:
+    - "bm02d_part1_2d_static_clutch_v2"
+    - "bm02c_aligned_dipole_squat_v1"
+    - "bm01n_4step_barefoot_trapezoid_walk_v4"
+  curriculum_stage: "BM-02d_Part2_ErblastFree_SubPelvic_KneeDrive_Heel_Off (Repair 1/2 — Major Breakthrough: 35.5 mm Airborne Lift for 2.65 s + Full Reversible Recovery & Stand-Up! 17/20 Gates PASS; Unpinned j_knee/j_hip Feedback Caused 61.5 mm Plumb & P2->P3 Deadlock)"
+  status: "falsified_episode"
+  rem_stack_seal: "[AB AUF DEN REM-STAPEL]"
+  routine_overlap: 0.0
+  corner_shave: 0.0
+  single_world_handshake:
+    organism_stack: "human.py_v1.2.8__hannah.py_v1.2.2__barefoot_rig.py_v1.1.0"
+    runtime_socket: "wake_runtime.py_v1.2.0_bio_3clock"
+    subconscious_index_version: "swm-7-subconscious-index-v1.7.0"
+    subconscious_index_sha256: "6fc401aa704955b100558d7d59a88c2a7a44a28279a4879333282e6c01546d65"
+    world_spec_sha8: "0be685c6"
+    trajectory_sha8: "6e74a5d7"
+    pose: "neutral_stand"
+    footwear_mode: "barefoot"
+    tier: "baby"
+    floor_friction_mu: 0.8
+    audit_trace_ref: "mujoco_report_bm02d_part2_subpelvic_knee_heel_off_v2.yaml, forensics_bm02d_part2_subpelvic_knee_heel_off_v2.json, blender_guard_render_bm02d_part2_subpelvic_knee_heel_off_v2.yaml, render_bm02d_part2_subpelvic_knee_heel_off_v2_fovea_w1_f0269_strip6.webp & video_1.mp4"
+  time_budget_feasibility:
+    fps: 24
+    max_seconds: 28.5
+    executed_duration_s: 18.458
+    total_frames: 443
+    blender_rsi2_guard: "PASS (max_joint_delta = 2.698 deg/f <= 8.0, max_head_vestibular = 1.181 deg/f <= 2.30)"
+"1_epistemic_context":
+  major_biomechanical_breakthrough_17_of_20_pass: "Empirical proof of the human researcher's sub-pelvic loaded-quad counter-thesis! With deeply flexed knees (48.3..50.1 deg) and warmly loaded amber quadriceps (-25.71 Nm) + calves (+32..35 Nm) visible in f0269_strip6.webp and video_1.mp4, Hannah lifted BOTH heels 35.50 mm (3.55 cm!) into 0.0 N free air for 2.646 seconds, survived the exact -8.70 mm anterior Capture-Point overhang that had knocked straight-kneed courage_v1 onto her knees, pushed smoothly back via P4 CoM-led counter-steer onto flat heels (184.7/193.5 N at f282), and ascended to symmetric quiet stand (231.2/231.5 N at f423, min_pelvis_z = 0.8149 m, peak_strain = 0.7358 < 0.95, peak_slip = 0.2807 < 0.95, Blender Guard PASS)!"
+  single_root_cause_of_all_3_remaining_gates: "(1) Airborne Jacobian Positive Feedback: applying flat-foot `+(j_knee * f_y_bal)/57` (+0.134 rad) and `+(j_hip * f_y_bal)/57` after heels left the floor softened the quads (jackknifing knees to 50.1 deg and heels to 35.5 mm even though lift_cmd was only 0.18 mm) while rotating the pelvis backward from +3.69 deg to +0.19 deg (hat_dpitch = -3.71 deg vs 3.50 deg limit, curving spine plumb to 61.53 mm vs 45.0 mm Gate 9, following plumb_mm = 31.5 - 9.1*(pelvis_pitch - 3.69)). (2) P2->P3 Deadlock at u_g = 0.640: heels lifted off at u_g = 0.640 < 0.78, freezing _glide_tau_s on fear >= 0.42 while ready_p3 waited for u_g >= 0.78 until t_el = 5.40 s timeout (leaving P3 with p3_samples = 1 < 6 even though knee=48.3 deg and quad=-25.71 Nm passed easily)."
+"2_intentional_chain":
+  why: "Achieve Erblast-free reversible bilateral squat heel-off with loaded quadriceps suspension."
+"3_active_sensor_gates":
+  passed_gates_17_of_20:
+    - "6/7 biomechanical hard gates PASS (no_fall 0.8149 m, strain 0.7358, slip 0.2807, twist 0.187 deg, visor 4.128 deg, nyquist 2.698 deg/f + Blender Guard PASS)"
+    - "p0_squat_handoff_clean, p1_pre_glide_2d_stillness_250ms"
+    - "bilateral_zero_heel_contact_0n_achieved (TRUE: 0.0 N on both heels!)"
+    - "subpelvic_heel_lift_ge_1mm_achieved (TRUE: 35.50 mm mean / 35.27 mm bilateral lift!)"
+    - "reversible_airborne_dwell_ge_120ms (TRUE: 2.646 s airborne + full recovery!)"
+    - "forefoot_planted_no_hop_le_2p5mm, passive_toes_unclawed (11.7% <= 18%), frontal_com_centered_le_25mm (3.2 mm)"
+    - "fear_telemetry_logged_in_trajectory, p4_reversible_heel_reground_ge_140n (TRUE: 185/194 N!), p6_final_upright_quiet_stand (TRUE!)"
+  failed_gates_3_of_20:
+    - "gate_9_torso_plumb_le_45mm (false: 61.53 mm at f269 due to +(j_hip*f_y_bal) rotating pelvis backward to +0.19 deg)"
+    - "hat_upper_body_quiet_pitch_le_3p5deg (false: 3.71 deg backward pelvis tilt vs 3.50 deg limit — missed by 0.21 deg!)"
+    - "subpelvic_quads_loaded_no_grey_thighs (false ONLY on p3_samples = 1 < 6 from P2 u_g=0.640 deadlock; knee=48.3 deg & quad=-25.71 Nm both passed!)"
+"4_force_and_physics":
+  unpinned_heel_jacobian_law: "Once heels unload (heel_min < 18 N), flat-foot Jacobian terms +j_knee*f_y_bal and +j_hip*f_y_bal must taper to 0 (w_flat -> 0) so f_y_bal acts purely through the ankle ball fulcrum without jackknifing the knees or tilting the pelvis backward against Servo_PlumbedSpineAndNeck."
+"5_expected_feeling":
+  ist_feeling: "Deep athletic skier's hover: thighs (-25.7 Nm) and calves (+35 Nm) glowing bright amber in unison while floating 3.5 cm above the parquet for 2.6 s and pressing effortlessly back onto flat heels."
+"6_ist_and_delta":
+  audit_status: "SEALED_FALSIFIED_AFTER_FORENSICS_V200_STRIP6_AND_FOVEA_VIDEO"
+  forensik_vor_versiegelung_gate: "PASSED (forensics_v2.json + blender_guard + fovea_w1_f0269_strip6.webp + video_1.mp4 inspected)"
+  ist_mensch:
+    verdict: "HELLGRUEN_BREAKTHROUGH_35MM_REVERSIBLE_HEEL_OFF_AND_STANDUP_WITH_SLIGHT_PELVIS_TUCK"
+    human_qs_timeline:
+      - "f001..f143 (0.0..6.0 s): DUNKELGRUEN [Clean squat & 2D stillness]"
+      - "f144..f273 (6.0..11.5 s): GELB_KNAPP [Both heels lift 35.5 mm for 2.65 s with glowing amber thighs & calves! Slight -3.71 deg backward pelvis tuck bends spine plumb to 61.5 mm while P2 deadlocks at u_g=0.64]"
+      - "f274..f443 (11.5..18.6 s): DUNKELGRUEN [Textbook P4 CoM-led counter-steer recovery onto 193 N flat heels & smooth P5/P6 upright stand!]"
+  ist_physik:
+    min_pelvis_z_m: 0.8149
+    max_torso_plumb_span_mm: 61.529
+    airborne_0n_dwell_s: 2.646
+    max_mean_heel_lift_mm: 35.5
+    max_bilateral_heel_lift_mm: 35.27
+    p3_mean_knee_deg: 48.3
+    p3_mean_quad_nm: -25.71
+    max_hat_dpitch_subpelvic_deg: 3.71
+    max_abs_cx_cm: 0.32
+    peak_strain_04: 0.7358
+    peak_slip_ratio: 0.2807
+    wake_muscle_sign_flips: 1
+  four_layer_cot_root_cause:
+    primary_layer: "layer_1_kopfbild_denkfehler"
+    layer_1_kopfbild_denkfehler: "Un-tapered +j_knee/+j_hip feedback on unpinned heels jackknifed lift to 35.5 mm and tucked pelvis -3.71 deg backward (61.5 mm plumb), while ready_p3's u_g>=0.78 guard deadlocked P2 at u_g=0.64."
+    layer_2_welt_geometriefehler: "None."
+    layer_3_physik_mapper_artefakt: "None."
+    layer_4_darstellungs_artefakt: "None."
+  causal_blame_split:
+    primary_fault_domain: "CONSCIOUS_NEW_LEARNING"
+    subconscious_performance_summary: "All 3 subconscious blocks achieved 1.000 equality, 0.0% delta, and clean P6 stand."
+    conscious_fault_summary: "Core sub-pelvic heel-off and P4 recovery succeeded! Only w_flat Jacobian tapering on knee/hip and deadlock-free P2->P3 handover needed."
+  next_wake_routing_decision:
+    selected_strategy: "KEEP_SUBCONSCIOUS_FIX_CONSCIOUS_DELTA"
+    rationale: "Repair Iteration 2 of 2 (bm02d_part2_subpelvic_knee_heel_off_v3): taper j_knee & j_hip in f_y_bal by w_flat = clamp((heel_min - 18)/45, 0, 1) so pelvis stays at +3.7..+4.1 deg (plumb ~28..34 mm <= 45 mm, |hat_dpitch| < 1.8 deg <= 3.5 deg) and knees stay at ~41..44 deg (~3..9 mm controlled lift), and hand over P2->P3 immediately when heel_max < 3.5 N so P3 collects >= 8 samples."
+  oo_utility_evaluation:
+    Atom_BilateralBarefootSquat:
+      utility_delta: "++"
+      context: "Loaded-quad entry."
+    Servo_PlumbedSpineAndNeck:
+      utility_delta: "++"
+      context: "Held horizon 1.18 deg/f."
+    Atom_QuietBipedalReset:
+      utility_delta: "++"
+      context: "2.0 N symmetry after 35.5 mm hover recovery!"
+  delta_by_block:
+    "2_intentional_chain": "Taper j_knee/j_hip feedback by w_flat as heels unload, and trigger P2->P3 immediately on heel_max < 3.5 N."
+  schema_extension_needed: false

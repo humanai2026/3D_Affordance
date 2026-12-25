@@ -1,0 +1,498 @@
+# SWM-7a Read-Only Subconscious Index (REM Cycle 9 Final — AI-Compact Zero-Peek Complettstecker v1.8.1)
+# Integrity Seal SHA256: 048e539e8d034aedbb61b6fe59f49bc94c27018322e0b97c309314c710aad1c9
+schema_version: "swm-7-subconscious-index-v1.8.1"
+rem_cycle_consolidated: 9
+sleep_mode_consolidated: "consolidate_hybrid_rem0b"
+previous_index_sha8: "d34be665"
+source_night_bundle: "REM_Stapel/rem_night_bundle.yaml"
+valence_and_pruning_state:
+  valence_law: "SWM-REM-VALENCE-001, SWM-REM-DIAGNOSE-001 & SWM-REVERSIBILITY-COURAGE-001 (REM-9 Two-Round Motor + Character Consolidation: 0pct_fear_stiffening, all Kp <= 57 Nm/rad, 2D forefoot-ball plantar clutch Qualia #7 + 200 Hz 3-stage reversibility/courage/fear appraisal & 1st-person LLM causal introspection bridge)"
+  pruning_law: "SWM-REM-PRUNING-001 (REM-9 v1.8.1 Complete: 19 blocks across 12 acyclic modules <=43.5KB adding subconscious_clutch_atoms.py & subconscious_reversibility.py, 27/27 bio_3clock @ 2.0Hz GREEN PASS)"
+  step_down_and_scope_lessons:
+    diagonal_to_parallel_3x: "Decompose coupled 2D diagonal tasks into orthogonal 1D planes first, then fuse with quadratic lateral shear relief w^2/(w_L^2+w_R^2) and continuous 2D scapular pole."
+    lighthouse_handover_bm01g_to_j: "Never push weight onto a landed foot via open-loop time w(t); require 200ms 3-pad barefoot tripod flush (8..38N) + position-driven w(cx) handover + q_follow peel down to 52N."
+    spindle_latch_and_truss_bm01l: "Latch touchdown onto filtered spindle.q_des (0.0 Nm jump, SWM-SPINDLE-LATCH-001) with coupled dh=-0.50*dk vertical feeler trim; keep fast pendulum damping in 200Hz spinal spindles rather than 10-24Hz cortical ff_nm (SWM-CLOCK-DOMAIN-TRUSS-001)."
+    froude_heel_off_and_bidirectional_cone_wake7_to_9: "Flat dual-tripod wedges rear ankle at -0.433 rad in diagonal stride (SWM-3D-FROUDE-HEEL-OFF-001 & SWM-3D-HEEL-OFF-TRADEOFF-001); single-sole capture cone |cx_st|<=0.053m is bidirectional (SWM-3D-CAPTURE-CONE-BIDIR-001) and frontal 4-bar parallelogram K_lat=291.5<668.9 N/m (SWM-SLEEP-PRESSURE-001) requires 200Hz 2D diagonal suspension bridge; all sagittal *_rx joints share +X Left axis so mtp_rx<0 is dorsal toe windlass fold (SWM-3D-MTP-AXIS-SIGN-001); 1st-person ZYX vestibular yaw integration + <12N torsional peel + ankle-relaxed parallel lockstep conserve ego heading within ~1.5 deg."
+    heel_peel_squat_dipole_and_chained_parity_wake10_rem8: "In diagonal step-close P1, peel rear heel (<5 N) onto a single forefoot-ball pivot (u_hp 105->43 N) while decoupling closed-chain hip_ry from unipedal air_sw and gating u_rel <21 N to eliminate the 15 cm two-pad torsional wrench; in chained parallel shifts (P5->P6a), maintain bilateral knee-length parity (ch_par + dk_lat) without horizontal knee-flexion drag; in bilateral barefoot squats, cancel live forward arm moment against 2-leg posterior shank/pelvis Jacobian while gating ~185 N bottom-hold heel load via anterior CoM glide before any future heel-off (BM-02d)."
+    parallel_spring_and_2d_diagonal_trust_bm01n_to_r: "Against a compliant <=48 Nm/rad front feeler leg, keep 200Hz rear Servo_UnipedalSphericalPillar(blend=1.0) within single-sole cap |x_goal| <= 0.053 m (never creep >0.058 m or ratchet front knee via min(q_kl)) with leg_<sw>_tactile_feeler declared while fn_sw < 22 N; once front tripod reaches >=88 N (15% W_tot) with flat rear heel >=25 N, release 100% of both legs at 2.0 Hz (SWM-AI-TRUST-001) to Atom_QuietBipedalReset(re_tare_from_current=True) + parallel is_stowing=True arm stow."
+consolidated_learned_episodes:
+  - {episode_id: "small_step_for_ai_v7", rem_cycle: 1, sha8: "44f9161c", role: "pure_minimal_unipedal_anchor"}
+  - {episode_id: "bm01b_foot_circle_cw_ccw_v2", rem_cycle: 2, sha8: "c2edde9d", role: "distal_30cm_foot_circle_on_L"}
+  - {episode_id: "bm01c_unipedal_arm_balance_v1", rem_cycle: 2, sha8: "551514de", role: "scapular_arm_outrigger_assist"}
+  - {episode_id: "smoke_barefoot_zeroshot_barefoot_v2", rem_cycle: 3, sha8: "9a6c1a2c", role: "zeroshot_barefoot_eu38_validation"}
+  - {episode_id: "bm01e_barefoot_out_in_tactile_brush_v3", rem_cycle: 3, sha8: "7503a55e", role: "barefoot_forefoot_tactile_brush_and_qualia"}
+  - {episode_id: "bm01f_lat_parallel_weight_rock_v1", rem_cycle: 4, sha8: "d1bd0cd3", role: "parallel_lateral_80_20_barefoot_seesaw"}
+  - {episode_id: "bm01f_sag_parallel_ap_rock_v1", rem_cycle: 4, sha8: "e32bf946", role: "parallel_sagittal_forefoot_hallux_to_heel_wave"}
+  - {episode_id: "bm01f_arm_diagonal_rock_v1", rem_cycle: 4, sha8: "491d79d3", role: "diagonal_2d_weight_roll_and_continuous_arm_pole"}
+  - {episode_id: "bm01k_baby_step_close_v1", rem_cycle: 4, sha8: "07a2b02b", role: "lighthouse_switch_and_200ms_tripod_flush_step_close"}
+  - {episode_id: "bm01l_part1_anterior_probe_return_v2", rem_cycle: 5, sha8: "0a16799f", role: "anterior_17cm_barefoot_600ms_tripod_probe_and_zero_graze_return_on_bio_3clock"}
+  - {episode_id: "bm01n_stepdown_early_subconscious_handover_v1", rem_cycle: 6, sha8: "fe555bf9", role: "planted_diagonal_96_4_to_50_50_early_20pct_trust_handover_on_bio_3clock"}
+  - {episode_id: "bm01l_full_chained_step_v1", rem_cycle: 7, sha8: "178b9eef", role: "wake7_first_shot_chained_barefoot_anterior_step_open_into_2p78n_50_50_diagonal_stance"}
+  - {episode_id: "bm03a_reverse_lunge_mtp_heel_off_v3", rem_cycle: 7, sha8: "112db6fa", role: "wake8_high_reverse_lunge_and_posterior_mtp_heel_off_windlass_prop_12p67n_qualia6"}
+  - {episode_id: "bm01m_full_bipedal_step_advance_v2", rem_cycle: 7, sha8: "8d1978c3", role: "wake9_first_complete_freestanding_barefoot_bipedal_forward_step_advance_le_2p3deg_f"}
+  - {episode_id: "bm02a_barefoot_comfort_squat_0nm_arms_v2", rem_cycle: 8, sha8: "fcb2e708", role: "wake10_pure_minimal_0nm_arms_flat_heel_barefoot_comfort_squat_38p9deg"}
+  - {episode_id: "bm02c_aligned_dipole_squat_v1", rem_cycle: 8, sha8: "a4d4f035", role: "wake10_live_body_schema_2leg_dipole_arm_counterbalance_chair_squat_9p19mm_com"}
+  - {episode_id: "bm01n_4step_barefoot_trapezoid_walk_v4", rem_cycle: 9, sha8: "09ba940b", role: "wake11_first_lived_4step_freestanding_barefoot_trapezoid_walk_65p87cm_offline_motor_gain"}
+  - {episode_id: "bm02d_part1_2d_static_clutch_v2", rem_cycle: 9, sha8: "8dfd1127", role: "wake11_overdamped_2d_forefoot_ball_plantar_clutch_bite_point_25p58n_heel_kiss_qualia7"}
+verified_diagnostic_seams:
+  - {seam_id: "smoke_rem7_step1_d2_post_step_retare_seam", rem_cycle: 7, role: "zero_double_arm_flap_hot_handoff_and_2d_diagonal_50_50_settle", plumb_mm: 21.78, peak_slip: 0.7190, final_diff_n: 5.48, min_seam_abd_rad: 1.0298, head_deg_f: 0.599, flips: 0}
+  - {seam_id: "smoke_rem7_step1_d3_diagonal_2d_feeder_84pct", rem_cycle: 7, role: "200hz_2d_diagonal_feeder_50_50_to_84p5pct_inside_0031m_capture_cone_and_return", plumb_mm: 20.16, peak_slip: 0.6059, mean_front_share: 0.8448, mean_abs_cx_front_m: 0.0309, flips: 0}
+  - {seam_id: "smoke_rem7_step1_d4_chained_step_yaw_stow", rem_cycle: 8, role: "chained_full_step_zyx_vestibular_yaw_conservation_neg0p05deg_and_internal_arm_stow", plumb_mm: 20.53, peak_slip: 0.7808, net_step_cm: 16.97, final_yaw_deg: -0.049, head_deg_f: 1.5309, flips: 16}
+  - {seam_id: "smoke_rem8_step1_d5_4step_trapezoid_walk", rem_cycle: 8, role: "4step_barefoot_trapezoid_walk_055s_ex_deadzone_heel_peel_and_euclidean_ego_odometry", plumb_mm: 27.48, peak_slip: 0.7931, steps_completed: 4, euclidean_ego_cm: 63.61, world_advance_cm: 64.49, final_yaw_deg: -1.812, head_deg_f: 1.4903, flips: 26}
+  - {seam_id: "smoke_rem8_v170_m14a_barefoot_squat_pure_minimal", rem_cycle: 8, role: "200hz_consolidated_0nm_arms_barefoot_squat_at_2hz_resting_attention", plumb_mm: 20.46, peak_slip: 0.0284, knee_gain_deg: 38.18, com_drift_mm: 13.20, min_heel_n: 148.10, head_deg_f: 0.101, flips: 0}
+  - {seam_id: "smoke_rem8_v170_m14b_barefoot_squat_auto_economy", rem_cycle: 8, role: "200hz_consolidated_live_dipole_arm_counterbalance_squat_and_auto_spine_lean_at_2hz", plumb_mm: 35.75, peak_slip: 0.0080, knee_gain_deg: 36.79, com_drift_mm: 6.51, shank_relief_rad: 0.0354, min_heel_n: 165.88, head_deg_f: 0.1595, flips: 0}
+  - {seam_id: "smoke_rem9_step1_d6_post_walk_parallel_retare_seam", rem_cycle: 9, role: "post_walk_parallel_sprung_knee_and_yaw_retare_seam_0p0552_reset_slip_0p035nm_cocon", plumb_mm: 33.58, peak_slip: 0.7959, reset_slip: 0.0552, reset_cocon_nm: 0.035, final_diff_n: 7.26, head_deg_f: 1.501, flips: 14}
+  - {seam_id: "smoke_rem9_v180_m15a_plantar_clutch_full_roundtrip", rem_cycle: 9, role: "200hz_consolidated_2d_plantar_clutch_squat_qualia7_7p54hz_attention_0p02n_end_diff", plumb_mm: 35.96, peak_slip: 0.4642, p3_mean_heel_n: 24.05, min_single_heel_n: 6.77, ball_share: 0.9183, max_cx_mm: 1.61, head_deg_f: 1.0226, flips: 0}
+  - {seam_id: "smoke_rem9_v180_m15b_plantar_clutch_bite_stitch_handoff", rem_cycle: 9, role: "200hz_plantar_clutch_bite_point_stitch_node_handoff_export", plumb_mm: 35.75, peak_slip: 0.1634, p3_mean_heel_n: 24.05, ball_share: 0.9183, max_cx_mm: 1.56, head_deg_f: 0.1595, flips: 0}
+epistemic_provenance_contract:
+  law: "SWM-AI-TRUST-001 & SWM-AI-TRUST-001b"
+  proven_rem_stairs:
+    - "Bilateral Barefoot Anterior Step-Open (0 -> 50/50 or 0 -> 84% diagonal feeder, 0 double arm-flap): Atom_BarefootAnteriorStepOpen(step_side='auto'|'L'|'R') @ 2.0 Hz -> PROVEN_REM_STAIR"
+    - "Bilateral Reverse Lunge & Posterior MTP Heel-Off Windlass Prop (hip-width rail, 10 to 15 deg pitch, Qualia #6): Atom_UnipedalPosteriorLungeHeelOff(stance_side='auto'|'R'|'L') @ 2.0 Hz -> PROVEN_REM_STAIR"
+    - "Multi-Step Alternating L->R->L->R Barefoot Trapezoid Walk across full [0.0, 2.20] s checkpoint_dwell_s continuum (0.55 s ex-deadzone closed, idempotent step counter, 2D Euclidean ego-odometry, ZYX heading conservation): Atom_BipedalStepAdvance(step_side='auto'|'L'|'R', step_length_m, lateral_lane_m, checkpoint_dwell_s, shift_duration_s, assist_mode, chain_continuation) @ 2.0 Hz -> PROVEN_REM_STAIR"
+    - "Bilateral Z-Axis Barefoot Comfort & Live-Dipole Counterbalance Squat (0 Nm pure_minimal & auto_economy arm_counterbalance with automatic spine lean alignment and bottom-hold stitch handoff): Atom_BilateralBarefootSquat(assist_mode='auto_economy'|'arm_counterbalance'|'pure_minimal', return_to_stand=True|False) @ 2.0 Hz -> PROVEN_REM_STAIR"
+    - "Bilateral 2D Forefoot-Ball Plantar Clutch Squat & Bite-Point Hold (Qualia #7, 8..38 N heel kiss, >=82% ball share, 0% toe clawing, CoM-locked u_k_act Z-ascent, and return_to_stand=False bite-point stitch handoff; free-hands dipole): Atom_BilateralPlantarClutchSquat(assist_mode='auto_economy'|'arm_counterbalance', return_to_stand=True|False) @ 2.0 Hz -> PROVEN_REM_STAIR"
+    - "200 Hz Subconscious 3-Stage Reversibility, Courage, Fear & 1st-Person LLM Causal Introspection Area (auto-updated in ctx['reversibility'] on every 200 Hz cache tick with 0% Kp stiffening, unlocking checkpoint_dwell_s='auto_courage' in Atom_BipedalStepAdvance and me.explain_courage_appraisal(ctx)): Servo_SubconsciousReversibilityAppraisal() -> PROVEN_REM_STAIR"
+  unconsolidated_frontiers:
+    - "True 0.0 N airborne bilateral sub-pelvic heel-off out of flexed-knee squat (BM-02d Part 2, post-W0 active core bracing) & 0-Nm occupied-hands plantar clutch: UNCONSOLIDATED_FRONTIER -> plan LEARN_FROM_SCRATCH_CONSCIOUS (starting from Atom_BilateralBarefootSquat or Atom_BilateralPlantarClutchSquat(return_to_stand=False) stitch handoff)"
+    - "Direct dynamic step-through pass-by without parallel midpoint stop (BM-03b Bremsloeser), deep asymmetric lunge (BM-03), hand-supported Spax-Tritt block kneel (BM-04), and 5-finger grasping (BM-05 to BM-06): UNCONSOLIDATED_FRONTIER -> plan LEARN_FROM_SCRATCH_CONSCIOUS"
+plantar_and_footwear_envelope:
+  supported_modes: ["barefoot", "socks", "flat_shoe"]
+  supported_start_poses: ["neutral_stand", "diagonal_stand_L_fwd", "diagonal_stand_R_fwd"]
+  three_state_sole_contract:
+    ANCHORED_PILLAR: "fn >= 0.85*W_tot, strict slip guard ft/(mu*fn) < tier_cap"
+    TACTILE_FEELER_GLIDE: "0.3 <= fn < 22.0 N AND opposite_pillar >= 0.85*W_tot AND leg_<sw>_tactile* in relaxed_zones -> SoleSense.feeler_glide_ratio"
+    AIRBORNE_HOVER: "fn == 0.0 N, liftoff gated < 5.0 N, open-chain gravity FF active"
+  qualia_registry:
+    FEEL_PLANTAR_TACTILE_GLIDE_001: "feather_forefoot_touch[2..8N_mean,<22N_peak] + heel_free[<1N] + intentional_parquet_shear_flow + >=85pct_opposite_pillar"
+    FEEL_PLANTAR_BILATERAL_80_20_TETHER_001: "continuous_reciprocal_80_20_lateral_load_across_two_planted_naked_soles_0mm_liftoff"
+    FEEL_PLANTAR_SAGITTAL_BALL_TO_HEEL_WAVE_001: "symmetric_forefoot_hallux_68pct_to_heel_78pct_wave_with_ge_12N_hallux_grip_gain"
+    FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001: "2d_diagonal_80_20_handover_with_unclamped_dorsiflexion_pull_and_trailing_forefoot_roll"
+    FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001: "200ms_feather_touch[8..38N]_confirming_heel_ge_1N_forefoot_ge_1p5N_and_medial_lateral_balls_ge_0p2N_before_weight_shift"
+    FEEL_PLANTAR_POSTERIOR_MTP_HEEL_OFF_PROP_001: "zero_posterior_heel[0N]_with_forefoot_hallux_windlass_prop[3..21N,ball_ratio_ge_0p90,pitch_ge_10deg,mtp_rx_lt_0]_and_relieved_calf_strain_on_ge_85pct_front_pillar"
+    FEEL_PLANTAR_CLUTCH_BITE_POINT_001: "overdamped_2d_squat_forefoot_ball_clutch_bite[heel_mean_8_to_38N,heel_min_ge_2p5N,ball_share_ge_0p82,passive_toes_unclawed_le_0p16,clr_le_2p5mm,cx_le_25mm]"
+permanent_entity_and_laterality_profile:
+  entity_id: "Hannah"
+  inheritance_chain: ["Human", "Female", "Hannah"]
+  laterality_RL: {axial: [0.5, 0.5], legs: [0.7, 0.3], hands: [0.9, 0.1]}
+  defaults_0ms: {stance: "R", distal_circle_foot: "R", tactile_feeler_foot: "L", precision_hand: "R", support_hand: "L"}
+  shift_timing_s: {right_stance: 2.05, left_stance: 2.15, p0_settle_min: 0.90}
+capability_vs_economy_routing_contract:
+  law: "SWM-CAPABILITY-ECONOMY-001"
+  rule: "hands_occupied==False and arm_assist_permitted -> economy_arm_outrigger (Servo_BilateralArmBalanceOutrigger); else -> pure_minimal (0.0 Nm arms, 0.0% decay)"
+wake_adaptation_and_ripcord_policy:
+  laws: ["SWM-BLACKBOX-API-001(zero_peek_subconscious_py)", "SWM-W2A-STATIC-ONLY-001(no_sandbox_physics_mockups)", "SWM-BIO-3CLOCK-001(1000Hz_Hill_200Hz_FOH_1to24Hz_Att)", "SWM-SPINDLE-LATCH-001(latch_q_des_and_coupled_dh_neg0p5_dk)", "SWM-CLOCK-DOMAIN-TRUSS-001(200Hz_spindle_truss_no_cortical_pendulum_D)", "SWM-AI-TRUST-001(2hz_release_at_ge_88n_capture_basin)", "SWM-AI-TRUST-001b(proven_rem_stair_vs_unconsolidated_frontier)", "SWM-FLIGHT-RECORDER-001(track_4_and_track_5_mandatory)", "SWM-FALSIFIED-ROUTING-001(scoped_20pct_ripcord)"]
+  conductor_takt: ["W0_Coach(<=80_120_LOC_1_vocab_check)", "W1_Intent_v15", "W2a_ConsciousModule_StaticLinterOnly(Kp<=58)", "W2b_wake_runtime_v1_1_3_Track4_Track5", "W3_Blender_Seal"]
+  corridors: {direct_hit: "<0.05", healthy_learning: [0.05, 0.20], ripcord_abort_on_bound_dofs: ">0.20"}
+  equality_metrics: ["algorithmic_ast_eq", "parametric_eq", "topological_jaccard_eq", "sensor_echo_eq"]
+python_wake_api_contract:
+  zero_peek_guarantee: "100% PLACEHOLDER-FREE CONTRACT (SWM-BLACKBOX-API-001): Every public signature, parameter default, and return structure is specified verbatim below. Never inspect subconscious_*.py in Wake sessions."
+  lifecycle_rule: "MANDATORY: call `timeline = me.enter_timeline(pose='neutral_stand', max_seconds=28.0, episode_id=ep_id, fps=24, settle_seconds=0.85, tier='baby', footwear_mode='barefoot')` BEFORE any ego sensor (`get_balance_loss`, `get_sole_sense`, `get_proprioception`, `get_verbal_ego_tags`, `get_body_kinematic_schema`, `query_subconscious_index`, `build_initial_motor_context`)."
+  joint_and_sign_rules:
+    ego_axes: "+X Left, -X Right, -Y Anterior, +Y Posterior, +Z Up; bare actuator keys WITHOUT `act_` prefix; omitted keys = 0.0 Nm; all rotational Kp <= 58.0 Nm/rad; NEVER lower-clamp ankle_rx dorsiflexion (<0) during forward/diagonal shifts"
+    actuators_40: ["hip_L_rx","hip_L_ry","hip_L_rz","knee_L_rx","ankle_L_rx","ankle_L_ry","ankle_L_rz","mtp_L_rx","hip_R_rx","hip_R_ry","hip_R_rz","knee_R_rx","ankle_R_rx","ankle_R_ry","ankle_R_rz","mtp_R_rx","spine_sagittal","spine_lateral","spine_twist","neck_rx","neck_ry","neck_rz","clav_L_rz","clav_L_ry","sh_L_rx","sh_L_ry","sh_L_rz","elbow_L_flex","forearm_L_twist","wrist_L_rx","wrist_L_ry","clav_R_rz","clav_R_ry","sh_R_rx","sh_R_ry","sh_R_rz","elbow_R_flex","forearm_R_twist","wrist_R_rx","wrist_R_ry"]
+  imports:
+    - "from hannah_subconscious import Hannah, OO_BM01_SingleLegBalance, build_initial_motor_context, SUBCONSCIOUS_CLASS_REGISTRY"
+    - "from subconscious_reversibility import Servo_SubconsciousReversibilityAppraisal, build_courage_corridor, init_reversibility_context, resolve_courage_checkpoint_dwell_s, summarize_reversibility_audit, synthesize_first_person_courage_explanation
+    - "from subconscious_core import Servo_PlumbedSpineAndNeck, Servo_UnipedalSphericalPillar, Servo_BilateralArmBalanceOutrigger, WakeTelemetryTracker, RipcordAbortException, ReadOnlySubconsciousError, verify_index_integrity, clamp, cos_ramp, min_jerk, min_jerk_unit, min_jerk_unit_vel, read_right_rel_left_xy, update_ego_velocities, open_chain_leg_gravity_ff, merge_arm_outrigger_cmd, build_track_4_frame_record, inject_track_4_into_new_frames"
+    - "from subconscious_atoms import Atom_QuietBipedalReset, Atom_ShiftToSingleSupport, Atom_UnipedalLiftAndHold, Atom_UnipedalDistalFootCircle, Atom_UnipedalBarefootTactileBrush, Atom_BlindFootprintReturn, Atom_Bipedal2DWeightRock, Atom_StepCloseToLighthouse, Atom_UnipedalAnteriorStepProbe, Atom_UnipedalPosteriorLungeHeelOff, Atom_BarefootAnteriorStepOpen, Atom_BipedalStepAdvance, Atom_BilateralBarefootSquat, Atom_BilateralPlantarClutchSquat, init_2d_diagonal_suspension_state, compute_2d_diagonal_bipedal_suspension_cmd, evaluate_2d_diagonal_bridge_status, summarize_brush_audit, summarize_rock_audit, summarize_step_close_audit, summarize_step_probe_audit, summarize_lunge_heel_off_audit, summarize_step_open_audit, summarize_step_advance_audit, summarize_squat_audit, summarize_plantar_clutch_squat_audit, Servo_SubconsciousReversibilityAppraisal, summarize_reversibility_audit, resolve_courage_checkpoint_dwell_s"
+    - "from wake_runtime import BioRuntimeConfig, ConsciousControllerBase, ConsciousSpindleTarget, CorticalObservation, SubconsciousBus, WakeSessionRuntime, bind_bio_runtime"
+  organism_and_context_signatures:
+    awake: "me = Hannah.awake(index_path='oo_subconscious_index.yaml', causal_docs_dir='oo_causal_docs', footwear_mode='barefoot') -> Hannah"
+    enter_timeline: "timeline = me.enter_timeline(pose='neutral_stand'|'diagonal_stand_L_fwd'|'diagonal_stand_R_fwd', max_seconds=28.0, episode_id='bm_ep', fps=24, settle_seconds=0.85, perturbations=None, tier='baby'|'everyday'|'ballerina', footwear_mode='barefoot'|'socks'|'flat_shoe') -> Timeline"
+    body_schema: "bs = me.get_body_kinematic_schema() -> dict['total_mass_kg','hat_mass_kg','leg_mass_kg','thigh_mass_kg','shank_mass_kg','arm_mass_kg','arm_length_m','arm_com_lever_m','leg_weight_n','w_tot','scale_w','com_height_m','hip_half_span_m','thigh_length_m','shank_length_m','passive_hip_ry_capsule_kp','barefoot_ball_drop_lever_m']"
+    motor_context: "ctx = build_initial_motor_context(me) -> dict (includes immutable anatomical parallel ctx['p0_baseline']['neut_leg','tare_prx','dx_lr0','dy_lr0','is_parallel_calibrated'], mutable current 2D stance ctx['stance_2d_tare']['q_2d','leg_2d','prx_2d','pry_2d','com_mid_xy','dx_lr','dy_lr','hip_rz_tare','is_diagonal'], ctx['handoff'], ctx['ego_heading'], ctx['last_step_lead_side'], ctx['bipedal_steps_completed'], ctx['ego_odometry'], ctx['euclidean_ego_walk_m'], ctx['step_chords_m'], ctx['reversibility']['character_mode','topology','jacobian_regime','local_fulcrum_margin_mm','counter_impulse_reserve_mm','escape_stair_reserve_mm','global_viability_margin_mm','local_fulcrum_fear','fear_level','fear_channels','available_escape_stairs','locked_escape_stairs','recommended_escape_primitive','courage_corridor','courage_appraisal_ledger'], ctx['dt'], ctx['w_tot'], ctx['w0'], ctx['body_schema'], ctx['spine_rz_keys'], ctx['vel_rel'], ctx['tare_prx'], ctx['rz_latched'], ctx['tare_hip_rz'])"
+    bio_3clock_runtime: "bio_me, bio_tl, bridge = bind_bio_runtime(real_me, real_tl, ctx=ctx, config=BioRuntimeConfig(mode='bio_3clock', subconscious_hz=200.0, default_attention_hz=2.0, min_attention_hz=1.0, max_attention_hz=24.0, tau_act_s=0.020, tau_deact_s=0.045, spinal_foh_enabled=True, dual_antagonist_enabled=True, max_rotational_kp=58.0, max_torque_abs_nm=140.0, max_spindle_q_rate_rad_s=3.20, max_spindle_kp_rate_s=90.0, max_conscious_ff_rate_nm_s=220.0, vigilance_boost_enabled=True, vigilance_threshold=0.55, vigilance_tau_up_s=0.020, vigilance_tau_down_s=0.450)) -> tuple[BioOrganismAdapter, BioTimelineAdapter, BioNerveMuscleBridge]"
+    ego_sensors:
+      balance: "bal = me.get_balance_loss() -> BalanceSense(.total_loss, .head_pitch_rad, .head_roll_rad, .pelvis_pitch_rad, .pelvis_roll_rad, .t1_pitch_rad, .t1_roll_rad, .pelvis_omega[3], .t1_omega[3], .head_omega[3], .com_rel_midfoot_xy[2], .com_rel_left_xy[2], .com_rel_right_xy[2], .com_vel_xy[2], .hat_rel_hip_mid_xy[2])"
+      soles: "soles = me.get_sole_sense() -> SoleSense(.left_n, .right_n, .total_n, .pads_n['heel_L','ball_L','heel_R','ball_R'], .plantar_pads_n['heel_L','ball_medial_L','ball_lateral_L','hallux_L','toes_L','heel_R','ball_medial_R','ball_lateral_R','hallux_R','toes_R'], .ball_ratio_left, .ball_ratio_right, .hallux_n_left, .hallux_n_right, .toe_n_left, .toe_n_right, .peak_slip_ratio, .feeler_glide_ratio, .footwear_mode)"
+      proprio: "prop = me.get_proprioception() -> ProprioSense(.qpos, .qvel, .act_force, .strain_04, .peak_strain, .ego_clearance_left_m, .ego_clearance_right_m, .left_rel_right_xy_m[2], .right_rel_left_xy_m[2])"
+    resolvers_and_actuation:
+      resolvers: "me.resolve_stance_side(requested_side='auto')->'R'|'L' ; me.resolve_distal_skill_foot(requested_foot='auto')->dict['effector_side','stance_side'] ; me.resolve_tactile_feeler_foot(requested_stance_side='auto')->dict['stance_side','feeler_side'] ; me.resolve_hand_roles(requested_precision_hand='auto')->dict['precision_hand','support_hand','non_dominant_penalty'] ; me.select_economy_assist_mode(hands_occupied=False, arm_assist_permitted=True)->'economy_arm_outrigger'|'pure_minimal'"
+      index_query: "me.query_subconscious_index(intent_query: str, ego_tags: list=None, top_k: int=3) -> list[dict] ; me.get_reversibility_appraisal(ctx: dict=None, phase: str='query') -> dict ; me.explain_courage_appraisal(ctx: dict=None, reason: str='courage_mutprobe_introspection') -> dict['causal_bridge_version','causal_doc_loaded','current_appraisal','peak_challenge_apex','courage_corridor','courage_appraisal_ledger','first_person_rationale']"
+      set_muscles: "me.set_muscles(torques_nm: dict, phase='active', expected_soles_n=None, relaxed_zones=None) -> None"
+    flight_recorder_and_telemetry:
+      update_velocities: "update_ego_velocities(ctx: dict, bal_s: BalanceSense, q_s: dict) -> None (call once per sim step)"
+      track_4_record: "rec = build_track_4_frame_record(phase: str, active_subconscious_blocks: list, region_control_source: dict, pure_sub_cmd: dict, final_cmd: dict, prop: ProprioSense, soles: SoleSense, gate_diagnostics: dict=None) -> dict"
+      track_4_inject: "prev_fc = inject_track_4_into_new_frames(timeline, prev_frame_count: int, record: dict) -> int"
+      telemetry_tracker: "tr = WakeTelemetryTracker(episode_id: str, selected_candidates: list, ripcord_limit: float=0.20, scoped_to_base_dofs: bool=False) ; tr.record_param_binding(default_params: dict, active_params: dict) ; tr.record_step(base_cmd: dict, final_cmd: dict, enforce_ripcord: bool=True, scoped_to_base_dofs: bool=None) ; tr.record_sensor_echo(metric_name: str, measured_val: float, corridor_min: float, corridor_max: float) ; tr.record_physics_verdict(verdict_or_pass) ; tr.compute_metrics()->dict ; tr.save_yaml(rem_dir)->str"
+  servo_and_atom_exact_signatures:
+    Servo_PlumbedSpineAndNeck:
+      init: "Servo_PlumbedSpineAndNeck(sagittal_pitch_lean_ref_rad=0.0, neck_pitch_bias_nm=-0.58, enable_arm_preload_ff=True, arm_preload_ff_scale=1.0, auto_counterbalance_lean_gain=0.048)"
+      step_spine: "spine_cmd = servo.step_spine(organism, bal_s=None, prop_s=None, ctx: dict=None, err_x_lat: float=0.0) -> dict[6_axial_dofs]"
+      compute: "spine_cmd = servo.compute(organism, bal_s, q_s: dict, qd_s: dict, err_x_lat: float=0.0, spine_rz_keys: tuple=()) -> dict[6_axial_dofs]"
+    Servo_UnipedalSphericalPillar:
+      init: "Servo_UnipedalSphericalPillar(dyn_sagittal_counter_scale=0.55, early_codman_latch_weight_frac=0.093442, nominal_pelvic_hike_rad=0.024, anterior_reach_midfoot_trim_m=0.0)"
+      step_pillar: "merged_or_pil_cmd, pure_sub_pil_cmd = servo.step_pillar(organism, bal_s=None, soles_s=None, prop_s=None, ctx: dict=None, stance_side: str='R', x_goal: float=None, y_goal: float=-0.042, pry_ref: float=0.0, k0_st: float=None, sw_cmd: dict=None, blend: float=1.0, base_cmd: dict=None) -> tuple[dict, dict]"
+      compute_unipedal_pillar: "pil_cmd = servo.compute_unipedal_pillar(st: str, bal_s, q_s: dict, qd_s: dict, cx_st: float, cy_st: float, vx_st: float, vy_st: float, x_goal: float, y_goal: float, pry_ref: float, k0_st: float, tare_prx: float, sw_hip_q: float, sw_hip_rx_cmd: float, sw_hip_ry_cmd: float, state: dict, dt: float, w_tot: float=588.6, w0: float=3.2924, fn_st: float=None, fn_sw: float=None) -> dict[8_stance_leg_dofs]"
+    Servo_BilateralArmBalanceOutrigger:
+      init: "Servo_BilateralArmBalanceOutrigger(pole_mode='unipedal', target_abduction_rad=1.12, scapular_pitch_rx_rad=-0.085, elbow_flex_rad=0.25, clav_girdle_ff_ratio=0.18, shoulder_kp=18.0, clav_kp=16.0, scapular_rx_kp=12.0, elbow_kp=9.5, load_frac_start=0.86, load_frac_full=0.96, return_touch_stow_gate_n=16.0, left_stance_protective_boost=0.06, right_arm_vernier_lead_scale=1.06, rise_duration_s=1.05, stow_duration_s=1.45, seesaw_vernier_gain=1.0, anterior_pitch_trim_nm=0.0) [pole_mode in ('unipedal','2d_diagonal_pole')]"
+      reset_state: "servo.reset_state(state: dict, q_now: dict=None) -> dict"
+      step_outrigger: "out_cmd, out_relaxed, arm_cmd = servo.step_outrigger(organism, ctx: dict, stance_side: str='R', phase: str='hold', base_cmd: dict=None, relaxed_zones: list=None, u_ref: float=None, env_pole: float=None, err_x: float=None, ev_x: float=0.0, ev_y: float=0.0, is_stowing_override: bool=None, anterior_pitch_trim_nm: float=None) -> tuple[dict, list, dict]"
+      compute: "arm_cmd, active_zones = servo.compute(organism, bal_s, soles_s, q_s: dict, qd_s: dict, stance_side: str='R', phase: str='hold', state: dict=None, dt: float=0.001, u_ref: float=None, env_pole: float=None, err_x: float=None, ev_x: float=0.0, ev_y: float=0.0, is_stowing_override: bool=None, anterior_pitch_trim_nm: float=None) -> tuple[dict[8_arm_dofs], tuple]"
+    Atom_QuietBipedalReset:
+      init: "Atom_QuietBipedalReset(phase_label='P5_true_bipedal_center_reset', min_dwell_s=0.95, capture_p0_baseline=False, re_tare_from_current=False, is_final_stand=False, max_force_diff_n=22.0, max_com_x_m=0.014, max_vel_x_mps=0.025)"
+      start_and_step: "atom.start(ctx: dict, q_now: dict, bal_now=None, organism=None) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo=None, pillar_servo=None) -> tuple[dict, tuple, list, str, bool] [when abs(dy_lr)>0.06 auto-runs 200Hz compute_2d_diagonal_bipedal_suspension_cmd sprung-mass settle and confirms <=max_force_diff_n-5N for 80ms]"
+    Atom_ShiftToSingleSupport:
+      init: "Atom_ShiftToSingleSupport(stance_side='R', shift_duration_s=2.05, left_cold_start_duration_s=2.15, auto_left_cold_margin=True, in_shift_pelvic_roll_rad=0.009, unweight_pelvic_hike_rad=0.024, codman_latch_sole_n=55.0, overhang_gate_sole_n=6.5, overhang_coeff=0.35, unloading_gate_n=5.0, unloading_dwell_s=0.1, exit_clearance_m=0.015, feeler_handoff_mode=False) [Note: feeler_handoff_mode=True auto-presets shift_duration_s=1.85, unweight_pelvic_hike_rad=0.0, unloading_gate_n=8.5, unloading_dwell_s=0.06, exit_clearance_m=0.0]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict, bal_now: BalanceSense) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar) -> tuple[dict, tuple, list, str, bool]"
+    Atom_UnipedalLiftAndHold:
+      init: "Atom_UnipedalLiftAndHold(stance_side='R', target_clearance_m=0.18, target_hip_rx_rad=-1.01, target_hip_ry_offset_rad=0.0, lift_duration_s=1.5, min_knee_release_clearance_m=0.025, hold_duration_s=2.05, pelvis_push_n=8.0, overhang_coeff=0.35)"
+      start_and_step: "atom.start(ctx: dict, q_now: dict) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar) -> tuple[dict, tuple, list, str, bool]"
+    Atom_UnipedalDistalFootCircle:
+      init: "Atom_UnipedalDistalFootCircle(stance_side='L', effector_side='R', circle_diameter_m=0.3, target_clearance_m=0.072, reach_12h_duration_s=1.65, pre_cw_dwell_s=0.35, circle_duration_s=3.8, do_cw=True, do_ccw=True, reversal_stop_dwell_s=0.45, post_ccw_dwell_s=0.35, retract_hover_duration_s=1.35, retract_hover_knee_rad=0.88, exit_min_clearance_m=0.055, stance_left_margin_scale=1.0)"
+      start_and_step: "atom.start(ctx: dict, q_now: dict) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar) -> tuple[dict, tuple, list, str, bool]"
+    Atom_UnipedalBarefootTactileBrush:
+      init: "Atom_UnipedalBarefootTactileBrush(stance_side='R', feeler_side='L', peel_duration_s=0.42, peel_max_duration_s=0.95, brush_out_duration_s=2.4, brush_out_max_duration_s=3.25, outer_dwell_s=0.36, outer_dwell_max_s=0.7, brush_in_duration_s=2.4, brush_in_max_duration_s=3.25, unweight_tuck_duration_s=0.78, unweight_tuck_max_duration_s=1.25, brush_amplitude_m=0.09, max_safe_dx_outer_m=0.294, target_forefoot_force_n=4.6, heel_unloaded_gate_n=1.0, nominal_foot_pitch_rad=0.145, max_extra_feeler_pitch_rad=0.065, ball_drop_lever_m=0.038, thigh_shank_len_m=0.83, lateral_arc_radius_m=0.855, tuck_fold_rad=0.28, tuck_exit_min_clearance_m=0.035, frontal_grav_moment_nm=44.0, airborne_frontal_grav_moment_nm=36.0, passive_hip_ry_capsule_kp_nm_per_rad=15.1, kp_hip_rx=36.0, kd_hip_rx=3.8, kp_hip_ry=52.0, kd_hip_ry=6.2, kp_hip_rz=24.0, kd_hip_rz=2.4, kp_knee_rx=34.0, kd_knee_rx=3.6, kp_ankle_rx=24.0, kd_ankle_rx=2.0, kp_ankle_ry=20.0, kd_ankle_ry=1.8, kp_ankle_rz=14.0, kd_ankle_rz=1.2, kp_mtp_rx=6.5, kd_mtp_rx=0.55, kp_dx_vernier_nm_per_m=46.0, kd_vx_vernier_nm_per_mps=5.5, kp_dy_vernier_nm_per_m=22.0, kd_vy_vernier_nm_per_mps=3.2, dx_outer_tol_m=0.013, dx_home_tol_m=0.0095, vx_reversal_stop_tol_mps=0.024)"
+      start_and_step: "atom.start(ctx: dict, q_now: dict, bal_now: BalanceSense=None) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar) -> tuple[dict, tuple, list, str, bool] ; audit = summarize_brush_audit(ctx) -> dict"
+    Atom_BlindFootprintReturn:
+      init: "Atom_BlindFootprintReturn(stance_side='R', hover_fold_rad=0.265, target_dx_offset_m=0.0, target_dy_offset_m=0.0, first_touch_gate_n=16.0, return_duration_s=2.15)"
+      start_and_step: "atom.start(ctx: dict, q_now: dict) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar) -> tuple[dict, tuple, list, str, bool]"
+    Atom_Bipedal2DWeightRock:
+      init: "Atom_Bipedal2DWeightRock(rock_mode='diagonal_2d', assist_mode='auto_economy', target_pillar_share=0.805, parallel_pillar_share=0.795, target_forefoot_ratio=0.74, target_heel_ball_ratio=0.205, kp_hip_rot=57.0, kp_hip_yaw=54.0, kp_knee_rot=57.0, kp_ankle_yaw_base=14.0, kp_ankle_yaw_load=36.0, kp_ankle_yaw_parallel=52.0, kp_mtp_rot=45.0, hip_capsule_k=15.1) [rock_mode in ('diagonal_2d','lateral_parallel','sagittal_parallel'); assist_mode in ('auto_economy','economy_arm_outrigger','pure_minimal')]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo=None, arm_servo=None) -> tuple[dict, list, list, str, bool] ; audit = summarize_rock_audit(ctx) -> dict"
+    Atom_StepCloseToLighthouse:
+      init: "Atom_StepCloseToLighthouse(lighthouse_side='auto', assist_mode='auto_economy', shift_duration_s=2.5, swing_pull_duration_s=1.65, tripod_dwell_req_s=0.2, settle_duration_s=1.85, final_stand_dwell_s=0.85, target_lateral_span_m=0.168, skip_p0_tare=False, stow_arms_at_end=True, anterior_arm_trim_scale_nm=-1.95, kp_hip=55.0, kp_knee=56.0, kp_ankle=46.0, kp_yaw=42.0, kp_mtp=40.0, hip_capsule_k=15.1) [lighthouse_side in ('auto','L','R'); assist_mode in ('auto_economy','economy_arm_outrigger','pure_minimal')]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar, arm_servo=None) -> tuple[dict, list, list, str, bool] [writes ctx['last_track_4']] ; audit = summarize_step_close_audit(ctx) -> dict"
+    Atom_UnipedalAnteriorStepProbe:
+      init: "Atom_UnipedalAnteriorStepProbe(probe_side='auto', assist_mode='auto_economy', return_to_parallel=True, include_entry_shift='auto', target_step_m=0.174, target_lateral_lane_m=0.0, target_probe_force_n=21.0, tripod_dwell_req_s=0.6, shift_duration_s=2.05, reach_duration_s=1.25, lower_duration_s=0.95, lift_duration_s=0.6, retract_duration_s=1.35, kp_hip_rx=52.0, kp_hip_ry=42.0, kp_hip_rz=22.0, kp_knee_swing=42.0, kp_knee_soft=28.0, kp_ankle_swing=20.0, kp_ankle_soft=13.0) [probe_side in ('auto','L','R'); assist_mode in ('auto_economy','economy_arm_outrigger','pure_minimal'); include_entry_shift in ('auto',True,False)]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar, arm_servo=None) -> tuple[dict, tuple, list, str, bool] [writes ctx['last_track_4']; when return_to_parallel=False writes ctx['handoff']['handoff_type','stance_side','probe_side','probed_dy_m','probed_dx_m','probe_sole_n','stance_sole_n','k0_stance_rad','h_probe_q_des','k_probe_q_des','ank_rx_trim_rad','ank_ry_trim_rad','arm_pitch_trim_nm','spindle_q_des','last_cmd_nm']] ; audit = summarize_step_probe_audit(ctx) -> dict"
+    Atom_UnipedalPosteriorLungeHeelOff:
+      init: "Atom_UnipedalPosteriorLungeHeelOff(stance_side='auto', assist_mode='auto_economy', include_p0_tare='auto', return_to_parallel=True, front_knee_target_rad=0.3, posterior_hip_ext_rad=0.095, lateral_rail_comp_rad=0.068, target_sole_pitch_rad=0.225, mtp_windlass_rad=-0.44, target_prop_force_n=11.5, heel_off_dwell_req_s=0.85, shift_duration_s=2.05, arc_duration_s=1.4, tuck_duration_s=1.1, kp_hip_rx=46.0, kp_hip_ry=38.0, kp_hip_rz=22.0, kp_knee_swing=38.0, kp_knee_prop=32.0, kp_ankle_rx=26.0) [stance_side in ('auto','L','R'); assist_mode in ('auto_economy','economy_arm_outrigger','pure_minimal'); include_p0_tare in ('auto',True,False)]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar, arm_servo=None) -> tuple[dict, tuple, list, str, bool] [writes ctx['last_track_4']; when return_to_parallel=False writes ctx['handoff']['handoff_type','stance_side','rear_prop_side','posterior_reach_y_m','hip_rail_dx_m','rear_prop_n','front_stance_n','spindle_q_des','last_cmd_nm']] ; audit = summarize_lunge_heel_off_audit(ctx) -> dict"
+    Atom_BarefootAnteriorStepOpen:
+      init: "Atom_BarefootAnteriorStepOpen(step_side='auto', assist_mode='auto_economy', include_p0_tare='auto', include_entry_shift='auto', step_length_m=0.165, lateral_lane_m=0.18, tripod_dwell_req_s=0.55, open_shift_duration_s=2.05, glide_bridge_duration_s=1.35, settle_dwell_s=0.9, exit_front_load_share=0.5, stow_arms_at_exit=True) [step_side in ('auto','L','R'); assist_mode in ('auto_economy','economy_arm_outrigger','pure_minimal'); include_p0_tare in ('auto',True,False); include_entry_shift in ('auto',True,False)]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar, arm_servo=None) -> tuple[dict, tuple, list, str, bool] [writes ctx['last_track_4'] and ctx['last_step_open_side']] ; audit = summarize_step_open_audit(ctx) -> dict"
+    Atom_BipedalStepAdvance:
+      init: "Atom_BipedalStepAdvance(step_side='auto', assist_mode='auto_economy', step_length_m=0.16, lateral_lane_m=0.176, checkpoint_dwell_s=0.85, open_shift_duration_s=2.05, shift_duration_s=3.3, swing_pull_duration_s=1.7, tripod_open_dwell_s=0.55, tripod_close_dwell_s=0.2, chain_continuation=False) [Wake-10 courage & gait-variation engine: step_side in ('auto','L','R') where 'auto' alternates L->R->L->R via ctx['last_step_lead_side']; assist_mode in ('auto_economy','economy_arm_outrigger','pure_minimal'); checkpoint_dwell_s in [0.0,2.20] or 'auto_courage' (inheriting 0.12s earned ball-fulcrum courage dwell) melts midpoint pause into fluent 200Hz pass-through below 0.35s]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo: Servo_UnipedalSphericalPillar, arm_servo=None) -> tuple[dict, list, list, str, bool] [writes ctx['last_track_4'], updates ctx['last_step_lead_side'], increments idempotent ctx['bipedal_steps_completed'] once per step edge, and accumulates rotation-invariant 2D Euclidean sole span in ctx['euclidean_ego_walk_m'] & ctx['step_chords_m']] ; audit = summarize_step_advance_audit(ctx) -> dict"
+    Atom_BilateralBarefootSquat:
+      init: "Atom_BilateralBarefootSquat(assist_mode='auto_economy', include_p0_tare='auto', return_to_stand=True, delta_knee_target_rad=0.64, shoulder_fwd_target_rad=-1.33, chair_hip_lean_rad=0.066, descent_duration_s=3.2, hold_duration_s=1.6, ascent_duration_s=3.2, kp_leg_sag=56.0, kp_hip_ry=56.0, kp_ankle_ry=53.0, kp_hip_rz=36.0, kp_ankle_rz=28.0, kp_mtp_rx=18.0, kp_shoulder_rx=28.0, kp_shoulder_ry=16.0, kp_elbow=14.0) [assist_mode in ('auto_economy','arm_counterbalance','pure_minimal'); include_p0_tare in ('auto',True,False)]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo=None, arm_servo=None) -> tuple[dict, tuple, list, str, bool] [writes ctx['last_track_4']; when return_to_stand=False writes ctx['handoff']['handoff_type','assist_mode_resolved','heel_L_n','heel_R_n','ball_L_n','ball_R_n','com_rel_midfoot_xy','spindle_q_des','last_cmd_nm']] ; audit = summarize_squat_audit(ctx) -> dict"
+    Atom_BilateralPlantarClutchSquat:
+      init: "Atom_BilateralPlantarClutchSquat(assist_mode='auto_economy', include_p0_tare='auto', include_squat_entry='auto', return_to_stand=True, delta_knee_target_rad=0.64, shoulder_fwd_target_rad=-1.33, chair_hip_lean_rad=0.066, nominal_anterior_glide_m=0.0485, target_heel_kiss_n=20.0, glide_duration_s=4.4, bite_hold_duration_s=1.05, reground_duration_s=2.2, ascent_duration_s=3.6, kp_leg_sag=57.0, kp_hip_ry=56.0, kp_ankle_ry=53.0, kp_hip_rz=36.0, kp_ankle_rz=28.0, kp_mtp_rx=14.0, kp_shoulder_rx=28.0, kp_shoulder_ry=16.0, kp_elbow=14.0) [assist_mode in ('auto_economy','arm_counterbalance') requiring hands_occupied=False; include_p0_tare & include_squat_entry in ('auto',True,False)]"
+      start_and_step: "atom.start(ctx: dict, q_now: dict=None, bal_now=None, organism=me) -> None ; cmd, exp_soles, relaxed, phase_lbl, done = atom.step(organism, timeline, ctx: dict, spine_servo: Servo_PlumbedSpineAndNeck, pillar_servo=None, arm_servo=None) -> tuple[dict, tuple, list, str, bool] [writes ctx['last_track_4']; when return_to_stand=False writes ctx['handoff']['handoff_type','assist_mode_resolved','heel_L_n','heel_R_n','heel_mean_n','forefoot_ball_share','d_cy_glide_m','com_rel_midfoot_xy','spindle_q_des','last_cmd_nm'] with handoff_type='bilateral_plantar_clutch_bite_node'] ; audit = summarize_plantar_clutch_squat_audit(ctx) -> dict"
+    Servo_SubconsciousReversibilityAppraisal:
+      init: "Servo_SubconsciousReversibilityAppraisal(toe_whisker_heel_gate_n=32.0, ball_jacobian_taper_heel_n=12.0, dorsal_mtp_heel_lock_n=300.0, curiosity_target_fear_min=0.6, curiosity_target_fear_max=0.85, clutch_back_fear_threshold=0.85, tau_fear_up_s=0.045, tau_fear_down_s=0.24, step_escape_knee_lock_rad=0.42, anterior_step_capture_reserve_mm=145.0, posterior_lunge_capture_reserve_mm=155.0, heel_reground_clutch_reserve_mm=20.0)"
+      step_and_explain: "rev = servo.step_appraisal(organism, ctx: dict, phase: str='active', dt: float=None, registered_classes: tuple=()) -> dict [also runs passively at 200 Hz inside Hannah.set_muscles with 0.0 Nm torque effect] ; bridge_doc = me.explain_courage_appraisal(ctx: dict=None, reason: str='courage_mutprobe_introspection') -> dict ; audit = summarize_reversibility_audit(ctx) -> dict"
+    OO_BM01_SingleLegBalance:
+      init: "OO_BM01_SingleLegBalance(first_stance_side='auto', alternate_both_sides=True, target_clearance_m=0.18, hold_duration_s=2.05, pelvis_push_n=8.0, assist_mode='pure_minimal', heartbeat_interval_s=1.0) [assist_mode in ('pure_minimal','economy_arm_outrigger','auto_economy')]"
+      execute: "res = macro.execute_on_timeline(organism: Hannah, timeline, tracker: WakeTelemetryTracker=None, conscious_delta_fn=None, enforce_ripcord: bool=True) -> dict['assist_mode_used','world_hold_L_s','world_hold_R_s','audit']"
+  wake_runtime_controller_contract:
+    module_discovery_and_cli:
+      cli_command: "python wake_runtime.py --module conscious_<thema> --episode <ep_id> [--class-name ConsciousController] [--mode bio_3clock|legacy_1000hz] [--sub-hz 200.0] [--tau-act 0.020] [--tau-deact 0.045] [--blender]"
+      cli_argparse_defaults: "--module: str (required, importable module name without .py) ; --class-name: str='ConsciousController' ; --episode: str (required) ; --mode: str='bio_3clock' (choices=['bio_3clock','legacy_1000hz']) ; --sub-hz: float=200.0 ; --tau-act: float=0.020 ; --tau-deact: float=0.045 ; --blender: bool=False (action='store_true')"
+      discovery_convention: "_cli_main() -> int in wake_runtime.py v1.2.0 executes mod=importlib.import_module(args.module), cls_obj=getattr(mod, args.class_name) [default class in conscious_<thema>.py MUST be named ConsciousController(ConsciousControllerBase) with 0-arg constructor cls_obj()], cfg=BioRuntimeConfig(mode=args.mode, subconscious_hz=args.sub_hz, tau_act_s=args.tau_act, tau_deact_s=args.tau_deact), and sys.exit(WakeSessionRuntime(episode_id=args.episode, controller=cls_obj(), config=cfg).run(render_blender=args.blender)). Module-level uppercase constants (EPISODE_ID, POSE, MAX_SECONDS, FOOTWEAR_MODE, TIER, SETTLE_SECONDS) are NEVER read; episode_id comes strictly from --episode and timeline/ripcord metadata comes strictly from lowercase controller attributes (controller.pose, controller.footwear_mode, controller.tier, controller.max_seconds, controller.settle_seconds, controller.bound_subconscious_classes). KEYWORD-ONLY SUBCONSCIOUS CONSTRUCTORS: All ReadOnlySubconsciousBlock subclasses (Servo_*, Atom_*, OO_BM01_*) define __init__(self, **override_params) and accept strictly keyword-only parameter overrides (positional arguments raise TypeError)."
+      wake_session_runtime: "rt = WakeSessionRuntime(episode_id: str, controller: ConsciousControllerBase, config: Optional[BioRuntimeConfig]=None) [attrs: rt.episode_id: str, rt.controller: ConsciousControllerBase, rt.cfg: BioRuntimeConfig (defaults to BioRuntimeConfig(mode='bio_3clock'))] ; exit_code = rt.run(render_blender: bool=False, heartbeat_s: float=1.0) -> int (returns 0 if overall_green else 1; auto-executes verify_index_integrity('oo_subconscious_index.yaml'), Hannah.awake(footwear_mode=controller.footwear_mode), real_me.enter_timeline(pose=controller.pose, max_seconds=float(controller.max_seconds), episode_id=episode_id, fps=24, settle_seconds=float(controller.settle_seconds), tier=controller.tier, footwear_mode=controller.footwear_mode), build_initial_motor_context(real_me), bind_bio_runtime, WakeTelemetryTracker, persists wake_telemetry_<ep>.yaml, bio_runtime_<ep>.json, optional plantar_qualia_<ep>.yaml, mujoco_report_<ep>.yaml v1.2.0 wake_bio_verdict block including wake_peak_vigilance, wake_peak_boundary_stress, and wake_peak_boundary_channel, copies conscious_<thema>.py + intent_<ep>.yaml into REM_Stapel/<ep>/, and runs real_tl.watch_in_blender(engine='WORKBENCH') if render_blender and overall_green)"
+    ConsciousControllerBase:
+      init_and_attributes: "ConsciousControllerBase() -> None (inherits object.__init__ with 0 args; subclass __init__(self) if defined MUST require 0 positional args; when instantiating any Servo_* or Atom_* block inside __init__ or setup, pass strictly keyword-only arguments key=value because ReadOnlySubconsciousBlock.__init__(self, **override_params) forbids positional args) ; base attributes: pose: str='neutral_stand' ('neutral_stand'|'diagonal_stand_L_fwd'|'diagonal_stand_R_fwd'), footwear_mode: str='barefoot' ('barefoot'|'socks'|'flat_shoe'), tier: str='baby' ('baby'|'everyday'|'ballerina'), max_seconds: float=19.0, settle_seconds: float=0.85, bound_subconscious_classes: List[str]=[] (override on subclass with new list literal of bound Servo_*/Atom_* class names)"
+      setup: "controller.setup(bus: SubconsciousBus, obs: CorticalObservation) -> None [ABSTRACT: raises NotImplementedError; called once at sim_t=0.0 before physics loop with obs0(sim_t=0.0, dt_att=1.0/bridge.attention_hz, subconscious_phase='init', subconscious_done=False, base_attention_hz=bridge.base_attention_hz, vigilance_level=bridge.vigilance_level, boundary_stress=stress0, boundary_channels=ch0); NOTE parameter order (bus, obs)]"
+      on_attention_tick: "gate_diag = controller.on_attention_tick(obs: CorticalObservation, bus: SubconsciousBus) -> Optional[Dict[str, Any]] [ABSTRACT: raises NotImplementedError; called ONLY on Clock-2 cortical attention ticks 1.0..24.0 Hz starting at step_i=0 / sim_t=0.0 (dynamically modulated between base_attention_hz and cfg.max_attention_hz by 200 Hz Clock-1 vigilance_boost); NOTE parameter order (obs, bus); returning a dict records gate_diag into track_4_conscious_vs_subconscious['phase_gate_diagnostics']]"
+      post_episode_audit_hooks: "gates = controller.evaluate_custom_gates(bus: SubconsciousBus, obs: CorticalObservation) -> Dict[str, bool] [default {}; called once post-loop with obs_end(dt_att=0.0) carrying final ego boundary_channels, boundary_stress, vigilance_level, and base_attention_hz; non-empty dict passed to real_tl.set_custom_gates(gates) and AND-ed into overall_green; RipcordAbortException forces gates['no_runtime_abort']=False] ; qualia_doc = controller.evaluate_plantar_qualia(bus: SubconsciousBus, obs: CorticalObservation) -> Optional[Dict[str, Any]] [default None; non-empty dict saved to REM_Stapel/<ep>/plantar_qualia_<ep>.yaml] ; key_m = controller.summarize_key_metrics(bus: SubconsciousBus, obs: CorticalObservation) -> Dict[str, Any] [default {}; written to bio_runtime_<ep>.json['key_metrics'] and mujoco_report_<ep>.yaml['wake_key_metrics']] (NO on_start, step, or on_finish methods exist on ConsciousControllerBase)"
+      runtime_helpers_and_ripcord_binding: "ConsciousControllerBase defines no helper methods on self; runtime services bind via bus and WakeSessionRuntime: (1) Resting/base Attention-Hz control via bus.set_attention_hz(hz: float) -> float (sets bus.bridge.base_attention_hz clamped to [cfg.min_attention_hz, cfg.max_attention_hz]=[1.0, 24.0], recomputes effective Clock-2 Hz eff_hz = clamp(max(base_attention_hz, base_attention_hz + vigilance_level*(cfg.max_attention_hz - base_attention_hz)), cfg.min_attention_hz, cfg.max_attention_hz), assigns bus.bridge.attention_hz = eff_hz, and when eff_hz increases after cum_attention_cycles > 0 shortens bus.bridge.next_att_t to min(next_att_t, max(sim_t + bridge.dt_sub, last_att_t + 1.0/eff_hz, last_att_t + 1.0/cfg.max_attention_hz)), returning clamped base_attention_hz); (1b) Asymmetric 200 Hz Clock-1 Vigilance Boost (vigilance_boost): on every 200 Hz Clock-1 tick, bridge._update_vigilance_clock1(sim_t) computes 5 normalized ego boundary_channels >= 0.0 ('ankle_rom'=max(|q['ankle_L_ry']|/0.36, |q['ankle_R_ry']|/0.36, |q['ankle_L_rx']|/0.48, |q['ankle_R_rx']|/0.48), 'slip'=float(soles.peak_slip_ratio)/0.88, 'strain'=float(prop.peak_strain)/0.85, 'vestibular'=max(|bal.head_pitch_rad|,|bal.head_roll_rad|,|bal.pelvis_pitch_rad|,|bal.pelvis_roll_rad|)/0.16, 'pillar_handover'=clamp((0.90 - fn_st/max(200.0, w_tot))/0.35, 0.0, 1.0) when bus.pillar_override is not None and fn_sw >= 22.0 N else 0.0), boundary_stress=max(boundary_channels.values()), raw_drive=clamp((boundary_stress - cfg.vigilance_threshold)/max(0.05, 1.0 - cfg.vigilance_threshold), 0.0, 1.0) (0.0 when cfg.vigilance_boost_enabled is False), filters vigilance_level at 200 Hz (dt_sub) with vigilance_tau_up_s=0.020 s when raw_drive > vigilance_level else vigilance_tau_down_s=0.450 s, updates bridge.attention_hz = eff_hz, shortens bridge.next_att_t to min(next_att_t, max(sim_t + bridge.dt_sub, last_att_t + 1.0/eff_hz, last_att_t + 1.0/cfg.max_attention_hz)) when eff_hz increases, and logs vigilance_level + boundary_stress in track_5_bio_runtime (runtime_version='1.2.0'); (2) Thalamic completion wakeup via bus.bridge.trigger_thalamic_completion_wakeup(sim_t: float) -> None (auto-fired by WakeSessionRuntime when active_atom.step first returns done=True, scheduling next Clock-2 tick at max(sim_t + bridge.dt_sub, bridge.last_att_t + 1.0/cfg.max_attention_hz)); (3) Early termination via bus.request_finish() -> None (triggers real_tl.stop_early()); (4) Ripcord & Telemetry auto-bound in WakeSessionRuntime.run() via WakeTelemetryTracker(episode_id=episode_id, selected_candidates=list(controller.bound_subconscious_classes), ripcord_limit=0.20, scoped_to_base_dofs=True) calling tracker.record_step(pure_sub, merged_cmd, enforce_ripcord=True, scoped_to_base_dofs=True) every 1000 Hz step."
+    CorticalObservation:
+      dataclass_signature: "@dataclass CorticalObservation(sim_t: float, dt_att: float, attention_hz: float, attention_focus_gamma: float, balance: Any, soles: Any, proprio: Any, body_schema: Dict[str, Any], subconscious_phase: str, subconscious_done: bool, base_attention_hz: float=2.0, vigilance_level: float=0.0, boundary_stress: float=0.0, boundary_channels: Dict[str, float]=field(default_factory=dict))"
+      fields_and_ego_sensors: "EXACT field names (NO .bal, .prop, or .ctx properties exist on obs): obs.sim_t: float (step_i*dt_phys in s; 0.0 at setup; total_phys_steps*dt_phys at obs_end), obs.dt_att: float (seconds since prior Clock-2 tick; 1.0/attention_hz at setup & step_i=0; 0.0 at obs_end), obs.attention_hz: float (active effective Clock-2 Hz including vigilance boost), obs.attention_focus_gamma: float (clamp(attention_hz/cfg.max_attention_hz, 0.04, 1.0)), obs.balance: BalanceSense|_SpinalBalanceFOHProxy (200 Hz FOH on head/pelvis/t1 pitch & roll, com_rel_midfoot_xy, com_rel_left_xy, com_rel_right_xy, hat_rel_hip_mid_xy; delegates all remaining BalanceSense fields), obs.soles: SoleSense (strict 200 Hz ZOH), obs.proprio: ProprioSense|_SpinalProprioFOHProxy (200 Hz FOH on .qpos, .left_rel_right_xy_m, .right_rel_left_xy_m; strict 200 Hz ZOH on .qvel, .act_force, .strain_04, .peak_strain, .ego_clearance_left_m, .ego_clearance_right_m), obs.body_schema: Dict[str, Any] (from get_body_kinematic_schema()), obs.subconscious_phase: str (bus.phase_label), obs.subconscious_done: bool (bus.atom_done), obs.base_attention_hz: float (resting/base Clock-2 Hz set via bus.set_attention_hz, default 2.0), obs.vigilance_level: float (200 Hz asymmetric filtered boundary exceedance in [0.0, 1.0], default 0.0), obs.boundary_stress: float (max(boundary_channels.values()) >= 0.0, default 0.0), obs.boundary_channels: Dict[str, float] (5 ego channels {'ankle_rom', 'slip', 'strain', 'vestibular', 'pillar_handover'} populated in obs0, every Clock-2 tick, and obs_end)."
+      ctx_vel_handoff_and_frame_access: "Access motor context and frame/clock counters via bus (NOT obs): bus.ctx: Dict[str, Any] (full motor context), bus.ctx['vel_rel']: Dict[str, List[float]] ({'L':[vx,vy], 'R':[vx,vy], 'mid':[vx,vy]} in m/s, auto-updated once per physics step by active Atom, Pillar, or WakeSessionRuntime — NEVER call update_ego_velocities manually in controller), bus.ctx['handoff']: Dict[str, Any] (populated e.g. by Atom_UnipedalAnteriorStepProbe(return_to_parallel=False)), bus.ctx['p0_baseline']: Dict[str, Any], bus.ctx['stance_2d_tare']: Dict[str, Any], len(bus.tl.frames): int (recorded 24-FPS frames), bus.bridge.cum_attention_cycles: int, bus.bridge.ep_stats['total_phys_steps']: int, bus.bridge.dt_phys: float (0.001), bus.bridge.dt_sub: float (0.005), bus.bridge.base_attention_hz: float, bus.bridge.vigilance_level: float, bus.bridge.boundary_stress: float, bus.bridge.boundary_channels: Dict[str, float]."
+    SubconsciousBus:
+      init_and_attributes: "SubconsciousBus(bio_me: BioOrganismAdapter, bio_tl: BioTimelineAdapter, ctx: Dict[str, Any], bridge: BioNerveMuscleBridge) -> None (binds bridge._bus_ref = self for 200 Hz 'pillar_handover' vigilance channel) ; attributes: me: BioOrganismAdapter, tl: BioTimelineAdapter, ctx: Dict[str, Any], bridge: BioNerveMuscleBridge, active_atom: Any=None, active_atom_name: str='none', spine_servo: Any=None, pillar_servo: Any=None, arm_servo: Any=None, arm_enabled: bool=False, arm_stance_side: str='R', arm_is_stowing: Optional[bool]=None, arm_pitch_trim_nm: float=0.0, pillar_override: Optional[Dict[str, Any]]=None, relaxed_zones_override: Optional[List[str]]=None, phase_label: str='init', atom_done: bool=False, _spindle_targets: Dict[str, ConsciousSpindleTarget]={}, _direct_delta_nm: Dict[str, float]={}, _stop_requested: bool=False"
+      servo_and_atom_methods: "NOTE on Servo_*/Atom_* instantiation: every Servo_* and Atom_* constructor inherits ReadOnlySubconsciousBlock.__init__(self, **override_params) and is strictly keyword-only (*, param=val; never pass positional arguments). bus.set_attention_hz(hz: float) -> float (sets clamped base_attention_hz; effective bridge.attention_hz >= base_attention_hz when vigilance_level > 0) ; bus.bind_carriers(spine_servo: Any=None, pillar_servo: Any=None, arm_servo: Any=None) -> None (auto-calls arm_servo.reset_state(bus.ctx, q_now=bus.me.get_proprioception().qpos) when arm_servo is not None) ; bus.trigger_atom(atom: Any, phase_label: Optional[str]=None) -> None (sets active_atom=atom, active_atom_name=type(atom).__name__, atom_done=False, pillar_override=None, optional phase_label, inspects atom.start and calls atom.start(bus.ctx, **accepted_kwargs[q_now, bal_now, organism]); NOTE: does NOT clear _spindle_targets or _direct_delta_nm, so call bus.set_spindle_targets({}) and bus.set_conscious_delta_nm({}) when handing DOFs back to an Atom) ; bus.clear_atom(phase_label: str) -> None (sets active_atom=None, active_atom_name='none', atom_done=False, phase_label=phase_label; when active_atom is None and spine_servo is bound, runtime auto-steps spine_servo.step_spine into pure_sub) ; bus.configure_pillar(stance_side: str='R', x_goal: Optional[float]=None, y_goal: float=-0.042, k0_st: Optional[float]=None, blend: float=1.0) -> None (steps pillar_servo.step_pillar(bio_me, bal_s=bal, soles_s=soles, prop_s=prop, ctx=ctx, stance_side=po['stance_side'], x_goal=po['x_goal'], y_goal=po['y_goal'], k0_st=po['k0_st'], sw_cmd=conscious_overlay, blend=po['blend'], base_cmd=conscious_overlay) so 0.0 < blend < 1.0 blends seamlessly at 200 Hz as blend*pil_cmd + (1.0 - blend)*conscious_overlay with 0% torque hole; credits pure_pil to pure_sub only when blend > 0.99 so honest handover phases 0.0 < blend <= 0.99 never trigger false-positive Ripcord aborts) ; bus.disable_pillar() -> None ; bus.configure_arm_outrigger(enabled: bool=True, stance_side: str='R', is_stowing: Optional[bool]=None, pitch_trim_nm: float=0.0) -> None (when enabled=True and arm_servo bound, withholds arm_servo from active_atom.step, runs arm_servo.step_outrigger into pure_sub/merged_cmd, and resets arm state on False->True) ; bus.request_finish() -> None"
+      spindle_targets_ff_and_latch: "bus.set_spindle_targets(targets: Dict[str, ConsciousSpindleTarget], relaxed_zones: Optional[List[str]]=None) -> None (replaces _spindle_targets; keys must be in CANONICAL_40_ACTUATORS; pass {} to release all conscious spindles) ; bus.set_conscious_delta_nm(delta_nm: Dict[str, float]) -> None (additive torque overlay in Nm slewed at max_conscious_ff_rate_nm_s*gamma; omitted keys decay smoothly to 0.0 Nm and prune below 1e-4 Nm). Bumpless Spindle Latch (SWM-SPINDLE-LATCH-001): (1) First recruitment of joint k (k not in bus.bridge._filt_spindles) auto-matches live Hill torque equilibrium q_eq_0 = q_cur + clamp(tau_cur - ff_0, -45.0, 45.0)/max(8.0, kp_cap) from tau_cur=bus.bridge.muscle_actual_nm[k]; (2) Active relativistic-filtered spindle state is readable at bus.bridge._filt_spindles[k].q_des (plus .kp, .kd, .ff_nm; live torques at bus.bridge.muscle_actual_nm[k] and bus.bridge.latched_neural_nm[k]), and post-Atom stitch handoffs expose bus.ctx['handoff']['spindle_q_des'][k] — latch touchdown onto bus.bridge._filt_spindles[k].q_des (or bus.ctx['handoff']['spindle_q_des'][k]), NEVER onto obs.proprio.qpos[k]."
+      relaxed_zones_soles_and_track_4: "relaxed_zones: pass list[str] via bus.set_spindle_targets(targets, relaxed_zones=zone_list) or set bus.relaxed_zones_override = zone_list (relaxed_zones=None keeps previous relaxed_zones_override; pass [] to clear; active_atom non-empty a_rel overrides while atom runs; arm_enabled=True filters arm zones and adds 'wrists_forearms'). expected_soles_n: NO manual setter on SubconsciousBus in WakeSessionRuntime (exp_s is None when active_atom is None, or taken from active_atom.step return tuple). track_4_conscious_vs_subconscious & track_5_bio_runtime: (1) return dict from on_attention_tick(obs, bus) to populate phase_gate_diagnostics (gate_diag); (2) runtime auto-populates phase (bus.phase_label), active_subconscious_blocks, pure_sub_cmd, final_cmd, bus.bridge.last_region_source (default {'axial':'subconscious','leg_L':'subconscious','leg_R':'subconscious','arms':'subconscious'}), and track_5_bio_runtime (runtime_version='1.2.0', clocks_hz['phys_hz','sub_hz','base_att_hz','conscious_att_hz'], vigilance_level, boundary_stress); (3) if bus.ctx.get('last_track_4') is a non-empty dict (written by Atom_StepCloseToLighthouse or Atom_UnipedalAnteriorStepProbe), bridge.apply_muscles copies bus.ctx['last_track_4'] verbatim — call bus.ctx.pop('last_track_4', None) upon bus.clear_atom(phase_label) after those Atoms so subsequent conscious steps emit live Track-4 records."
+    ConsciousSpindleTarget_and_BioRuntimeConfig:
+      ConsciousSpindleTarget: "@dataclass ConsciousSpindleTarget(q_des: float, kp: float=24.0, kd: float=2.5, ff_nm: float=0.0) [Clock-2 per-tick slew caps with dt_eff=max(dt_phys, dt_att) and gamma=attention_focus_gamma: |dq_des|<=max_spindle_q_rate_rad_s*gamma*dt_eff, |dkp|<=max_spindle_kp_rate_s*gamma*dt_eff with kp<=max_rotational_kp (58.0), kd>=0.0 applied instantaneously at 200 Hz Clock 1, |dff_nm|<=max_conscious_ff_rate_nm_s*gamma*dt_eff; Clock-1 200 Hz spinal law: tau = clamp(ff_nm + kp*(q_des - q[k]) - kd*qd[k], -max_torque_abs_nm, +max_torque_abs_nm)]"
+      BioRuntimeConfig: "@dataclass BioRuntimeConfig(mode: str='bio_3clock', subconscious_hz: float=200.0, default_attention_hz: float=2.0, min_attention_hz: float=1.0, max_attention_hz: float=24.0, tau_act_s: float=0.020, tau_deact_s: float=0.045, spinal_foh_enabled: bool=True, dual_antagonist_enabled: bool=True, max_rotational_kp: float=58.0, max_torque_abs_nm: float=140.0, max_spindle_q_rate_rad_s: float=3.20, max_spindle_kp_rate_s: float=90.0, max_conscious_ff_rate_nm_s: float=220.0, vigilance_boost_enabled: bool=True, vigilance_threshold: float=0.55, vigilance_tau_up_s: float=0.020, vigilance_tau_down_s: float=0.450) ; cfg.validate() -> None (requires mode in ('bio_3clock','legacy_1000hz'), subconscious_hz>0.0, 0.5<=min_attention_hz<=default_attention_hz<=max_attention_hz<=60.0, 0.0<=vigilance_threshold<1.0, vigilance_tau_up_s>=0.0, and vigilance_tau_down_s>=0.0)"
+subconscious_building_blocks:
+  - class_id: "Servo_PlumbedSpineAndNeck"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "continuous_servo"
+    inheritance_layer: "Female"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    intent_track_1: ["keep_torso_plumb_and_horizon_level", "upright_postural_carrier", "central_spine_tilt_and_twist_seesaw"]
+    ego_sensor_track_2: ["barfuss_oder_flacher_schuh", "freistehend", "arme_stromlos_frei_oder_skapular_ausleger"]
+    dof_signature: ["spine_sagittal", "spine_lateral", "spine_twist", "neck_rx", "neck_ry", "neck_rz"]
+    sensor_echo_corridor: {max_plumb_mm: 36.0, max_visor_tilt_deg: 2.0, max_lumbar_twist_deg: 0.70}
+    preconditions_whitelist: ["quiet_bipedal_stance", "freestanding_unipedal_stance", "cyclic_distal_leg_circling", "barefoot_forefoot_tactile_brush", "parallel_and_2d_diagonal_weight_rock", "lighthouse_step_close", "bilateral_barefoot_squat_0nm_and_bimanual_counterbalance"]
+    d2_no_go_blacklist: ["intentional_deep_trunk_flexion_without_sagittal_ref_override", "heavy_external_hand_payload_without_mass_tare"]
+    causal_doc_file: "oo_causal_docs/Servo_PlumbedSpineAndNeck.yaml"
+    causal_doc_sha8: "6c5c51c3"
+  - class_id: "Servo_UnipedalSphericalPillar"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "continuous_servo"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    intent_track_1: ["stabilize_single_leg_pillar", "lock_pelvic_yaw_over_planted_foot", "counter_brace_swing_leg_moment", "anterior_lighthouse_pillar_during_step_close", "rear_200hz_pillar_carrier_during_p2_step_bridge"]
+    ego_sensor_track_2: ["einbein_vollbelastung", "fester_stand", "ebener_untergrund", "barfuss_oder_flacher_schuh"]
+    dof_signature: ["ankle_st_rx", "ankle_st_ry", "ankle_st_rz", "mtp_st_rx", "knee_st_rx", "hip_st_rx", "hip_st_ry", "hip_st_rz"]
+    sensor_echo_corridor: {sole_stance_n: [460.0, 608.0], single_sole_x_goal_cap_m: 0.053, max_abs_hip_rz_rad: 0.10, peak_strain_04: 0.49, steady_slip_max: 0.055}
+    preconditions_whitelist: ["stance_sole_load_ge_80pct_weight_or_blended_handover", "single_sole_x_goal_le_0053m_before_2leg_handover", "codman_yaw_latched_below_55n", "standing_vertical_deadzone_0_to_0075rad", "barefoot_or_flat_shoe_eu38", "step_pillar_1line_blend_adapter"]
+    d2_no_go_blacklist: ["damping_only_unanchored_hip_rz_in_unipedal_stance", "posterior_brace_inside_standing_hip_rx_0_to_0075rad", "pushing_single_sole_x_goal_gt_0058m_against_soft_front_leg", "overriding_inclined_rear_ankle_ry_with_10hz_zero_spindle"]
+    causal_doc_file: "oo_causal_docs/Servo_UnipedalSphericalPillar.yaml"
+    causal_doc_sha8: "f4d44688"
+  - class_id: "Servo_BilateralArmBalanceOutrigger"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "optional_assist_servo"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    required_free_limbs: ["arm_L", "arm_R"]
+    intent_track_1: ["spread_arms_for_easier_balance", "bilateral_scapular_inertia_bar_outrigger", "continuous_2d_diagonal_tightrope_pole", "economy_assist_unipedal_and_step_stability"]
+    ego_sensor_track_2: ["haende_frei_0N", "seitlicher_freiraum_frei", "barfuss_oder_flacher_schuh"]
+    dof_signature: ["clav_L_ry", "clav_R_ry", "sh_L_ry", "sh_R_ry", "sh_L_rx", "sh_R_rx", "elbow_L_flex", "elbow_R_flex"]
+    sensor_echo_corridor: {hold_abduction_rad: [0.68, 1.12], max_arm_joint_delta_deg_per_f: 5.0, clav_ff_ratio: 0.18}
+    preconditions_whitelist: ["both_hands_empty_and_arms_unobstructed", "unipedal_mode_ge_68pct_stance_load", "2d_diagonal_pole_mode_for_50_50_midpoint_traversal", "anterior_pitch_trim_for_step_close"]
+    d2_no_go_blacklist: ["clav_girdle_ff_ratio_ge_0_50_shrugging", "arm_rotational_kp_gt_58_nm_per_rad", "unipedal_mode_flipping_R_to_L_across_50_50_diagonal_midpoint", "overwriting_pure_minimal_0nm_arm_capability"]
+    causal_doc_file: "oo_causal_docs/Servo_BilateralArmBalanceOutrigger.yaml"
+    causal_doc_sha8: "adb28b8b"
+  - class_id: "Atom_QuietBipedalReset"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    intent_track_1: ["quiet_bipedal_stand_and_tare", "bleed_integrators_to_zero", "recover_final_symmetric_stand", "re_tare_post_step_2d_footprint", "post_step_2d_diagonal_sprung_mass_50_50_settle"]
+    ego_sensor_track_2: ["beidbeinig_geerdet", "symmetrischer_sohlendruck", "diagonal_fangtrichter_ge_88N", "ebener_untergrund"]
+    dof_signature: ["legs_bilateral_16dof", "spine_3syn", "neck_3dof"]
+    trust_capture_basin: {front_sole_load_n: [88.0, 240.0], rear_heel_min_n: 25.0, max_front_clr_m: 0.0022, pillar_x_goal_cap_m: 0.053, release_attention_hz: 2.0}
+    sensor_echo_corridor: {parallel_max_force_diff_n: 22.0, diagonal_max_force_diff_n: 45.0, diagonal_internal_fd_lim_n: 40.0, min_dwell_s: 0.85, diagonal_min_knee_rad: 0.135, max_com_x_m: 0.028}
+    preconditions_whitelist: ["parallel_both_soles_planted_gt_35n_per_pad", "post_step_diagonal_capture_basin_front_ge_88n_and_rear_heel_ge_25n", "re_tare_from_current_True_for_staggered_2d_and_post_walk_heading_settle", "post_counterbalance_squat_arm_stow_settle", "release_all_conscious_spindles_at_2hz_on_entry"]
+    d2_no_go_blacklist: ["entering_cold_below_85n_front_sole_load", "keeping_10hz_conscious_leg_spindles_active_during_p3_settle", "skipping_integrator_bleed_between_sides"]
+    causal_doc_file: "oo_causal_docs/Atom_QuietBipedalReset.yaml"
+    causal_doc_sha8: "e44d3da6"
+  - class_id: "Atom_ShiftToSingleSupport"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    intent_track_1: ["shift_weight_onto_single_stance_leg", "unweight_opposite_foot_cleanly", "prepare_feather_feeler_handoff"]
+    ego_sensor_track_2: ["beidbeinig_geerdet", "fester_stand", "barfuss_oder_flacher_schuh"]
+    dof_signature: ["stance_leg_8dof", "unloading_leg_8dof"]
+    sensor_echo_corridor: {shift_duration_R_s: 2.05, shift_duration_L_s: 2.15, feeler_shift_s: 1.85, peak_slip_max: 0.83, span_x_m: [0.145, 0.240]}
+    preconditions_whitelist: ["span_x_within_0145_to_0240m", "overhang_ff_gated_below_6p5n_sole_load", "self_contained_1flag_feeler_handoff_mode_True"]
+    d2_no_go_blacklist: ["wide_bridge_stance_gt_0240m_without_step_atom", "prying_planted_foot_sideways_with_overhang_ff_above_10n", "lifting_before_sole_lt_5n_in_airborne_mode", "staggered_diagonal_feeler_handoff_onto_anterior_leg_without_synchronous_rear_heel_off"]
+    causal_doc_file: "oo_causal_docs/Atom_ShiftToSingleSupport.yaml"
+    causal_doc_sha8: "b28f1cbe"
+  - class_id: "Atom_UnipedalLiftAndHold"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    intent_track_1: ["lift_foot_to_18cm_clearance", "hold_quiet_unipedal_balance_with_0nm_pendulum_knee"]
+    ego_sensor_track_2: ["einbein_vollbelastung", "spielbein_druckfrei_0N", "fester_stand"]
+    dof_signature: ["hip_sw_rx", "hip_sw_ry", "hip_sw_rz", "ankle_sw_3dof", "mtp_sw_rx"]
+    sensor_echo_corridor: {clearance_m: [0.15, 0.20], hold_duration_s: 2.05, swing_knee_torque_nm: 0.0}
+    preconditions_whitelist: ["swing_sole_strictly_0n_at_entry", "knee_guard_released_above_25mm_clearance"]
+    d2_no_go_blacklist: ["active_knee_stiffness_during_pendulum_hold", "open_chain_circle_or_floor_brush_override_gt_20pct_delta"]
+    causal_doc_file: "oo_causal_docs/Atom_UnipedalLiftAndHold.yaml"
+    causal_doc_sha8: "fd5f4d7e"
+  - class_id: "Atom_UnipedalDistalFootCircle"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    intent_track_1: ["paint_cw_ccw_distal_foot_circles", "open_chain_30cm_hallux_circle_synergy"]
+    ego_sensor_track_2: ["einbein_vollbelastung", "spielbein_in_freier_luft", "freier_luftraum_vorn"]
+    dof_signature: ["hip_sw_rx", "hip_sw_ry", "hip_sw_rz", "knee_sw_rx", "ankle_sw_rx", "ankle_sw_ry", "ankle_sw_rz", "mtp_sw_rx"]
+    sensor_echo_corridor: {circle_diam_m: [0.22, 0.38], ankle_ry_span_deg_min: 10.0, exit_clearance_m_min: 0.055}
+    preconditions_whitelist: ["airborne_swing_foot_0n", "midfoot_y_goal_minus_0036m_anticipation", "retract_hover_knee_ge_072rad_before_return"]
+    d2_no_go_blacklist: ["retract_hover_knee_lt_072rad_shallow_handover", "cancelling_subtalar_synergy_with_neg_hip_ry"]
+    causal_doc_file: "oo_causal_docs/Atom_UnipedalDistalFootCircle.yaml"
+    causal_doc_sha8: "8ae03ef8"
+  - class_id: "Atom_UnipedalBarefootTactileBrush"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "L"
+    qualia_id: "FEEL_PLANTAR_TACTILE_GLIDE_001"
+    intent_track_1: ["barefoot_forefoot_out_and_in_tactile_floor_brush", "probe_floor_with_big_toe_and_ball_feather_touch", "curious_barefoot_tactile_glide_on_stationary_pillar"]
+    ego_sensor_track_2: ["barfuss_aktiv", "einbein_saeule_verankert", "spielbein_federkontakt_taster", "barfuss_tast_gleiten_aktiv"]
+    dof_signature: ["hip_sw_rx", "hip_sw_ry", "hip_sw_rz", "knee_sw_rx", "ankle_sw_rx", "ankle_sw_ry", "ankle_sw_rz", "mtp_sw_rx"]
+    sensor_echo_corridor: {mean_feeler_n: [2.0, 8.0], peak_feeler_n_max: 22.0, max_clr_m: 0.004, out_span_m: [0.085, 0.125], return_err_m_max: 0.015, glide_frac_min: 0.70, exit_tuck_clr_m_min: 0.035}
+    preconditions_whitelist: ["footwear_mode_barefoot", "entered_via_Atom_ShiftToSingleSupport_feeler_handoff_mode_True", "c1_unweight_hover_tuck_ge_35mm_into_Atom_BlindFootprintReturn"]
+    d2_no_go_blacklist: ["feeler_normal_load_ge_22n_weight_dump", "outer_reach_dx_gt_0305m_secant_limit", "one_way_upward_flinch_ratchet_integrator", "bypassing_35mm_hover_tuck_directly_into_planted_return"]
+    causal_doc_file: "oo_causal_docs/Atom_UnipedalBarefootTactileBrush.yaml"
+    causal_doc_sha8: "3dbaf7f5"
+  - class_id: "Atom_BlindFootprintReturn"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    intent_track_1: ["blind_2d_footprint_align_and_soft_touchdown", "bumpless_com_return_to_bipedal_center"]
+    ego_sensor_track_2: ["einbein_vollbelastung", "spielbein_in_freier_luft", "ebener_zielboden"]
+    dof_signature: ["swing_feeler_to_pillar_8dof", "stance_bumpless_handover_8dof"]
+    sensor_echo_corridor: {touch_dx_err_mm_max: 12.0, return_duration_s: 2.15, final_force_diff_n_max: 22.0}
+    preconditions_whitelist: ["entry_knee_tucked_clearance_ge_35mm_at_0n_sole_load", "contact_gated_com_shift_fn_sw_ge_14_to_16n", "synchronized_post_touch_arm_outrigger_stow"]
+    d2_no_go_blacklist: ["forcing_subphase_return_with_extended_untucked_leg_below_30mm", "shifting_com_onto_unconfirmed_airborne_feeler_sole"]
+    causal_doc_file: "oo_causal_docs/Atom_BlindFootprintReturn.yaml"
+    causal_doc_sha8: "b9eeae9e"
+  - class_id: "Atom_Bipedal2DWeightRock"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    qualia_ids: ["FEEL_PLANTAR_BILATERAL_80_20_TETHER_001", "FEEL_PLANTAR_SAGITTAL_BALL_TO_HEEL_WAVE_001", "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"]
+    intent_track_1: ["closed_chain_2d_diagonal_80_20_weight_and_plantar_roll_rock", "parallel_lateral_80_20_weight_seesaw", "parallel_sagittal_forefoot_hallux_to_heel_wave"]
+    ego_sensor_track_2: ["barfuss_aktiv", "beidbeinig_geerdet", "fester_stand", "ebener_untergrund"]
+    dof_signature: ["legs_bilateral_16dof", "spine_3syn", "neck_3dof", "arms_0nm_or_2d_pole_8dof"]
+    sensor_echo_corridor: {pillar_share_range: [0.75, 0.86], parallel_plumb_mm_max: 10.0, diagonal_plumb_mm_max: 38.0, peak_slip_max: 0.94}
+    preconditions_whitelist: ["both_soles_planted_ge_55n", "quadratic_frontal_shear_split_w2", "unclamped_ankle_rx_dorsiflexion", "continuous_2d_scapular_pole_in_diagonal_2d_mode"]
+    d2_no_go_blacklist: ["lower_clamping_ankle_rx_blocking_dorsiflexion_pull", "discontinuous_R_to_L_arm_switching_across_50_50_midpoint", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_Bipedal2DWeightRock.yaml"
+    causal_doc_sha8: "fb571321"
+  - class_id: "Atom_StepCloseToLighthouse"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "auto"
+    qualia_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+    intent_track_1: ["step_close_trailing_foot_to_anterior_lighthouse", "switch_stance_lighthouse_leg_with_200ms_barefoot_tripod_flush", "baby_pull_up_and_position_driven_bipedal_settle"]
+    ego_sensor_track_2: ["barfuss_aktiv", "beidbeinig_geerdet", "diagonal_oder_schritt_stand", "ebener_untergrund"]
+    dof_signature: ["lighthouse_leg_8dof", "trailing_swing_to_tripod_8dof", "spine_3syn", "neck_3dof", "arms_0nm_or_outrigger_8dof"]
+    sensor_echo_corridor: {net_forward_step_m: [0.08, 0.19], swing_clearance_m: [0.035, 0.085], tripod_dwell_s_min: 0.20, max_plumb_mm: 25.0, peak_slip_max: 0.94}
+    preconditions_whitelist: ["staggered_diagonal_or_split_start_dy_ge_010m", "q_follow_peel_down_to_52n", "200ms_3pad_tripod_water_level_at_8_to_38n", "position_driven_w_sw_of_cx_settle"]
+    d2_no_go_blacklist: ["open_loop_time_scheduled_weight_push_before_com_arrival", "snapping_unloading_leg_to_stale_p0_q_tare_above_15n", "tripod_dwell_req_s_lt_012s"]
+    causal_doc_file: "oo_causal_docs/Atom_StepCloseToLighthouse.yaml"
+    causal_doc_sha8: "498c13a2"
+  - class_id: "Atom_UnipedalAnteriorStepProbe"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "L"
+    qualia_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+    intent_track_1: ["anterior_barefoot_step_open_and_600ms_3pad_tripod_probe", "probe_forward_parquet_17cm_and_return_zero_graze", "prepare_planted_diagonal_tripod_stitch_node_for_weight_glide"]
+    ego_sensor_track_2: ["barfuss_aktiv", "beidbeinig_geerdet", "freier_luftraum_vorn", "ebener_zielboden"]
+    dof_signature: ["stance_pillar_8dof", "anterior_probe_swing_to_tripod_8dof", "spine_3syn", "neck_3dof", "arms_0nm_or_outrigger_8dof"]
+    sensor_echo_corridor: {probed_dy_m: [0.135, 0.220], probed_dx_m: [0.130, 0.220], tripod_dwell_s_min: 0.60, swing_clearance_m_min: 0.025, retract_clearance_m_min: 0.020, max_plumb_mm: 28.0, peak_slip_max: 0.85}
+    preconditions_whitelist: ["footwear_mode_barefoot", "spindle_q_des_bumpless_touchdown_latch", "coupled_2joint_dh_neg0p5_dk_vertical_feeler_trim", "return_to_parallel_True_roundtrip_or_False_diagonal_stitch_handoff"]
+    d2_no_go_blacklist: ["latching_touchdown_spindle_to_q_now_wiping_preload", "uncoupled_hip_only_pressure_trim_causing_posterior_slide", "tripod_dwell_req_s_lt_020s", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_UnipedalAnteriorStepProbe.yaml"
+    causal_doc_sha8: "25e39629"
+  - class_id: "OO_BM01_SingleLegBalance"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "composite_macro"
+    inheritance_layer: "Hannah"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    intent_track_1: ["freestanding_alternating_single_leg_balance", "stationary_unipedal_pillar_cycle"]
+    ego_sensor_track_2: ["beidbeinig_geerdet", "symmetrischer_sohlendruck", "freistehend", "barfuss_oder_flacher_schuh"]
+    dof_signature: ["lower_body_16dof", "spine_3syn", "neck_3dof", "arms_0nm_or_optional_outrigger_8dof"]
+    sensor_echo_corridor: {total_frames_both: [580, 650], total_frames_single: [290, 365], max_plumb_mm: 18.5, peak_slip_max: 0.85}
+    preconditions_whitelist: ["stationary_support_polygon_no_step_translation", "barefoot_or_flat_shoe_eu38", "pure_minimal_or_economy_arm_outrigger"]
+    d2_no_go_blacklist: ["multi_step_locomotion_use_Atom_StepCloseToLighthouse_instead", "bilateral_deep_squat_bm02_gt_20pct_delta"]
+    causal_doc_file: "oo_causal_docs/OO_BM01_SingleLegBalance.yaml"
+    causal_doc_sha8: "e2d43005"
+  - class_id: "Atom_UnipedalPosteriorLungeHeelOff"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "R"
+    qualia_id: "FEEL_PLANTAR_POSTERIOR_MTP_HEEL_OFF_PROP_001"
+    intent_track_1: ["reverse_lunge_onto_posterior_mtp_heel_off_windlass_prop", "high_front_knee_lunge_with_heel_free_forefoot_hallux_hinge", "bilateral_hip_width_rail_posterior_lunge_and_parallel_return"]
+    ego_sensor_track_2: ["barfuss_aktiv", "einbein_saeule_verankert", "spielbein_federkontakt_taster", "barfuss_hinterer_mtp_heel_off_prop"]
+    dof_signature: ["front_lunge_pillar_8dof", "posterior_mtp_windlass_prop_8dof", "spine_3syn", "neck_3dof", "arms_0nm_or_outrigger_8dof"]
+    sensor_echo_corridor: {posterior_reach_y_m: [0.15, 0.27], hip_rail_dx_m: [0.135, 0.215], prop_force_n: [3.0, 21.0], rear_sole_pitch_deg: [10.0, 19.0], front_knee_rad: [0.25, 0.48], max_plumb_mm: 26.0}
+    preconditions_whitelist: ["footwear_mode_barefoot", "mtp_windlass_rad_lt_neg015_dorsal_fold", "hip_width_rail_comp_eliminating_curtsy_line", "state_confirmed_contact_latch_onto_spindle_q_des"]
+    d2_no_go_blacklist: ["positive_mtp_rx_ballerina_curl_under_load", "rear_prop_load_ge_22n_weight_dump", "heel_off_dwell_req_s_lt_025s", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_UnipedalPosteriorLungeHeelOff.yaml"
+    causal_doc_sha8: "a868ea03"
+  - class_id: "Atom_BarefootAnteriorStepOpen"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "L"
+    qualia_ids: ["FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001", "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"]
+    intent_track_1: ["chained_barefoot_anterior_step_open_into_2d_diagonal_stance", "flat_rear_heel_weight_acceptance_glide_onto_anterior_tripod", "step_open_with_configurable_lane_width_and_200hz_diagonal_feeder"]
+    ego_sensor_track_2: ["barfuss_aktiv", "beidbeinig_geerdet", "freier_luftraum_vorn", "ebener_zielboden"]
+    dof_signature: ["rear_pillar_to_diagonal_8dof", "anterior_step_to_diagonal_8dof", "spine_3syn", "neck_3dof", "arms_0nm_or_outrigger_8dof"]
+    trust_capture_basin: {front_sole_load_n: [88.0, 240.0], rear_heel_min_n: 25.0, max_front_clr_m: 0.0022, pillar_x_goal_cap_m: 0.052, release_attention_hz: 2.0}
+    sensor_echo_corridor: {step_length_m: [0.12, 0.22], lateral_lane_m: [0.135, 0.215], rear_heel_min_n: 25.0, final_force_diff_n_max: 45.0, max_plumb_mm: 28.0}
+    preconditions_whitelist: ["footwear_mode_barefoot", "continuous_single_arm_outrigger_zero_double_flap", "flat_rear_heel_ge_25n_during_p2_glide", "200hz_2d_diagonal_settle_or_feeder"]
+    d2_no_go_blacklist: ["pushing_rear_pillar_x_goal_gt_0053m_before_capture_basin", "tripod_dwell_req_s_lt_020s", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_BarefootAnteriorStepOpen.yaml"
+    causal_doc_sha8: "c5e18979"
+  - class_id: "Atom_BipedalStepAdvance"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "composite_macro"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    preferred_side_default: "auto"
+    qualia_ids: ["FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001", "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"]
+    intent_track_1: ["complete_freestanding_barefoot_bipedal_forward_step_advance", "alternating_L_R_continuous_walking_with_courage_and_cadence_knobs", "wake10_courage_locomotion_with_variable_lane_pause_and_arm_economy"]
+    ego_sensor_track_2: ["barfuss_aktiv", "beidbeinig_geerdet", "freier_luftraum_vorn", "ebener_untergrund"]
+    dof_signature: ["legs_bilateral_stepping_16dof", "spine_3syn", "neck_3dof", "arms_0nm_or_outrigger_8dof"]
+    sensor_echo_corridor: {net_step_advance_m: [0.10, 0.21], lateral_lane_m: [0.135, 0.215], final_pelvis_yaw_drift_deg_max: 7.0, head_vestibular_deg_per_f_max: 2.30, max_plumb_mm: 36.0}
+    preconditions_whitelist: ["footwear_mode_barefoot", "step_side_auto_alternates_L_R_via_ctx_last_step_lead_side", "1st_person_zyx_vestibular_heading_conservation", "checkpoint_dwell_s_0_to_2s_pause_melting"]
+    d2_no_go_blacklist: ["world_coordinate_position_or_yaw_sensors", "tripod_open_dwell_lt_020s_or_close_dwell_lt_012s", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_BipedalStepAdvance.yaml"
+    causal_doc_sha8: "a0f9acea"
+  - class_id: "Atom_BilateralBarefootSquat"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    qualia_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+    intent_track_1: ["bilateral_barefoot_comfort_squat_0nm_arms", "counterbalanced_arms_forward_butt_back_chair_squat", "vertical_z_axis_bipedal_lowering_hold_and_return"]
+    ego_sensor_track_2: ["barfuss_oder_flacher_schuh", "beidbeinig_geerdet", "symmetrischer_sohlendruck", "ebener_untergrund"]
+    dof_signature: ["legs_bilateral_16dof", "spine_3syn", "neck_3dof", "arms_0nm_or_counterbalance_6dof"]
+    sensor_echo_corridor: {knee_flexion_gain_deg: [28.0, 46.0], max_abs_com_drift_mm: 28.0, min_heel_n: 65.0, min_ball_n: 55.0, max_plumb_mm: 38.0, peak_slip_max: 0.12}
+    preconditions_whitelist: ["parallel_planted_tripod_stance_abs_dy_lr_le_006m", "pure_minimal_0nm_arms_when_hands_occupied", "auto_economy_live_2leg_dipole_arm_counterbalance", "return_to_stand_False_bottom_hold_stitch_handoff"]
+    d2_no_go_blacklist: ["lifting_heels_directly_from_butt_back_bottom_hold_without_anterior_com_ball_glide", "delta_knee_target_rad_gt_088_flat_heel_achilles_limit", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_BilateralBarefootSquat.yaml"
+    causal_doc_sha8: "dcb8b44b"
+  - class_id: "Atom_BilateralPlantarClutchSquat"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "phase_atom"
+    inheritance_layer: "Human"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    required_free_limbs: ["arm_L", "arm_R"]
+    qualia_id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+    qualia_ids: ["FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001", "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"]
+    intent_track_1: ["bilateral_2d_forefoot_ball_plantar_clutch_squat", "unload_heels_to_feather_bite_point_on_metatarsal_balls_in_squat", "reversible_2d_squat_ball_fulcrum_hold_and_com_locked_ascent"]
+    ego_sensor_track_2: ["barfuss_aktiv", "beidbeinig_geerdet", "haende_frei_0N", "barfuss_fussballen_kupplung_schleifpunkt"]
+    dof_signature: ["legs_bilateral_16dof", "spine_3syn", "neck_3dof", "arms_counterbalance_6dof"]
+    trust_capture_basin: {heel_mean_n: [8.0, 38.0], heel_min_n: 2.5, forefoot_ball_share_min: 0.82, max_abs_cx_m: 0.025, max_foot_clr_m: 0.0025, release_attention_hz: 2.0}
+    sensor_echo_corridor: {anterior_glide_cm: [-7.8, -3.6], p3_mean_heel_n: [8.0, 38.0], forefoot_ball_share_min: 0.82, max_abs_cx_mm: 25.0, max_plumb_mm: 43.0, peak_slip_max: 0.55}
+    preconditions_whitelist: ["parallel_barefoot_stance_with_hands_free", "entered_from_neutral_stand_or_bilateral_squat_bottom_hold_node", "overdamped_4p4s_p2_ball_glide_and_static_fulcrum_arrival_gate", "return_to_stand_True_roundtrip_or_False_bite_point_stitch_handoff"]
+    d2_no_go_blacklist: ["hands_occupied_True_or_0nm_pure_minimal_unconsolidated_frontier", "true_0n_airborne_heel_liftoff_gt_2p5mm", "toe_clawing_share_gt_16pct", "rotational_kp_gt_58_nm_per_rad"]
+    causal_doc_file: "oo_causal_docs/Atom_BilateralPlantarClutchSquat.yaml"
+    causal_doc_sha8: "fd2f376e"
+  - class_id: "Servo_SubconsciousReversibilityAppraisal"
+    provenance_status: "PROVEN_REM_STAIR"
+    role: "character_appraisal_servo"
+    inheritance_layer: "Hannah"
+    motion_maturity: "invariante_multi_move"
+    morphology_maturity: "kandidat_1_body"
+    intent_track_1: ["appraise_3d_reversibility_courage_fear_and_curiosity_corridor", "evaluate_topological_escape_stairs_and_badminton_lunge_viability", "explain_first_person_courage_trial_rationale_to_llm"]
+    ego_sensor_track_2: ["barfuss_oder_flacher_schuh", "freistehend"]
+    dof_signature: []
+    sensor_echo_corridor: {curiosity_target_fear_band: [0.60, 0.85], clutch_back_fear_threshold: 0.85, earned_min_checkpoint_dwell_s: 0.12, toe_whisker_heel_gate_n: 32.0, ball_jacobian_taper_heel_n: 12.0}
+    preconditions_whitelist: ["always_on_200hz_passive_cache_appraisal_0nm_torque_interference", "3stage_local_fulcrum_plus_arm_dipole_plus_escape_stair_viability", "cross_task_courage_inheritance_into_locomotion_auto_courage", "1st_person_wakeup_interrupt_and_explain_courage_appraisal_bridge"]
+    d2_no_go_blacklist: ["defensive_kp_fear_stiffening", "claiming_step_escape_while_both_knees_locked_in_deep_loaded_squat", "unearned_ghost_atom_delegation_on_unconsolidated_frontiers"]
+    causal_doc_file: "oo_causal_docs/Servo_SubconsciousReversibilityAppraisal.yaml"
+    causal_doc_sha8: "6d5c2605"

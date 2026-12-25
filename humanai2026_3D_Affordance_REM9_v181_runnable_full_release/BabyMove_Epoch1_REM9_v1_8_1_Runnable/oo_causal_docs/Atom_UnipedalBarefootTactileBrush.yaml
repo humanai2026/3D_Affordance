@@ -1,0 +1,35 @@
+# SWM-7a Outsourced Causal Memory v1.5 — Atom_UnipedalBarefootTactileBrush (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 5
+class_id: "Atom_UnipedalBarefootTactileBrush"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+qualia_anchor:
+  feeling_id: "FEEL_PLANTAR_TACTILE_GLIDE_001"
+  german_name: "Aktives Barfuss-Streichgefuehl (Baby-auf-Rasen Tast-Qualia)"
+  sensory_triad: "Simultaneous combination of (1) feather plantar hallux/ball normal touch (2..8 N mean, < 22 N peak) with floating heel (< 1 N), (2) intentional skin-on-parquet shear flow (SoleSense.feeler_glide_ratio ~ 0.56 across > 80% of stroke without slip-panic), and (3) rock-solid opposite stance-pillar security (>= 95% W_tot, stance slip < 0.05)."
+inheritance_split:
+  Human: "Sign-symmetric ('L' or 'R' feeler), state-confirmed 5-subphase tactile floor probe (0% world coordinates, all Kp <= 52 Nm/rad <= 58 Nm/rad cap): P2_peel (heel < 1 N, forefoot 1.8..12 N) -> P2_brush_out (+10 cm min-jerk stroke with bidirectional knee-secant compensation) -> P2_outer_dwell (0.36 s zero-corner-shave stop, |vx| <= 0.024 m/s) -> P2_brush_in (return to dx_lr0) -> P2_unweight_tuck (contact-gated fade of lateral friction/capsule FF to 0 Nm + >= 35 mm vertical hover tuck for C1 handover into Atom_BlindFootprintReturn)."
+  Female: "Day-3 two-point calibrated passive frontal hip-capsule feedforward (15.1 Nm/rad), barefoot ankle-to-ball drop lever (0.038 m), and 8.36 Nm/rad shank+barefoot gravity compensation keeping Gate 9 plumb <= 15 mm (Ballerina tier)."
+  Hannah: "70/30 laterality (SWM-LATERALITY-001): Resolves in 0 ms to dominant Right stance lighthouse ('R') and curious Left hallux/ball tactile feeler ('L'), recruiting Servo_BilateralArmBalanceOutrigger when hands are free."
+why_this_cut_exists: "Establishes intentional feather-light floor probing as a calm 3rd plantar state between rigid stance pillar and numb air—giving Hannah tactile curiosity without fear-stiffening (SWM-REM-VALENCE-001 & SWM-QUALIA-001)."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m5 (v1.4.0): Promoted to invariante_multi_move; 376 frames, 10.74 cm span, 83.1% tactile glide, 14.88 mm plumb, 0.7137 slip."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e): 18/18 gates PASS, DUNKELGRUEN human visual check, 6.53 N mean touch, +10.84 cm span, 82.96% glide flow, 14.98 mm plumb, 0.0087 wake delta."
+    - "smoke_rem3_m5_bm01e_barefoot_tactile_brush (v1.3.0 subconscious replay): 100% GREEN PASS at 0.0 conscious_delta, 14.88 mm plumb, 0.7137 overall slip, 83.1% active tactile glide!"
+  falsified_contrasts:
+    - "bm01e_v1_r2 (6dbb4e92): Reaching beyond dx_lr ~ 0.305 m hit anatomical 89.8 cm leg secant limit (16.7 mm air gap)."
+    - "bm01e_v1_r3 (498add71): One-way upward integrator acted as a flinch ratchet -> tactile compliance must stay symmetric and contact-seeking."
+    - "bm01e_v2 & v2_r2 (d241ecb7 / 989d9d0d): Bracketed passive hip_ry capsule stiffness (34.0 -> +16.46 cm vs 0.0 -> +4.82 cm), yielding exact 15.1 Nm/rad."
+    - "bm01e_v2_r3 (963dea1f): P2 brush passed 9/9, but bypassing Atom_BlindFootprintReturn's >=35 mm hover-tuck contract caused P3 lateral wedging -> proved P2_unweight_tuck handoff is mandatory."
+wakeup_interrupt_diagnostics:
+  - symptom: "feeler_glide_ratio drops to 0.0 with max_feeler_clearance_m > 4.0 mm"
+    root_cause: "Stroke amplitude exceeded max_safe_dx_outer_m (0.294 m) or ball_drop_lever_m mismatched footwear wrapper."
+  - symptom: "Peak slip > 0.95 during brush stroke"
+    root_cause: "Feeler normal force exceeded 22.0 N (dumping body weight onto gliding foot) or `leg_<sw>_tactile_brush` tag omitted from relaxed_zones."
+silent_sensory_assumptions:
+  - "footwear_mode == 'barefoot' on smooth level floor (mu ~ 0.80) with >= 95% weight on opposite stance pillar."
+late_binding_llm_meta_questions:
+  - "How can Atom_UnipedalBarefootTactileBrush serve as the sensory lead-in before committing CoM weight transfer in a future sidestep (`BM-01d` recomposition) or backward lunge (`BM-03`)?"

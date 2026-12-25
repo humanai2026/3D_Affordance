@@ -1,0 +1,44 @@
+# SWM-7 Outsourced Causal Memory v1.5.1 — Atom_UnipedalAnteriorStepProbe (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.7.0"
+rem_cycle_updated: 8
+class_id: "Atom_UnipedalAnteriorStepProbe"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+qualia_anchor:
+  feeling_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+  german_name: "Vorwaerts-Barfuss-3-Punkt-Wasserwaage (600 ms Anterior Tripod-Probe & Reversible Stitch-Node)"
+  sensory_triad: "Continuous 600 ms confirmation at ~13..21 N feather load (8..38 N window) ~16.4..17.4 cm ahead of the stance pillar that (1) naked heel (>= 1.0 N), (2) forefoot balls (>= 1.5 N), and (3) both medial & lateral ball pads (>= 0.20 N) rest flush on the parquet while opposite stance pillar holds >= 85% W_tot."
+inheritance_split:
+  Human: "Promoted to `invariante_multi_move` in REM-6 (`13/13` suite PASS across M10 round-trip, D1 stitch handoff, and D2 full post-step diagonal settle + 9/9 Wake-6 2.0 Hz runs): sign-symmetric ('auto' | 'L' | 'R') biological 3-clock anterior step-open & floor-testing skill (all Kp <= 52 Nm/rad) with P2b bumpless spindle latch (`SWM-SPINDLE-LATCH-001`), P3 600 ms coupled 2-joint (`dh = -0.50*dk`) tripod probe, and `return_to_parallel=False` stitch-node export (`ctx['handoff']`)."
+  Female: "Synchronized anterior scapular balance-bar counterweight trim (`-1.08..-1.12 Nm`) and reversible stance-knee softening (`k0_p3`) keeping T6 preload plumbed (`<= 21.6 mm`) across 16.4 cm anterior reach."
+  Hannah: "70/30 lower-limb laterality (`SWM-LATERALITY-001`): resolves in 0 ms via `resolve_tactile_feeler_foot('auto')` to dominant Right stance pillar (`'R'`) and Left probing foot (`'L'`)."
+dual_embodied_perspectives:
+  human_carbon_embodiment: "Testing uncertain floor ahead with bare toes/ball-heel tripod (~2% body weight) while 98% weight rests securely on the rear leg before deciding whether to commit weight or withdraw."
+  silicon_3clock_embodiment: "Runs autonomously at 2.0 Hz resting cortical attention (`0` muscle sign flips, `97.75%` slew reduction) and exports exact 8-DOF front-leg spindle preload `ctx['handoff']['last_cmd_nm']` + `spindle_q_des` so a downstream `10 Hz` bridge recruits with `0.000 Nm` torque jump (declaring `leg_L_tactile_feeler` while `fl < 22 N`)."
+  shared_physical_invariant: "Zero-impulse tactile verification separates geometric foot placement from CoM commitment, eliminating touchdown bounce and lateral slip."
+why_this_cut_exists: "Provides a proven 2.0 Hz REM stair (`PROVEN_REM_STAIR`) for anterior foot placement and 600 ms barefoot tripod confirmation that docks cleanly into either zero-graze parallel withdrawal (`return_to_parallel=True`) or Dual-Embodied diagonal weight acceptance (`return_to_parallel=False`)."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01l_part1_anterior_probe_return_v2 (0a16799f) & REM-6 M10: 15/15 PASS, +16.43 cm step, 600.5 ms tripod @ 17.21 N, 42.7 mm retract, 1.12 N final diff, 0 flips."
+    - "REM-6 D1 & D2 (`return_to_parallel=False`): +16.43 cm stitch handoff (13.52 N / 574.34 N) -> 91.27 N P2 bridge -> 313.57 N / 274.95 N P3 50/50 diagonal stand (17.89 mm plumb, 0 flips)."
+  falsified_contrasts:
+    - "bm01l_baby_step_open_v4 (c0b92708): Latching onto `q_now` instead of `spindle.q_des` wiped spring preload (`SWM-SPINDLE-LATCH-001`)."
+    - "REM-6 D2 v5 (missing `leg_L_tactile_feeler` tag at 19.1 N): Omitting `relaxed_zones=['leg_L_tactile_feeler']` on early P2 spindles while `fl < 22 N` and `fr >= 85% W_tot` caused false-positive 1.0 slip audit on unloaded heel glide."
+wakeup_interrupt_diagnostics:
+  - symptom: "False-positive slip_ratio = 1.0 during first frames after `return_to_parallel=False` handoff (`fl < 22 N`)"
+    root_cause: "Downstream P2 bridge forgot `relaxed_zones=['leg_L_tactile_feeler']` (or `'leg_R_tactile_feeler'`) while front load is still `< 22 N` and rear pillar holds `>= 85% W_tot`."
+  - symptom: "Front knee ratchets to 0.000 rad and lifts sole >4 mm in downstream P2 bridge"
+    root_cause: "Downstream P2 bridge used one-way `min(kl_nom, q_kl)` ratchet instead of soft sprung floor `max(0.125, k_l_des)`."
+silent_sensory_assumptions:
+  - "Level anterior floor within ~14..22 cm reach in `barefoot` mode (10-pad plantar sensing active for 3-pad tripod confirmation)."
+late_binding_llm_meta_questions:
+  - "Can `Wake-7` (`BM-01l/n` full chained forward step) now succeed first-shot using `Atom_UnipedalAnteriorStepProbe(return_to_parallel=False)` + compact 8-DOF P2 bridge + `Atom_QuietBipedalReset(re_tare_from_current=True)`?"
+
+rem7_seam_update:
+  verified_in_rem7_step1: "15/15 bio_3clock @ 2.0Hz GREEN PASS (M10 1.96N symmetry; D1 stitch handoff; D2 zero double-arm-flap min_seam_abd=1.030 rad)"
+  mechanisms: ["suppressed premature 16N internal arm stow when return_to_parallel=False", "target_lateral_lane_m lane-width parameter", "heading-preserving chained re_tare_from_current=(not cap_p0)"]
+
+rem8_chained_outrigger_and_odometry_update:
+  verified_in_rem8_v170: "23/23 GREEN PASS — chained post-step entry (chained_p0_cand) engages Servo_BilateralArmBalanceOutrigger at D2-NO-GO-compliant (0.60, 0.88) load_frac_start/full, and exports rotation-invariant 2D Euclidean sole-chord odometry helpers (reset/sample/commit_step_euclidean_odometry)."

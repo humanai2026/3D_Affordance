@@ -1,0 +1,18 @@
+# SWM-7 Outsourced Causal Memory v1.6.0 — Atom_UnipedalPosteriorLungeHeelOff (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 7
+class_id: "Atom_UnipedalPosteriorLungeHeelOff"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+anchor_episodes:
+  - "bm03a_reverse_lunge_mtp_heel_off_v3 (Wake-8 LEARNED, 13/13 GREEN PASS, sha8=112db6fa)"
+qualia_anchor:
+  feeling_id: "FEEL_PLANTAR_POSTERIOR_MTP_HEEL_OFF_PROP_001"
+  german_name: "Hinterer Barfuss-Vorfuss/Grosszehen-Windlass-Stuetzpunkt bei freier Ferse (Posterior MTP Heel-Off Prop)"
+  sensory_triad: "Zero posterior calcaneal load (heel == 0.0 N) paired with localized forefoot/hallux windlass contact (3..21 N, ball_ratio >= 0.90, sole pitch >= 10 deg, mtp_rx < 0 dorsal fold per SWM-3D-MTP-AXIS-SIGN-001) and relieved rear calf/Achilles dorsiflexion strain while front lunge pillar holds >= 85% W_tot."
+dual_embodied_perspectives:
+  shared_physical_invariant: "Decouples posterior reach (+21..24 cm) and front-knee high-lunge flexion (~0.38..0.40 rad) from Achilles dorsiflexion lock by keeping the front stance foot inside its <=0.053 m capture cone while folding the rear MTP windlass hinge (heel == 0.0 N) on a hip-width parallel rail."
+  human_carbon_embodiment: "Trusted front foot stays flat on the parquet carrying ~98% weight with upright plumbed torso; rear leg reaches straight back along hip width (-/+0.068 rad hip_ry compensating pelvic roll against curtsy drift) and stops descending the instant forefoot/hallux feel ~11.5 N purchase."
+  silicon_3clock_embodiment: "200 Hz closed-loop front Servo_UnipedalSphericalPillar (k0_st ramped to front_knee_target_rad) paired with 8 200 Hz rear spindles (open-chain gravity + 0.115*fn ball-lever FF, state-confirmed contact latch onto spindle.q_des, unclamped P+I coupled dh=-0.50*dk vertical pressure trim, and >=36 mm hover-tuck into Atom_BlindFootprintReturn)."

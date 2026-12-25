@@ -1,0 +1,36 @@
+# SWM-7a Outsourced Causal Memory v1.5.1 — Servo_UnipedalSphericalPillar (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 6
+class_id: "Servo_UnipedalSphericalPillar"
+kind: "continuous_postural_servo"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+domain_boundary_contract:
+  single_sole_x_goal_cap_m: 0.053
+  medial_edge_torque_limit_nm: 20.5
+  min_effective_stance_load_frac: 0.55
+  parallel_spring_handover_rule: "Against a compliant <=48 Nm/rad front feeler leg, a 380 Nm/rad stance pillar retains ~82..85% vertical load up to x_goal=0.053 m (front load ~88..115 N). Never push x_goal > 0.058 m on a single-leg pillar; hand over both legs at >=88 N to 200 Hz Atom_QuietBipedalReset(re_tare_from_current=True)."
+inheritance_split:
+  Human: "Single-foot CoP Capture-Point ankle regulator, command-coupled MTP plantar arch, stance knee support, <9.3% W_tot (55 N) Codman hip_rz rotator latch, signed 1.00x static + 0.55x dynamic sagittal pelvic brace, load-honest sagittal ankle clamp `[-0.042*fn_st, +0.115*fn_st]`, anatomical `ctx['p0_baseline']` isolation, contact-gated `air_sw` brace fade, and `is_sliding_feeler` distinction."
+  Female: "De-Leva pelvic-width to leg-mass Trendelenburg abductor scaling (~9.5% W_tot * m nominal support) paired with Day-3 calibrated 15.1 Nm/rad passive frontal hip-capsule stiffness knowledge."
+  Hannah: "70/30 right-leg balance preference; rock-solid stationary lighthouse across flat_shoe and 10-pad barefoot EU-38 anatomy AND verified 200 Hz rear-leg carrier (`blend=1.0`, `0` conscious spindles on stance leg) during Dual-Embodied `P2` anterior step bridge up to `>= 88 N` front capture basin (`REM-6 D2`)."
+dual_embodied_perspectives:
+  human_carbon_embodiment: "Humans initiate forward weight transfer by passively relaxing rear calf tension while keeping the rear heel flat, letting gravity glide the pelvis toward the front tripod."
+  silicon_3clock_embodiment: "Maintains 100% 200 Hz closed-loop rear-leg authority via `Servo_UnipedalSphericalPillar(blend=1.0, x_goal <= 0.053 m, y_goal >= -0.095 m)` while 8 soft 10 Hz spindles seat the front foot to >=88 N, avoiding 10 Hz open-loop calf-drop instability."
+  shared_physical_invariant: "A single planted foot has only ~3.5 cm medial CoP lever (~20.5 Nm); once the front foot accepts >=15% body weight (>=88 N) with flat rear heel, control must switch from 1-foot pillar to symmetric 2-foot diagonal suspension."
+why_this_cut_exists: "Encapsulates 200 Hz 3-axis single-leg stabilization for unipedal skills and initial step-bridge phases while enforcing a crisp physical handover boundary into 2-leg closed-chain suspension."
+empirical_contrast_anchor:
+  learned_refs:
+    - "REM-6 D2 & Wake-6 bm01p_v2: Rear pillar (`blend=1.0`, `x_goal <= 0.053 m`) held 0.20 mm front-sole seating and +10..14 Nm ankle_R_ry margin into 91.27 N handover."
+    - "bm01k_baby_step_close_v1 (07a2b02b) & smoke_barefoot_zeroshot_barefoot_v2 (9a6c1a2c): 100% reliable lighthouse support."
+  falsified_contrasts:
+    - "REM-6 D2 r1/r3 (`x_goal = 0.061..0.074 m` creep): Saturated `ankle_R_ry` at +20.5 Nm medial edge limit while soft front leg yielded, tipping pelvis laterally across +0.70 rad."
+    - "REM-6 D2 r2 (`b_pil = 0.25` + 10 Hz `ankle_R_ry -> 0` spindle after step from `neutral_stand`): Overrode inclined rear shank (`ankle_R_ry = +0.154 rad`) with -22.5 Nm, rolling rear foot onto +0.401 rad outer edge."
+wakeup_interrupt_diagnostics:
+  - symptom: "Rear stance ankle_ry saturates at +20.5 Nm and pelvis tips medially toward front foot during P2 bridge"
+    root_cause: "`x_goal` exceeded single-sole 0.053 m cap against a soft front leg instead of handing over at >=88 N to `Atom_QuietBipedalReset(re_tare_from_current=True)`."
+silent_sensory_assumptions:
+  - "Planted stance foot remains stationary on a flat horizontal support surface (mu >= 0.65) carrying >= 55..80% W_tot."
+late_binding_llm_meta_questions:
+  - "How should rear pillar hand off into Part-2 MTP heel-off (>50% front load) in BM-03 / walking?"

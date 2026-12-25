@@ -1,0 +1,37 @@
+# SWM-7a Outsourced Causal Memory v1.5.1 — Servo_BilateralArmBalanceOutrigger (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 6
+class_id: "Servo_BilateralArmBalanceOutrigger"
+kind: "optional_assist_servo"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+resource_and_economy_contract:
+  required_free_limbs: ["arm_L", "arm_R"]
+  zero_decay_guarantee: "Optional economy/comfort helper ONLY (SWM-CAPABILITY-ECONOMY-001). Never overwrites or degrades pure minimal 0-Nm arm capability. Instantaneously bypassed whenever hands are occupied."
+  tightrope_pole_physics_law: "Spans a calm, compliant bilateral scapular-plane inertia bar (~6.5x upper-body roll moment of inertia, Kp <= 18 Nm/rad, clav_ff = 0.18) without bird-flapping, while central tilt/twist runs through Servo_PlumbedSpineAndNeck."
+inheritance_split:
+  Human: "Dual-mode tightrope inertia bar (`pole_mode='unipedal'` load-gated >=0.68..0.86 W_tot OR `pole_mode='2d_diagonal_pole'` continuous C2 scapular span across 50/50 midpoint + optional `anterior_pitch_trim_nm`); REM-6 v1.5.1 honors explicit `is_stowing_override=True|False` in `pole_mode='unipedal'` (`None` keeps automatic phase/load classification) and guards `q_p0` neutral rest-angle recalibration in `mode=='reset'` with `is_stowing_override is not True and w_arm <= 1e-3 and max(|sh_L_ry|,|sh_R_ry|) <= 0.28` so raised stowing arms never overwrite their own 0-Nm hanging rest target."
+  Female: "Scapular-plane elevation avoids glenohumeral impingement and couples cleanly with Female unilateral T6/arm sagittal bowstring compensation."
+  Hannah: "Verified across alternating unipedal holds (`BM-01c`), barefoot tactile brushing (`BM-01e`), 2D diagonal rock (`BM-01f_arm_diag`), lighthouse step-close (`BM-01k`), anterior step-probe (`BM-01l`), and parallel 1.20 s post-step diagonal stow to 0.00 Nm (`REM-6 D2`)."
+why_this_cut_exists: "Captures the natural human instinct to spread free arms into a quiet balance pole during demanding unipedal or step-handover tasks and stow them monotonically to 0.0 Nm once both feet share weight."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01n_stepdown_early_subconscious_handover_v1 (fe555bf9) & REM-6 D2: Parallel 1.20 s `is_stowing=True` arm stow during 2D diagonal settle to 0.00 Nm final arm torque without `q_p0` drift."
+    - "bm01f_arm_diagonal_rock_v1 (491d79d3) & bm01k_baby_step_close_v1 (07a2b02b): Continuous C2 2D pole and -1.95..-2.15 Nm anterior pitch trim."
+    - "bm01c_unipedal_arm_balance_v1 (551514de) & bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e): Calm outrigger support + clean stow."
+  falsified_contrasts:
+    - "BM-01c Attempt 1 (clav_girdle_ff_ratio = 0.72): Triggered >20% delta shoulder-shrugging ripcord -> hard D2-No-Go cap < 0.50."
+    - "Wake-6 / REM-6 White-Box audit (v1.5.0 bug): `is_stowing_override` was dead in `pole_mode='unipedal'` and `mode=='reset'` blended `q_p0` toward raised arm angles whenever both soles exceeded 220 N -> fixed in v1.5.1."
+wakeup_interrupt_diagnostics:
+  - symptom: "Arms remain partially abducted (>0.30 rad) or hold residual torque after P3 settle"
+    root_cause: "Controller left `is_stowing=False` during custom P3 phase name or failed to disable outrigger once `w_arm == 0` and `|sh_ry| <= 0.25 rad`."
+  - symptom: "Nyquist optical guard > 8.0 deg/frame on sh_L_ry / sh_R_ry during return"
+    root_cause: "Outriggers dropped under unbraked gravity instead of eccentric cosine stow (`stow_duration_s >= 1.20 s`)."
+silent_sensory_assumptions:
+  - "Both hands are empty (0 N load) and lateral shoulder workspace (~0.75 m per side) is unobstructed."
+late_binding_llm_meta_questions:
+  - "How does a single free arm act as a unilateral counterbalance in BM-04 when the opposite hand lightly touches a support block?"
+
+rem7_hot_handoff_update:
+  verified_in_rem7_step1: "Bumpless hot-handoff in reset_state preserves w_arm and resting q_p0 whenever arms are already spread (>0.36 rad) across Atom->Bus transitions (D2/D4 min_seam_abd=1.030 rad, max joint delta dropped from 6.19 to 4.04 deg/f)."

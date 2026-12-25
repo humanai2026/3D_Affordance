@@ -1,0 +1,25 @@
+# SWM-7a Outsourced Causal Memory v1.5 — Atom_UnipedalDistalFootCircle (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 5
+class_id: "Atom_UnipedalDistalFootCircle"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+inheritance_split:
+  Human: "State-confirmed 7-stage open-chain distal foot skill (modularized into subconscious_distal_atoms.py in REM Cycle 3): >=32 mm clearance guard -> 12h extension -> CW 30-cm circle -> 0-vel reversal stop -> CCW 30-cm circle -> finish poise -> >=55 mm retract hover tuck (knee >= 0.88 rad) for seamless Atom_BlindFootprintReturn handover."
+  Female: "Coordinated sagittal hip-knee reach envelope with automatic midfoot y_goal (-0.036 m) keeping lumbar strain <= 0.49."
+  Hannah: "70/30 lower-limb laterality: Right foot ('R') acts as precision airborne paintbrush while Left leg ('L') serves as calm postural pillar (9.69 mm plumb, 16.83 deg subtalar synergy, 0.8222 slip in smoke_rem3_m3)."
+why_this_cut_exists: "Encapsulates non-cancelling open-chain hip + knee + subtalar/calf coordination (~28 deg knee, ~17 deg subtalar) and mandatory post-extension hover tuck in a dedicated distal-skill module."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m3 (v1.4.0): Promoted to invariante_multi_move (9.69 mm plumb, 0.8222 slip, 16.83 deg subtalar synergy, 0.0 delta)."
+    - "bm01b_foot_circle_cw_ccw_v2 (c2edde9d) & smoke_rem3_m3: CW [31.7, 29.4] cm, ank_ry = 16.83 deg, plumb = 9.69 mm, 0.0 delta."
+  falsified_contrasts:
+    - "BM-01b v1 (b78ffe91): Retracting with shallow knee (<0.72 rad) left foot below 35 mm hover gate; subtracting hip_ry inside ankle_ry cancelled subtalar steering."
+wakeup_interrupt_diagnostics:
+  - symptom: "Handover stall entering Atom_BlindFootprintReturn after circle"
+    root_cause: "retract_hover_knee_rad set < 0.72 rad (blocked at init by D2-No-Go validator)."
+silent_sensory_assumptions:
+  - "Unobstructed anterior-lateral air volume (~40 cm radius) in front of swing foot."
+late_binding_llm_meta_questions:
+  - "How do open-chain air-circle synergies (`Atom_UnipedalDistalFootCircle`) and closed-chain feather floor-gliding (`Atom_UnipedalBarefootTactileBrush`) combine for continuous floor-drawing patterns?"

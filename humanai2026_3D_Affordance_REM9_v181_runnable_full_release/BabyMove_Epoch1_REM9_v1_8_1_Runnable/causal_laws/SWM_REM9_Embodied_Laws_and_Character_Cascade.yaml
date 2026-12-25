@@ -1,0 +1,70 @@
+# SWM / HAI BabyMove Epoch-1 Causal Laws, 7 Barefoot Qualia & Subconscious Character Cascade (v1.8.1)
+# Repository: https://github.com/humanai2026/3D_Affordance
+# License: MIT | Content Rating: FSK-0 / SFW Pure Embodied Biomechanics & Cognitive Architecture
+schema_version: "hai-3d-affordance-causal-laws-v1.8.1"
+milestone_id: "BABYMOVE_EPOCH1_REM9_GRADUATION"
+release_date: "2026-12-25"
+subconscious_release:
+  version: "1.8.1"
+  index_seal_sha8: "048e539e"
+  previous_index_sha8: "6fc401aa"
+  acyclic_modules_count: 12
+  registered_building_blocks_count: 19
+  total_subconscious_code_bytes: 391420
+  regression_benchmark: "27/27 GREEN PASS under bio_3clock @ 2.0 Hz resting cortical attention (0.0 Nm conscious delta)"
+organism_invariants:
+  entity_profile: "Adult human biomechanical skeleton rig (1.680 m, 60.000 kg, 40 canonical rotational actuators, 0% world-coordinate skyhooks)"
+  foot_anatomy: "EU-37/38 2-segment foot + MTP windlass hinge with 10-pad plantar tactile skin (heel, ball_medial, ball_lateral, hallux, toes per foot)"
+  floor_contact: "Flat parquet mu = 0.80, strict friction-cone slip guard (< 0.95) and additive Hill tendon/capsule pain guard (< 0.95 Anschlag Lila)"
+  rotational_impedance_cap_nm_per_rad: 58.0
+
+research_pillar_mapping:
+  pillar_4_physical_anatomical_affordance_and_balance:
+    summary: "Bottom-up developmental motor learning from 1st-person ego sensors (10-pad SoleSense, vestibular gravity/rates, proprioceptive qpos/qvel/strain) without motion capture, pose retargeting, or global world coordinates."
+  pillar_5_bidirectional_organism_cascade_and_honest_rem:
+    summary: "Biological 3-clock real-time separation, Popperian __FALSIFIED boundary anchors, overnight Offline Motor Gain via REM synaptic pruning, and 1st-person subconscious character introspection bridging directly into LLM causal reasoning."
+
+core_embodied_laws:
+  SWM-BIO-3CLOCK-001:
+    title: "Biological 3-Clock Real-Time Execution & Agonist-Antagonist Muscle Law"
+    clock_0_physics_1000hz: "Continuous 1000 Hz rigid-body contact physics driven by dual flexor/extensor Hill muscle pairs (tau_act = 20 ms contraction, tau_deact = 45 ms relaxation; net torque = m_pos - m_neg), cutting neural slew spikes by 92-98% while permitting immediate 20 ms antagonist braking."
+    clock_1_spinal_bus_200hz: "200 Hz spinal & subconscious reflex bus with causal Ia-spindle/vestibular First-Order Hold (FOH) on kinematics and strict 200 Hz Zero-Order Hold (ZOH) on plantar contact forces."
+    clock_2_cortical_attention_1_to_24hz: "Dynamic cortical attention window running at 2.0 Hz resting gaze on consolidated PROVEN_REM_STAIR skills and scaling up to 24.0 Hz on unconsolidated frontiers or 200 Hz boundary vigilance boosts."
+
+  SWM-OFFLINE-MOTOR-GAIN-001:
+    title: "Dreamed Motor Mastery — Frontier Wake Anchors vs. Offline REM Seam Maturation"
+    causal_principle: "On genuinely new kinematic axes (UNCONSOLIDATED_FRONTIER), Wake practice must earn a real __LEARNED physical manifold before sleep. Conversely, when existing Read-Only subconscious blocks already master ~95-99% of a multi-step task and breach solely on 1-3 frames inside a closed 200 Hz reflex seam, fighting 200 Hz spinal reflexes from a slower 10-24 Hz cortex creates defensive co-contraction. Preserving the sharp FALSIFIED trace and healing the 200 Hz seam offline during REM synaptic pruning matures the skill into effortless 2.0 Hz mastery upon waking."
+    empirical_proof: "4-step freestanding barefoot trapezoid walk (BM-01n: 65.87 cm across L->R->L->R, 0.7564 max slip, 1.52 deg/f head stability, 0.0 Nm conscious delta)."
+
+  SWM-REVERSIBILITY-COURAGE-001:
+    title: "Curiosity-Courage-Reversibility-Fear Character Loop & 3-Stage Viability Cascade (Badminton-Lunge Principle)"
+    causal_chain: "Curiosity motivates approaching the unknown; Courage is calibrated attraction to the outer phase boundary of reversibility; Reversibility is multi-plane 200 Hz braking work exceeding kinetic energy; Fear (0.0..1.0, strictly 0% Kp stiffening!) is the honest internal gauge of proximity to that boundary. Falls (__FALSIFIED) at an unmapped cliff are priced-in boundary measurements rather than failures."
+    three_stage_viability_cascade:
+      stage_0_local_fulcrum_brake: "200 Hz Capture-Point margin (x_cp = c + v/omega_0) inside the active plantar contact polygon (full 3-pad tripod vs. twin 3.5 cm forefoot-ball islands)."
+      stage_1_counter_impulse_reserve: "Immediate angular-momentum / CoM dipole reserve from free upper limbs (forward counterbalance dipole or bilateral scapular tightrope pole when hands_occupied == False)."
+      stage_2_topological_escape_stairs: "Consolidated PROVEN_REM_STAIR catch primitives reachable within < 200 ms. In upright walking, Atom_BarefootAnteriorStepOpen remains unlocked (+145 mm viability reserve), keeping organism fear calm (~0.18) even as local footprint margin narrows. In a deep loaded bilateral squat (both knees >= 0.42 rad), stepping out is topologically locked — making twin 3.5 cm forefoot balls the true cliff and posterior_heel_reground_clutch (CoM-first u_com^2 counter-steer) the sole viable escape."
+    cross_task_courage_inheritance: "Mastering 2D forefoot-ball reversibility in Atom_BilateralPlantarClutchSquat automatically unlocks checkpoint_dwell_s='auto_courage' (0.12 s fluent 2D pass-through vs. 0.85 s cautious toddler stop) in Atom_BipedalStepAdvance."
+    self_understanding_llm_bridge: "Servo_SubconsciousReversibilityAppraisal logs mode transitions into courage_appraisal_ledger at 200 Hz and exposes Hannah.explain_courage_appraisal(ctx), allowing the high-level LLM to explain first-person WHY a courage trial required bold pass-through or a calm heel clutch-back from ground-truth internal telemetry rather than post-hoc confabulation."
+
+barefoot_plantar_qualia_registry_v1_8_1:
+  - id: "FEEL_PLANTAR_TACTILE_GLIDE_001"
+    qualia_number: 1
+    summary: "Feather barefoot hallux/forefoot parquet glide (2..8 N mean, < 22 N peak, floating heel < 1 N) anchored against >= 85% opposite stance pillar."
+  - id: "FEEL_PLANTAR_BILATERAL_80_20_TETHER_001"
+    qualia_number: 2
+    summary: "Continuous reciprocal 80/20 lateral load wave across two planted naked soles with 0.0 mm liftoff."
+  - id: "FEEL_PLANTAR_SAGITTAL_BALL_TO_HEEL_WAVE_001"
+    qualia_number: 3
+    summary: "Symmetric anterior-posterior plantar pressure wave between forefoot/hallux (~68%, >= +12 N hallux grip gain) and heels (~78%)."
+  - id: "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+    qualia_number: 4
+    summary: "Closed-chain 2D diagonal 80/20 roll handover with unclamped dorsiflexion shin-pull and trailing forefoot roll."
+  - id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+    qualia_number: 5
+    summary: "200..600 ms 3-pad barefoot spirit-level confirmation (heel >= 1 N, forefoot >= 1.5 N, medial & lateral balls >= 0.2 N at 8..38 N feather load) prior to weight commitment, or continuous 10-pad bilateral tripod grounding during Z-axis squatting."
+  - id: "FEEL_PLANTAR_POSTERIOR_MTP_HEEL_OFF_PROP_001"
+    qualia_number: 6
+    summary: "Zero posterior heel load (0.0 N) paired with localized forefoot/hallux dorsal windlass prop (3..21 N, >= 90% forefoot share, >= 10 deg sole pitch, mtp_rx < 0) behind an >= 85% front lunge pillar."
+  - id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+    qualia_number: 7
+    summary: "Overdamped 2D forefoot-ball clutch bite point out of a ~37 deg counterbalanced chair squat: > 82% (~91.8% nominal) body weight carried purely on medial & lateral metatarsal balls with 0.0% toe clawing, continuous bilateral heel kiss (8..38 N mean, ~24.1 N nominal, 0.0 mm liftoff), and <= 25 mm (~1.6 mm nominal) lateral CoM centering."

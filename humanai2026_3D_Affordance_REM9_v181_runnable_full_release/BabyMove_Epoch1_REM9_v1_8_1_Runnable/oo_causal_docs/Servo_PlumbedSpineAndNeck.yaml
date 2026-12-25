@@ -1,0 +1,38 @@
+# SWM-7a Outsourced Causal Memory v1.5 — Servo_PlumbedSpineAndNeck (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.7.0"
+rem_cycle_updated: 8
+class_id: "Servo_PlumbedSpineAndNeck"
+kind: "continuous_postural_servo"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+inheritance_split:
+  Human: "Vestibulo-collic neck horizon reflex + 3-synergy intervertebral damping from inner-ear otolith/gyro and spindle qpos/qvel, plus central lateral tilt and axial twist balance drive when upper-body arm inertia bars are deployed."
+  Female: "Tonic sagittal bowstring baseline (-5.50 Nm scaled by anterior T6 soft-tissue preload ratio) augmented by proprioceptive upper-limb sagittal preload feedforward (strictly 0.0 Nm inside passive hanging-arm deadzone and whenever min_sole_n >= 12 N so flat-sole shifts never pitch CoP forward)."
+  Hannah: "Verified across 5 consolidated moves (flat_shoe & barefoot EU-38): 13.18 mm plumb (BM-01 shoe), 13.15 mm (BM-01 barefoot), 9.69 mm (BM-01b cyclic 30-cm circles), 18.38 mm (BM-01c bilateral arm outriggers), and 14.88 mm Ballerina-tier plumb during BM-01e barefoot lateral tactile floor brushing."
+why_this_cut_exists: "Decouples upper-body verticality, central seesaw tilt/twist, and gaze horizon from lower-limb state transitions, tactile floor probing, and passive arm-bar inertia so neither leg atoms nor arm-outrigger servos duplicate spine logic."
+backward_compatible_v1_2_formula:
+  arm_sagittal_preload_ff_nm: "Strictly 0.000 Nm inside hanging-arm deadzone or bilateral contact (min_sole_n >= 12 N). In true single-leg support with abducted scapular arms, adds smooth extensor bowstring trim up to +2.45 Nm."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m1..m9 (v1.4.0, 9/9 GREEN PASS): 2.57 mm plumb (BM-01f_lat), 7.60 mm (BM-01f_sag), 21.80 mm (BM-01k step-close), 35.16 mm (BM-01f_arm_diag) + 1-line Black-Box adapter step_spine()."
+    - "smoke_rem3_m1..m5 (v1.3.0): 9.69..18.38 mm plumb across all 5 moves with 0.0 conscious_delta."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e): 14.98 mm max plumb, 1.73 deg head tilt, 0.57 deg lumbar twist."
+  falsified_contrasts:
+    - "BM-01c pre-REM2 (24.61 mm plumb): Uncompensated 5.92 kg scapular-plane arm overhang pulled T1 forward."
+    - "Quarantined Waltz-Box cluster (9x, SWM-REM-VALENCE-001): Free-torso lead coupled with unlearned step handover belongs to future locomotion curriculum, not stationary plumbed posture."
+wakeup_interrupt_diagnostics:
+  - symptom: "gate_9_torso_plumb_mm > 25.0 mm during upper-limb task"
+    root_cause: "External hand payload or deep trunk flexion attempted without sagittal_pitch_lean_ref_rad / payload tare."
+silent_sensory_assumptions:
+  - "Hands carry 0 N external mass unless explicitly tared in Female/Human."
+late_binding_llm_meta_questions:
+  - "How should sagittal_pitch_lean_ref_rad couple with hip/knee flexion in BM-02 (bilateral squat) and BM-04 (one-handed block support)?"
+
+dual_embodied_perspectives:
+  shared_physical_invariant: "Maintains T1-to-Pelvis vertical plumb (Gate 9 <= 45 mm) and vestibulo-collic gaze horizon (<= 2.3 deg/f) while preventing upper-limb mass moments from pitching ground CoP off the midfoot."
+  human_carbon_embodiment: "Quiet axial core ('ribs stacked over pelvis, eyes soft on the horizon') that stays tall in single-leg balance yet naturally hinges ~3 deg forward as a single unit with the pelvis when both arms reach ahead to counterbalance a chair-squat."
+  silicon_3clock_embodiment: "200 Hz 6-DOF axial carrier combining -5.50 Nm Female T6 bowstring, <12 N unipedal arm-preload FF, and REM-8 bilateral-gated auto_counterbalance_lean_gain=0.048 (active strictly when min(-sh_L_rx, -sh_R_rx) > 0.22 rad, 0.000 Nm effect during standing or lateral outriggers, verified at 35.75 mm plumb in M14b with zero caller overrides)."
+rem8_counterbalance_update:
+  auto_counterbalance_lean_gain: 0.048
+  gate_condition: "min(max(0.0, -sh_L_rx - 0.22), max(0.0, -sh_R_rx - 0.22)) / 1.11"
+  verified_in_rem8_v170: "23/23 GREEN PASS — 0.00 mm regression on all 21 standing/walking tests + 35.75 mm plumb on M14b dipole counterbalance squat."

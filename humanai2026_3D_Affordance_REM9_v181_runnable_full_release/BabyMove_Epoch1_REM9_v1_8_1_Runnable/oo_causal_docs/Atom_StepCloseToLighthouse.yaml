@@ -1,0 +1,44 @@
+# SWM-7a Outsourced Causal Memory v1.5 — Atom_StepCloseToLighthouse (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.7.0"
+rem_cycle_updated: 8
+class_id: "Atom_StepCloseToLighthouse"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+qualia_anchor:
+  feeling_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+  german_name: "Barfuss-3-Punkt-Wasserwaage vor Gewichtsuebergabe (200 ms Tripod-Flush)"
+  sensory_triad: "Simultaneous 200 ms confirmation at feather load (8..38 N, ~21.2 N nominal) that (1) naked heel (>= 1.0 N), (2) forefoot (>= 1.5 N), and (3) both medial & lateral ball pads (>= 0.20 N) lie flush on the floor via active `toe_adapt` + `roll_adapt` BEFORE releasing body weight onto the relocated foot."
+inheritance_split:
+  Human: "Promoted in REM-5 to `invariante_multi_move` and Bio-3Clock calibrated (200 Hz FOH `ctx['vel_rel']['mid']` + 30 ms braking lead, 2 muscle flips, 0.8798 slip): Sign-symmetric ('auto' | 'L' | 'R' lighthouse) 6-phase spatial step-close & reference-leg handover (0% world coordinates, all Kp <= 56 Nm/rad): P0 split tare -> P1 diagonal shift onto anterior lighthouse with shear-free trailing `q_sw_follow` peel down to 52 N -> P2 clean 0.0 N liftoff & ~68 mm pull-up alongside lighthouse -> P3 200 ms 3-pad barefoot water-leveling (`ank_kp=16`, `knee_kp=20`, `toe_adapt`, `roll_adapt`) -> P4 non-minimum-phase position-driven `w_sw(cx)` settle & arm stow -> P5 quiet 0-Nm bipedal stand."
+  Female: "15.1 Nm/rad hip-capsule compliance + synchronized anterior scapular counterweight trim (`-1.95 Nm` scale) keeping T6 preload centered over the anterior lighthouse."
+  Hannah: "Auto-detects anterior foot from proprioceptive `dy_rl` in diagonal stance (or defaults to 70/30 `'R'` lighthouse); achieved 10/10 human W3 sign-off in `bm01k_baby_step_close_v1` (+14.63 cm step, 21.80 mm plumb, 0.9156 slip)."
+why_this_cut_exists: "Solves the fundamental locomotion bottleneck of switching the body's spatial reference ('lighthouse') leg and landing a relocated foot without non-minimum-phase lateral push-back or liftoff shear."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01k_baby_step_close_v1 (07a2b02b) & smoke_rem4_full_m9: 19/19 MuJoCo PASS, 237 frames (9.88 s), +14.63 cm net forward pull-up, 21.17 N 200 ms tripod flush, 21.80 mm plumb, 0.9156 slip, 0.0 consolidated delta."
+  falsified_contrasts:
+    - "bm01g_step_close_r_to_l_v1..r2 (9738ba91): 502..608 LOC monolith without baby-step decomposition or plantar tripod flush slammed 113 N onto un-leveled edge."
+    - "bm01h_v1 & bm01i_v1..r2 (346e6438 / f5fbe591): Time-scheduled `w_r(t)` pressed the right foot BEFORE CoM `cx` arrived; by `c_ddot_x = (g/h)*(cx - x_CoP)`, premature right-foot pressure pushed CoM backward into lateral fall over the left ankle! Proved weight handover MUST be position-driven `w_sw(cx)` after 200 ms tripod flush."
+    - "bm01j_v1_r2 (fa77d929): Omitting `leg_<sw>_tactile_feeler` in P3 `<22 N` feather touch triggered false feeler slip alarm."
+    - "bm01j_v1_r3 (07445eb0): Pulling unloading leg toward stale P0 `q_tare` at 40 N caused 0.9694 liftoff slip -> solved by tracking `q_sw_follow` down to 52 N."
+wakeup_interrupt_diagnostics:
+  - symptom: "Pelvis tips laterally AWAY from the newly landed foot during P4 settle"
+    root_cause: "Premature time-driven weight forcing before CoM `cx` enters inter-ankle span or `tripod_dwell_req_s` shortened below 0.12 s."
+  - symptom: "Trailing foot slip > 0.95 at end of P1 shift (~40 N load)"
+    root_cause: "Unloading posture term `(1 - fg)` snapping leg back to stale P0 angles instead of `q_sw_follow`."
+silent_sensory_assumptions:
+  - "Starts from staggered split/diagonal stance (`|dy| >= 0.10 m`) on level floor in `barefoot` mode (5-pad plantar feedback active)."
+late_binding_llm_meta_questions:
+  - "How does pairing a forward/lateral feeler reach atom with `Atom_StepCloseToLighthouse` unlock full cyclic walking, `BM-01d` sidestep recomposition, and `BM-03`?"
+
+rem7_seam_and_yaw_update:
+  verified_in_rem7_step1: "15/15 bio_3clock @ 2.0Hz GREEN PASS (M9 slip 0.7684, plumb 17.91mm; D4 chained full step +16.03cm, pelvis yaw +1.507 deg, head vestibular 1.392 deg/f <= 2.30 deg/f, internal arm stow 0.205 rad)"
+  mechanisms: ["1st-person ZYX vestibular heading conservation", "<12N torsional liftoff peel & 18..52N passive trailing-foot follow", "bilateral wide-diagonal L/R shift-duration & kp_yaw>=54 auto-scaling", "skip_p0_tare & stow_arms_at_end fluency hooks"]
+
+dual_embodied_perspectives:
+  shared_physical_invariant: "Unloading a rear diagonal foot under pelvic yaw relaxation requires peeling the rear heel off the floor (<5 N) onto a single forefoot-ball pivot before load enters [22, 55] N, eliminating the 15 cm two-pad torsional wrench."
+  human_carbon_embodiment: "Rolling smoothly over the rear ball and big toe as weight arrives on the front lighthouse leg, then floating the rear foot forward into a 200 ms 3-pad barefoot water-level touch before settling 50/50."
+  silicon_3clock_embodiment: "Decouples closed-chain bipedal hip roll from Servo_UnipedalSphericalPillar air_sw (<10 N fn_pil_sw ramp), executes coupled ball-pivot heel-peel u_hp (105 -> 43 N, +0.095 rad ankle + 0.055 rad knee yield + dorsal mtp -0.11 rad), gates u_rel strictly below 21 N, couples P3 lateral width to target_lateral_span_m, and exports live stance_2d_tare at P5 exit."
+rem8_heel_peel_and_trapezoid_update:
+  verified_in_rem8_v170: "23/23 GREEN PASS — M9 0.8219 slip, M13 0.7229 slip, D4 0.7808 slip (-0.049 deg end yaw), and D5 4-step trapezoid walk 0.7931 max slip across all 2,151 frames."

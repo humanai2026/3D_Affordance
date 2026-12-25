@@ -1,0 +1,32 @@
+# SWM-7 Outsourced Causal Memory v1.8.1 — Servo_SubconsciousReversibilityAppraisal (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.8.1"
+rem_cycle_updated: 9
+class_id: "Servo_SubconsciousReversibilityAppraisal"
+kind: "subconscious_character_and_viability_appraisal_area"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+law_anchor: "SWM-REVERSIBILITY-COURAGE-001"
+anchor_episodes:
+  - "bm02d_part1_2d_static_clutch_v2 (Wake-11 LEARNED 20/20: 2D ball-fulcrum reversibility, sha8=8dfd1127)"
+  - "bm02d_part2_subpelvic_knee_heel_off_v2 (Wake-11 17/20 boundary calibration: 35.5 mm 0.0 N hover, 6.23 mm margin -> u_com^2 fear_clutch_back recovery, sha8=6e74a5d7)"
+  - "bm01n_4step_barefoot_trapezoid_walk_v4 (Wake-11 LEARNED 12/12: multi-step open step-catch locomotion, sha8=09ba940b)"
+inheritance_split:
+  Human: "Zero-stiffening (0.0 Nm torque override, 0% Kp hike) 200 Hz 3-stage viability & reversibility cascade: Stage 0 in-place plantar fulcrum braking margin (full tripod vs 3.5 cm forefoot ball island) + Stage 1 free-arm dipole/outrigger counter-impulse reserve + Stage 2 topologically reachable PROVEN_REM_STAIR escape primitives (protective step-open, reverse-lunge prop, or posterior heel-reground clutch)."
+  Female: "Context-gated plantar & Jacobian boundary semantics distilled from the Wake-11 subpelvic pincer: distal toe whisker activates strictly below <32 N heel load (ignoring normal ~8.7% flat-squat tripod toe share), full 3-joint sagittal Jacobian transitions to ankle-only ball fulcrum below <12 N heel load (sweet-spot dq_ank/dq_knee ~ 1.86, tau_pelv >= 45 Nm), and dorsal MTP lift locks above >300 N heel load."
+  Hannah: "Embodied character loop linking Curiosity -> Courage -> Reversibility -> Fear plus direct 1st-person LLM introspection (explain_courage_appraisal & courage_appraisal_ledger): propagates newly consolidated 2D ball-fulcrum reversibility across tasks to unlock checkpoint_dwell_s='auto_courage' (0.12 s fluent pass-through) in Atom_BipedalStepAdvance."
+dual_embodied_perspectives:
+  shared_physical_invariant: "A motor state is reversible iff available 200 Hz braking work across the active contact polygon PLUS any consolidated escape transition reachable within <200 ms exceeds kinetic energy across sagittal Y and frontal X simultaneously. Falls at an unmapped frontier (__FALSIFIED) are priced-in Popperian boundary measurements rather than system errors."
+  human_carbon_embodiment: "Like diving aggressively into a badminton drop-shot: even after your center of mass tips well past your standing forefoot, your inner alarm stays calm because your subconscious trusts a 99.9%-reliable lunge step to catch you. By contrast, when hovering on your forefoot balls in a deep 48-deg squat where neither leg can step out in time, the 3.5 cm ball edge is your real cliff — so rising fear honestly cues a smooth hip-back clutch onto your heels."
+  silicon_3clock_embodiment: "Runs passively on every 200 Hz Clock-1 cache tick inside Hannah.set_muscles (0 extra MuJoCo C-calls, 0.0 Nm torque interference), writing both local_fulcrum_fear and escape-relieved organism fear_level, character_mode, courage_corridor, and milestone snapshots into ctx['reversibility'] so Wake controllers probe [0.60, 0.85] curiosity frontiers deliberately and Hannah.explain_courage_appraisal(ctx) bridges any courage trial directly into LLM causal reasoning."
+character_mode_taxonomy:
+  calm_mastered_interior: "fear_level < 0.22 and local_fulcrum_fear < 0.30 — deep inside consolidated capture basin (2.0 Hz resting gaze)."
+  courage_corridor_cruise: "0.22 <= fear_level < 0.60 (or local edge traversed under open Stage-2 step catch-net) — fluent athletic motion using earned REM reversibility."
+  curiosity_frontier_probe: "0.60 <= fear_level < 0.85 — active learning zone where determinism tips into live probability and new motor capability is earned."
+  reversible_clutch_back: "0.85 <= fear_level < 0.97 — calibrated braking limit reached; execute recommended_escape_primitive (e.g. u_com^2 posterior_heel_reground_clutch) without panic stiffening."
+  priced_in_boundary_measurement: "global_viability_margin_mm < 0 or fear_level >= 0.97 — deliberate cliff measurement yielding sharp Popperian boundary data."
+wakeup_interrupt_diagnostics:
+  - symptom: "local_fulcrum_fear is high (>0.50) while organism fear_level remains calm (<0.30)"
+    root_cause: "Healthy Stage-2 escape relief (Badminton-Lunge Law): upright posture keeps Atom_BarefootAnteriorStepOpen unlocked (+145 mm reserve), so forward CoM travel over the forefoot ball is globally reversible."
+  - symptom: "organism fear_level matches local_fulcrum_fear 1:1 on the forefoot balls"
+    root_cause: "Both knees are flexed >=0.42 rad under bilateral load, topologically locking protective step-open; posterior_heel_reground_clutch is the sole viable escape."

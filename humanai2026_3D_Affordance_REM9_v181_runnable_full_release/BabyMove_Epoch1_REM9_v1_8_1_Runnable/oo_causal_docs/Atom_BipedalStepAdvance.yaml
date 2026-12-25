@@ -1,0 +1,26 @@
+# SWM-7 Outsourced Causal Memory v1.6.0 — Atom_BipedalStepAdvance (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.8.1"
+rem_cycle_updated: 9
+class_id: "Atom_BipedalStepAdvance"
+kind: "composite_locomotion_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+anchor_episodes:
+  - "bm01m_full_bipedal_step_advance_v2 (Wake-9 LEARNED 12/12 + RSI 2.0 <=2.30 deg/f GREEN PASS, sha8=8d1978c3)"
+  - "smoke_rem7_step1_d4_chained_step_yaw_stow (REM-7 Step-1 GREEN PASS, +16.03 cm, +1.51 deg yaw, 1.39 deg/f head rate)"
+qualia_anchor:
+  primary_feeling_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+  secondary_feeling_id: "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+dual_embodied_perspectives:
+  shared_physical_invariant: "Complete freestanding bipedal forward room translation without world coordinates: chains Beat-1 Anterior Step-Open into diagonal double-support, switches anchor polarity onto the anterior lighthouse foot with <12 N torsional release and 1st-person ZYX vestibular heading conservation, and pulls trailing foot into an advanced parallel polygon."
+  human_carbon_embodiment: "Developmental gait continuum ('Foot leads Hip' toddler caution -> fluent alternating L->R->L->R walking): step_side='auto' alternates Left and Right lead steps while exposing step_length_m, lateral_lane_m, checkpoint_dwell_s (melting the midpoint pause down to 0.05 s), shift_duration_s, and assist_mode ('auto_economy' vs 'pure_minimal' 0 Nm arms) for Wake-10 courage exploration."
+  silicon_3clock_embodiment: "Runs at 2.0 Hz resting cortical window gaze across chained Beat-1 Atom_BarefootAnteriorStepOpen and Beat-2 Atom_StepCloseToLighthouse, auto-alternating lead_side via ctx['last_step_lead_side'] and switching seamlessly to 200 Hz 2D diagonal pass-through + skip_p0_tare when checkpoint_dwell_s < 0.35 s."
+
+rem8_deadzone_counter_and_odometry_update:
+  verified_in_rem8_v170: "23/23 GREEN PASS — D5 4-step barefoot trapezoid walk (0.138 x 0.185 m, shift=3.65 s, dwells=[0.85, 0.55, 0.85, 0.85] s): peak_slip=0.7931, max_plumb=27.48 mm, steps_counter=4 (idempotent), euclidean_ego_cm=63.61 vs world_advance_cm=64.49 (8.8 mm drift over 4 steps, 0% world coordinates), final_pelvis_yaw=-1.812 deg."
+  mechanisms: ["Two-regime 0.35 s fluency threshold closing [0.35, 0.85) s checkpoint_dwell_s deadzone", "Edge-latched idempotent ctx['bipedal_steps_completed'] increment", "Rotation-invariant 2D Euclidean sole-span chord accumulation in ctx['ego_odometry'] & ctx['euclidean_ego_walk_m']", "Direct target_lateral_span_m=lateral_lane_m trapezoid coupling into Beat-2"]
+
+rem9_cross_task_courage_inheritance:
+  law: "SWM-REVERSIBILITY-COURAGE-001"
+  mechanism: "Supports checkpoint_dwell_s='auto_courage', inheriting earned_min_checkpoint_dwell_s=0.12 s from ctx['reversibility']['courage_corridor'] once 2D forefoot-ball reversibility (Atom_BilateralPlantarClutchSquat) is consolidated, melting the midpoint pause into a fluent 200 Hz 2D diagonal pass-through."

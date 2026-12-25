@@ -1,0 +1,34 @@
+# SWM-7 Outsourced Causal Memory v1.8.0 — Atom_BilateralPlantarClutchSquat (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.8.0"
+rem_cycle_updated: 9
+class_id: "Atom_BilateralPlantarClutchSquat"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+anchor_episodes:
+  - "bm02d_part1_2d_static_clutch_v2 (Wake-11 LEARNED 20/20 + RSI 2.0 2.59 deg/f & 1.06 deg/f head PASS, sha8=8dfd1127)"
+qualia_anchor:
+  primary_feeling_id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+  secondary_feeling_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+  german_name: "Zweidimensionaler Barfuss-Fussballen-Schleifpunkt in der Counterbalance-Hocke (Plantar Clutch Bite Point)"
+  sensory_triad: "Simultaneous confirmation out of a ~37 deg flexed-knee arms-forward chair squat that (1) >82% (~91% nominal) of body weight rests purely on the medial & lateral metatarsal balls with 0% toe clawing, (2) both heels maintain a continuous feather kiss on the parquet (8..38 N mean, >=2.5 N min, 0.0 mm liftoff), and (3) lateral CoM stays centered within <=25 mm (~1.9 mm nominal)."
+inheritance_split:
+  Human: "7-stage overdamped 2D plantar-clutch cycle (all Kp <= 57 Nm/rad, 0.0 Nm conscious FF, 0% world coordinates): P0 dipole squat entry -> P1 250 ms 2D stillness -> P2 4.40 s monotonic glide with fulcrum-tapered 76 Ns/m viscous braking & Static-Fulcrum Arrival Gate -> P3 1.05 s static bite-point hold -> P4 >=140 N heel re-grounding -> P5 u_k_act knee-locked Z-ascent & arm stow -> P6 quiet stand (plus return_to_stand=False stitch export ctx['handoff']['handoff_type']='bilateral_plantar_clutch_bite_node')."
+  Female: "Live 3-joint body-schema sagittal Jacobian (j_ank, j_knee, j_hip from get_body_kinematic_schema()) paired with CoP-causal frontal 4-bar + pitch-neutral (-0.5*dk, +dk, -0.5*dk) differential knee stabilizer."
+  Hannah: "Proven with free upper-limb counterbalance dipole (assist_mode in ('auto_economy', 'arm_counterbalance'), hands_occupied=False); enforces honest D2-No-Go provenance boundary when hands_occupied=True (0-Nm pure_minimal ball-clutch remains UNCONSOLIDATED_FRONTIER)."
+dual_embodied_perspectives:
+  shared_physical_invariant: "Unloading both heels from ~182 N/side down to ~8..38 N/side collapses sagittal ankle braking leverage onto twin ~3.5 cm metatarsal ball islands while keeping knees flexed (~35 deg); aperiodic (overdamped) arrival without transient 0.0 N heel bounce requires tapering forward velocity push below 45 N heel load and locking frontal CoM via bilateral vertical leg-length differential dk_lat."
+  human_carbon_embodiment: "Lowering barefoot into an arms-forward chair squat, waiting a quarter-second until all sway disappears, gliding knees and hips patiently forward over the wide forefoot balls until both heels feel paper-light (~20 N kiss) with relaxed toes, pausing calmly on that clutch bite point, pressing heels firmly back into the wood, and standing smoothly back up."
+  silicon_3clock_embodiment: "Compresses Wake-11's 16.66 Hz / 719-LOC cortical effort into 200 Hz spinal pure-spring spindles (kd_ankle=10.6, kd_knee=8.6, 0 muscle sign flips) running autonomously at 2.0 Hz resting cortical attention."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm02d_part1_2d_static_clutch_v2 (8dfd1127): 20/20 PASS, 25.58 N P3 mean heel kiss (5.02 N min single heel), 91.31% ball share, 0.0% toe share, 1.9 mm max cx, 39.34 mm plumb, 0 flips."
+  falsified_contrasts:
+    - "bm02d_part1_squat_plantar_clutch_v3 (6a55feb3): Solved 1D sagittal bite point without frontal 4-bar truss -> drifted laterally across X."
+    - "bm02d_part1_2d_plantar_clutch_v3 (1b13ef76) & static_clutch_v1 (c4c01ece): Underdamped P2 approach hit transient 0.0 N heel bounce before static fulcrum -> cured via 4.40 s overdamped glide + Static-Fulcrum Arrival Gate."
+wakeup_interrupt_diagnostics:
+  - symptom: "D2-NO-GO ValueError when calling Atom_BilateralPlantarClutchSquat with hands_occupied=True or assist_mode='pure_minimal'"
+    root_cause: "0-Nm occupied-hands plantar clutch has ~2.0 cm more posterior CoM and is an UNCONSOLIDATED_FRONTIER; learn consciously in Wake before delegating."
+silent_sensory_assumptions:
+  - "Parallel level floor stance in barefoot mode with empty hands (hands_occupied=False)."

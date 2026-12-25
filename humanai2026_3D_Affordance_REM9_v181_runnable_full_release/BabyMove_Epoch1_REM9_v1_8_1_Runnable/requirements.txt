@@ -1,0 +1,7 @@
+# BabyMove Lab Epoch-1 (REM-9 v1.8.1) — Verified on Python 3.11 with MuJoCo 4.1.x & 4.2.x
+mujoco>=4.1.0,<4.3.0
+numpy>=1.24.0
+PyYAML>=6.0
+# Optional for 2D/3D forensics strip & video helpers (Blender 5.1+ optional for 3D VSE MP4 rendering):
+Pillow>=10.0.0
+imageio-ffmpeg>=0.4.9

@@ -1,0 +1,19 @@
+# SWM-7 Outsourced Causal Memory v1.6.0 — Atom_BarefootAnteriorStepOpen (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 7
+class_id: "Atom_BarefootAnteriorStepOpen"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+anchor_episodes:
+  - "bm01l_full_chained_step_v1 (Wake-7 LEARNED First-Shot 13/13 GREEN PASS, sha8=178b9eef)"
+  - "smoke_rem7_step1_d2_post_step_retare_seam (REM-7 Step-1 GREEN PASS, 0 double arm-flap)"
+  - "smoke_rem7_step1_d3_diagonal_2d_feeder_84pct (REM-7 Step-1 GREEN PASS, 84.5% feeder in |cx|<=0.031m)"
+qualia_anchor:
+  primary_feeling_id: "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+  secondary_feeling_id: "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+dual_embodied_perspectives:
+  shared_physical_invariant: "Part 1 (0 -> 50/50 or 0 -> 84% diagonal load acceptance) of a freestanding barefoot forward step preserves a flat rear heel (>=25 N, ~250 N nominal) as a reversible safety triangle while advancing CoM onto a confirmed 3-pad anterior barefoot tripod."
+  human_carbon_embodiment: "Shift calmly onto rear pillar, place bare front foot flat at desired step_length_m and lateral_lane_m, feel all 3 plantar pads flush on the floor, and glide hips smoothly into two-foot diagonal support without double arm-pumping."
+  silicon_3clock_embodiment: "Fuses Atom_UnipedalAnteriorStepProbe(return_to_parallel=False) + 200 Hz P2 Dual-Embodied flat-heel glide bridge (|x_goal|<=0.050 m, 8 soft front spindles max(0.125, k_des)) + P3 200 Hz 2D diagonal sprung settle (or parameterized exit_front_load_share feeder) under a single continuous Servo_BilateralArmBalanceOutrigger instance."

@@ -1,0 +1,202 @@
+# SWM-7 BabyMove Sealed Learned Episode (Schema v1.5 — Wake-11 / Takt W3)
+# [AB AUF DEN REM-STAPEL] -> REM_Stapel/bm01n_4step_barefoot_trapezoid_walk_v4/
+0_meta:
+  schema_version: "1.5"
+  action_id: "bm01n_4step_barefoot_trapezoid_walk_v4"
+  predecessor_falsified_id: "bm01n_4step_barefoot_trapezoid_walk_v3"
+  curriculum_stage: "BM-01n"
+  status: "gelernt"
+  rem_stack_seal: "[AB AUF DEN REM-STAPEL]"
+  subconscious_index_binding:
+    schema_version: "swm-7-subconscious-index-v1.7.0"
+    rem_cycle_consolidated: 8
+    index_sha256: "6fc401aa704955b100558d7d59a88c2a7a44a28279a4879333282e6c01546d65"
+    zero_peek_enforced: true
+  single_world_handshake:
+    world_spec_filename: "implicit_flat_parquet_barefoot_stage"
+    world_spec_sha8: "1fe60781"
+    trajectory_sha8: "09ba940b"
+    pose: "neutral_stand"
+    footwear_mode: "barefoot"
+    tier: "baby"
+    floor_friction_mu: 0.8
+    cam_follow: "auto (Pelvis-Dolly 7cm lateral deadband + 20cm/1.00m floor ruler active across 65.87 cm progression)"
+    audit_trace_ref: "mujoco_report_bm01n_4step_barefoot_trapezoid_walk_v4.yaml & blender_guard_render_bm01n_4step_barefoot_trapezoid_walk_v4.yaml"
+  lab_autonomy_law: "Lab First, Scene Follows — 100% film-free pure barefoot locomotion, plantar contact, and vestibular heading biomechanics."
+  time_budget_feasibility:
+    fps: 24
+    max_seconds: 110.0
+    settle_seconds: 0.85
+    measured_active_duration_s: 94.083
+    measured_bio_sim_duration_s: 94.871
+    total_frames: 2258
+    vestibular_comfort_limit_deg_per_frame: 2.3
+    measured_max_head_vestibular_deg_per_frame: 1.51956
+    measured_max_joint_delta_deg_per_frame: 4.28561
+    routine_overlap: 0.0
+    corner_shave: 0.0
+  innate_organism_invariants:
+    controlled_force_servant_cascade:
+      stage_0_top_boss: "Freestanding 4-step alternating L->R->L->R 2D CoM & ZYX ego-heading progression across a hip-width trapezoid lane (step_length_m=0.160, lateral_lane_m=0.176, checkpoint_dwell_s=0.50) with zero tangential floor wrench."
+      stage_1_active_contact_pads: "10-pad EU-38 barefoot SoleSense enforcing 3-pad spirit-level flush (8..38 N) before weight commitment (1059 cortical tripod samples) and single-ball pivot during trailing heel peel (<5 N heel)."
+      stage_2_distal_foot_servant: "2-segment foot (Ankle_3DOF + MTP_Ball_1DOF) keeping sagittal ankle_rx dorsiflexion unclamped (<0), dorsal windlass fold mtp_rx < 0 during trailing roll-off, and <12 N subtalar/yaw torsional peel."
+      stage_3_proximal_nullspace_servant: "Softly flexed knees (8..20 deg Saegebock truss), bilateral chained knee-length parity (ch_par + dk_lat), Codman-latched stance hip_rz, Servo_PlumbedSpineAndNeck upright horizon carrier, and Servo_BilateralArmBalanceOutrigger scapular balance pole."
+    cmc1_rotary_saddle_and_thumb_gate_law:
+      thumb_participation_gate: "parked_passive"
+      hand_payload_n: 0.0
+      rationale: "Both hands empty and unobstructed (0.0 N), recruiting organic scapular outrigger assistance during single-leg phases and stowing to 0.0 Nm during parallel stand."
+    data_space_collections:
+      - "00_Stage_Cams_and_Rig (Pelvis-Dolly auto-follow + 20cm/1.00m parquet floor ruler)"
+      - "01_Space_Volume (100% hull with 2-segment barefoot EU-38 hindfoot + MTP forefoot)"
+      - "02_Space_Muscles (82% dual-antagonist Hill contractile bellies, 97.76% slew smoothing)"
+      - "03_Space_Extero_Tactile (105% 10-pad plantar Newton force skin)"
+      - "04_Space_Internal_Strain (92% additive Hill tendon/capsule strain cuffs, peak 0.3650 << 0.95)"
+  dual_embodied_perspectives:
+    shared_physical_invariant: "Alternating 4-step (L->R->L->R) freestanding 3D bipedal walking requires bounding unipedal CoM projection inside the single-sole lateral capture cone (|cx_st| <= 0.053 m), verifying 3-pad plantar tripod contact (8..38 N) prior to weight transfer, peeling the trailing heel (<5 N) onto a single forefoot-ball pivot (u_hp 105->43 N) to avoid two-pad torsional floor wrenches, conserving 1st-person ZYX vestibular heading, and settling directly in the live post-walk ego-heading parallel footprint without snapping closed-chain hip_rz torsion back to t=0 p0_baseline."
+    human_carbon_embodiment: "Walking four calm, unhurried barefoot steps across cool parquet on Christmas morning: feeling each landing sole settle flat like a water level across heel, ball, and big toe before pouring body weight forward, letting the trailing heel peel softly over the hallux windlass while the arms breathe gently outward only when single-leg balance asks for a tightrope pole, and simply coming to rest where the fourth step arrives."
+    silicon_3clock_embodiment: "1000 Hz dual-antagonist Hill muscles (tau_act=20 ms, tau_deact=45 ms, 97.76% slew spike reduction, max co-contraction 3.14 Nm) driven by 200 Hz spinal FOH/ZOH closed-loop Atom_BipedalStepAdvance (self-terminating each two-beat step in P5_quiet_baby_stand_0nm_arms with stowed arms, ZYX heading conservation, idempotent step counter, and 65.87 cm 2D Euclidean sole-chord odometry), supervised by a 2.0 Hz resting cortical ConsciousController woken asynchronously via trigger_thalamic_completion_wakeup (0.0 conscious delta, DIRECT_HIT_WHITELIST_BOOST)."
+1_epistemic_context:
+  sources_consulted:
+    llm_priors: "Bipedal trapezoid gait symmetry and windlass forefoot roll-off mechanics."
+    conscious_episodes:
+      - "bm01m_full_bipedal_step_advance_v2 (REM-7 single-step baseline)"
+      - "bm01n_4step_barefoot_trapezoid_walk_v2 (Wake-11 Round 0 FALSIFIED: 48.0 s stopwatch truncation)"
+      - "bm01n_4step_barefoot_trapezoid_walk_v3 (Wake-11 Repair 1 FALSIFIED: exposed f2260 redundant post-walk Atom_QuietBipedalReset p0_baseline thigh-flash)"
+    subconscious_oo_classes:
+      - "Atom_BipedalStepAdvance (v1.7.0 PROVEN_REM_STAIR, causal_doc sha8 ef4c1ad6)"
+      - "Servo_PlumbedSpineAndNeck (v1.7.0 PROVEN_REM_STAIR, causal_doc sha8 6c5c51c3)"
+      - "Servo_UnipedalSphericalPillar (v1.7.0 PROVEN_REM_STAIR, causal_doc sha8 f4d44688)"
+      - "Servo_BilateralArmBalanceOutrigger (v1.7.0 PROVEN_REM_STAIR, causal_doc sha8 adb28b8b)"
+    observed_video_inversion: null
+  offline_motor_gain_validation:
+    law: "SWM-OFFLINE-MOTOR-GAIN-001"
+    verdict: "CONFIRMED_IN_LIVED_WAKE_AND_BLENDER"
+    summary: "Wake-10's 10/11 closed-reflex seam matured via REM-8 offline synaptic pruning into a 12/12 GREEN PASS lived multi-step walk in Wake-11 with 0.0 Nm cortical micromanagement."
+  oo_gap_bindings:
+    - rank: 1
+      class_id: "Atom_BipedalStepAdvance"
+      provenance_status: "PROVEN_REM_STAIR"
+      closed_gap: "Complete 4-step alternating L->R->L->R barefoot trapezoid walk (65.87 cm) self-terminating each step in P5_quiet_baby_stand_0nm_arms."
+    - rank: 2
+      class_id: "Servo_PlumbedSpineAndNeck + Servo_UnipedalSphericalPillar + Servo_BilateralArmBalanceOutrigger"
+      provenance_status: "PROVEN_REM_STAIR"
+      closed_gap: "Continuous 200 Hz axial horizon carrier, single-sole spherical pillar, and breathing scapular arm balance pole."
+  body_state:
+    entity_id: "Hannah"
+    morphology: "1.680 m, 60.000 kg (W_tot = 588.6 N), barefoot EU-37/38 10-pad rig"
+    laterality_RL:
+      axial: [0.5, 0.5]
+      legs: [0.7, 0.3]
+      hands: [0.9, 0.1]
+2_intentional_chain:
+  why: "Validate REM-8 Offline Motor Gain and secure Hannah's first lived multi-step freestanding barefoot walk (__LEARNED) at 2.0 Hz base cortical attention ahead of BM-02d."
+  what: "4 chained Atom_BipedalStepAdvance cycles (L -> R -> L -> R, 65.87 cm Euclidean ego-walk) terminating cleanly upon Step 4's built-in P5_quiet_baby_stand_0nm_arms."
+  trust_handover_corridor:
+    law: "SWM-AI-TRUST-001 & SWM-AI-TRUST-001b"
+    resting_cortical_attention_hz: 2.0
+    conscious_spindle_override_nm: 0.0
+    overall_conscious_delta: 0.0
+    adaptation_verdict: "DIRECT_HIT_WHITELIST_BOOST"
+  how_phases:
+    - phase_id: "P1_step1_advance_L"
+      frames: [1, 585]
+      step_chord_m: 0.1634
+      lead_side: "L"
+    - phase_id: "P2_step2_advance_R"
+      frames: [586, 1135]
+      step_chord_m: 0.1708
+      lead_side: "R"
+    - phase_id: "P3_step3_advance_L"
+      frames: [1136, 1709]
+      step_chord_m: 0.1683
+      lead_side: "L"
+    - phase_id: "P4_step4_advance_R"
+      frames: [1710, 2258]
+      step_chord_m: 0.1701
+      lead_side: "R"
+3_active_sensor_gates:
+  visual_gate: "PASS (max_visor_head_tilt_deg = 2.351 deg <= 12.0 deg; blender_guard max_head_vestibular_delta = 1.51956 deg/f <= 2.30 deg/f)"
+  tactile_probe_gate: "PASS (peak_slip_ratio = 0.75640 < 0.95; 8 barefoot tripod flushes verified)"
+  perturbation_hold_gate: "PASS (final parallel stand force diff = 19.125 N <= 30.0 N, total sole load ~588.6 N, 0 Nm stowed arms)"
+  proprioceptive_strain_gate: "PASS (peak_strain_04 = 0.36500 < 0.95 Anschlag Lila; 5/5 custom task gates PASS)"
+4_force_and_physics:
+  gravity_relation: "Hybrid quer_zu_g + mit_g + gegen_g"
+  counter_inertia_anchor: "200 Hz Saegebock flexed-knee truss, single-sole spherical pillar, ball-pivot trailing heel peel, breathing scapular arm pole, and ego-heading-preserving P5 settle."
+5_expected_feeling:
+  active_qualia_ids:
+    - "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+    - "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+6_ist_and_delta:
+  audit_status: "sealed_learned_after_12_of_12_green_gates_and_split3_video_inspection"
+  forensics_gate_enforced: true
+  ist_mensch:
+    verdict: "DUNKELGRUEN_ORGANIC_DEVELOPMENTAL_HUMAN_GAIT"
+    summary: "Both the human researcher's full-master inspection and direct frame-by-frame AI inspection of the 3-space split3 proxy video (00:00.0..00:18.5, Pelvis-Dolly tracking over the parquet ruler) confirm an unmistakably organic, non-robotic human barefoot walk: soft contact-before-load sole flushes, gently breathing tightrope-pole arms that float outward during unipedal transfers and sink naturally to rest in double support, warm smooth muscle recruitment waves in 02_Space_Muscles with zero end-of-walk thigh flash, sage-green low-strain cuffs in 04_Space_Internal_Strain throughout, and a serene level gaze."
+  human_qs_timeline:
+    - "f0001..f0021: DUNKELGRUEN [Quiet parallel barefoot tare, symmetric sole pads, level sight ray]"
+    - "f0022..f0585: DUNKELGRUEN [Step 1 L-open + R-lighthouse-close (16.34 cm chord) with breathing arm outrigger and smooth stow into parallel stand]"
+    - "f0586..f1135: DUNKELGRUEN [Step 2 R-open + L-lighthouse-close (17.08 cm chord), Pelvis-Dolly glides smoothly forward over floor ruler]"
+    - "f1136..f1709: DUNKELGRUEN [Step 3 L-open + R-lighthouse-close (16.83 cm chord), level horizon (<= 1.52 deg/f), calm warm-amber muscle bellies]"
+    - "f1710..f2258: DUNKELGRUEN [Step 4 R-open + L-lighthouse-close (17.01 cm chord, 65.87 cm cumulative) settling smoothly into motionless parallel barefoot stand (19.09 N diff) with zero thigh co-contraction flash]"
+  ist_physik:
+    overall_verdict: "HELLGRUEN (12/12 MuJoCo + Task Gates PASS, Blender RSI-2 24-FPS Guard PASS)"
+    summary_metrics:
+      total_frames: 2258
+      duration_s: 94.083
+      min_pelvis_z_m: 0.8423
+      max_torso_plumb_span_mm: 33.841
+      peak_strain_04: 0.365
+      peak_slip_ratio: 0.7564
+      max_visor_head_tilt_deg: 2.351
+      max_lumbar_twist_deg: 0.735
+      max_joint_delta_deg_per_f: 4.28561
+      max_head_vestibular_delta_deg_per_f: 1.51956
+      euclidean_ego_walk_m: 0.65874
+      step_chords_m: [0.1634, 0.1708, 0.1683, 0.1701]
+      final_force_diff_n: 19.125
+    cortical_energy_balance_and_effortlessness:
+      base_attention_hz: 2.0
+      wake_mean_attention_hz: 8.148
+      vigilance_overhead_hz: 6.148
+      wake_attention_cycles: 773
+      cortical_cycles_per_meter: 1173.45
+      wake_slew_reduction_pct: 97.76
+      wake_muscle_sign_flips: 28
+      wake_peak_cocontraction_nm: 3.14
+      wake_peak_boundary_channel: "ankle_rom (1.2835 during unloaded 0 N airborne swing dorsiflexion; future W0 load-weighted ankle_rom refinement candidate)"
+      biomechanical_reserve_frac: 0.0972
+  ist_taktil:
+    peak_slip_ratio: 0.7564
+    tripod_contact_cortical_samples: 1059
+    forefoot_roll_cortical_samples: 32
+    final_parallel_dy_m: 0.0276
+    final_parallel_dx_m: 0.1878
+    final_force_diff_n: 19.09
+  ist_feeling:
+    verified_qualia:
+      - "FEEL_PLANTAR_FULL_SOLE_TRIPOD_FLUSH_001"
+      - "FEEL_PLANTAR_DIAGONAL_ROLL_TRANSFER_001"
+    somatic_milestone: "First lived multi-step freestanding barefoot walk (__LEARNED) achieved without external tethers, motion capture, or 10-24 Hz cortical micromanagement."
+  four_layer_cot_root_cause:
+    primary_layer: "none_all_layers_harmonized"
+    layer_1_kopfbild_denkfehler: "Resolved: removing the redundant external Atom_QuietBipedalReset eliminated the f2260 p0_baseline snap (co-contraction dropped from 12.63 Nm to 3.14 Nm, peak slip dropped from 0.9606 to 0.7564)."
+    layer_2_welt_geometriefehler: "None."
+    layer_3_physik_mapper_artefakt: "None (note for future W0: load-gating free-air 0 N swing ankle_rom in vigilance_boost will drop mean_attention_hz from ~8.15 Hz toward ~2.5 Hz)."
+    layer_4_darstellungs_artefakt: "None."
+  oo_utility_evaluation:
+    Atom_BipedalStepAdvance:
+      utility_delta: "++"
+      whitelist_boost: "multi_step_4step_chained_trapezoid_walk_self_terminating_in_p5_quiet_stand"
+    Servo_PlumbedSpineAndNeck:
+      utility_delta: "+"
+      whitelist_boost: "multi_step_barefoot_locomotion_head_vestibular_le_1p52deg_f"
+    Servo_UnipedalSphericalPillar:
+      utility_delta: "+"
+      whitelist_boost: "alternating_L_R_multi_step_pillar_handover"
+    Servo_BilateralArmBalanceOutrigger:
+      utility_delta: "+"
+      whitelist_boost: "cyclic_unipedal_to_bipedal_breathing_arm_pole_and_stow"
+  delta_by_block:
+    0_meta: "Confirmed 94.08 s (2258 frames) active duration for 4 cautious two-beat baby steps (~23.5 s per complete open+close cycle)."
+    1_epistemic_context: "Validated SWM-OFFLINE-MOTOR-GAIN-001 (Wake-10 -> REM-8 -> Wake-11 __LEARNED) and recorded REM-9 parallel hip_rz seam on Atom_QuietBipedalReset from v3."
+  schema_extension_needed: false

@@ -1,0 +1,25 @@
+# SWM-7a Outsourced Causal Memory v1.5 — Atom_UnipedalLiftAndHold (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 5
+class_id: "Atom_UnipedalLiftAndHold"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+inheritance_split:
+  Human: ">=25 mm ego-clearance protective knee gate followed by 0.30 s cosine melt to strictly 0.0 Nm passive lower-leg pendulum, paired with 1st-person ego-clearance hip servo and 8 N pelvic perturbation resilience."
+  Female: "Frontal swing-thigh overhang trim keeping lifted knee clear of stance leg without pelvic tilt."
+  Hannah: "Verified stationary 18-cm clearance hold across flat_shoe (BM-01, BM-01c) and barefoot EU-38 (smoke_barefoot_zeroshot_v2 & smoke_rem3_m2), cleanly bounded against >20%-delta active distal skills (Foot Circle, Tactile Brush)."
+why_this_cut_exists: "Provides the canonical quiet single-leg hold with a genuinely relaxed 0-Nm lower-leg pendulum as the pure reference against active open-chain and plantar-feeler atoms."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m1, m2, m4 (v1.4.0): 100% bit-exact 18 cm hold & 0.0 Nm swing-knee pendulum preserved."
+    - "small_step_for_ai_v7 (44f9161c), smoke_rem3_m1 (shoe), smoke_rem3_m2 (barefoot), smoke_rem3_m4 (arm outrigger): All PASS with 0.0 Nm swing knee in hold."
+  falsified_contrasts:
+    - "BM-01 v4: Releasing swing knee before 25 mm clearance grazed the floor mid-flexion."
+wakeup_interrupt_diagnostics:
+  - symptom: "bm01_swing_knee_strictly_0nm_in_holds == False or >20% conscious_delta"
+    root_cause: "Task requires active distal knee/foot trajectory -> route to Atom_UnipedalDistalFootCircle or Atom_UnipedalBarefootTactileBrush instead."
+silent_sensory_assumptions:
+  - "Swing sole enters strictly unloaded (0.0 N) with unobstructed anterior air volume."
+late_binding_llm_meta_questions:
+  - "Can Atom_UnipedalLiftAndHold parameterize knee-to-chest or heel-to-glute variations while keeping non-recruited distal joints compliant?"

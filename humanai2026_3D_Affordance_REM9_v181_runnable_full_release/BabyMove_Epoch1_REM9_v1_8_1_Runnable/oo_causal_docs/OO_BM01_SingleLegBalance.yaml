@@ -1,0 +1,32 @@
+# SWM-7a Outsourced Causal Memory v1.5 — OO_BM01_SingleLegBalance (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.6.0"
+rem_cycle_updated: 5
+class_id: "OO_BM01_SingleLegBalance"
+kind: "composite_curriculum_macro"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+composed_of:
+  - "Atom_QuietBipedalReset"
+  - "Atom_ShiftToSingleSupport"
+  - "Atom_UnipedalLiftAndHold"
+  - "Atom_BlindFootprintReturn"
+optional_economy_assists:
+  - "Servo_BilateralArmBalanceOutrigger"
+inheritance_split:
+  Human: "Complete alternating stationary unipedal balance topology (Right stance -> Center reset -> Left stance -> Final stand) preserving un-decayed pure_minimal capability alongside optional economy_arm_outrigger / auto_economy modes."
+  Female: "60 kg / 1.20 kg T6-preload plumbed balance envelope across EU-38 barefoot, socks, and flat_shoe wrappers."
+  Hannah: "Starts in 0 ms on preferred Right stance leg (70/30 dominance) with 0.90 s 10-pad P0 settle and 2.05 s (R) / 2.15 s (L) shift harmony; verified PASS across pure_minimal shoe (0.7433 slip), pure_minimal barefoot (0.7537 slip), and auto_economy arm outriggers (0.7196 slip)."
+why_this_cut_exists: "Preserves Hannah's pure stationary single-leg balance with 0.0% skill drift when hands carry objects while recruiting calm arm outriggers when upper limbs are free."
+empirical_contrast_anchor:
+  learned_refs:
+    - "smoke_rem4_full_m1, m2, m4 (v1.4.0): 13.18 mm (shoe everyday), 13.15 mm (barefoot), 18.38 mm (auto_economy) — 0.0% skill drift."
+    - "smoke_rem3_m1 (shoe everyday PASS), smoke_rem3_m2 (barefoot PASS), smoke_rem3_m4 (auto_economy PASS): All 0.0 conscious_delta."
+  falsified_contrasts:
+    - "Quarantined Waltz-Box (9x) & BM-01d Sidestep (3x) (SWM-REM-VALENCE-001): Explicitly out-of-scope for OO_BM01_SingleLegBalance, which governs stationary support polygons only (0.0 m base translation)."
+wakeup_interrupt_diagnostics:
+  - symptom: "RipcordAbortException (>20% conscious_delta) when using OO_BM01_SingleLegBalance as prio_1"
+    root_cause: "Task involves bilateral knee flexion (BM-02), spatial step translation, or distal leg manipulation -> switch to modular phase atoms or dedicated Baby-Atom."
+silent_sensory_assumptions:
+  - "Stationary support footprints on level ground without spatial step locomotion."
+late_binding_llm_meta_questions:
+  - "When a future single-step weight-transfer atom is learned, how will it compose with Atom_UnipedalBarefootTactileBrush and OO_BM01_SingleLegBalance to unlock BM-01d and the Waltz Box?"

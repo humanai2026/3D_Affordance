@@ -1,0 +1,232 @@
+# SWM-7 BabyMove Sealed Learned Episode (Schema v1.5 — Wake-11 / Takt W3)
+# [AB AUF DEN REM-STAPEL] -> REM_Stapel/bm02d_part1_2d_static_clutch_v2/
+"0_meta":
+  schema_version: "1.5"
+  action_id: "bm02d_part1_2d_static_clutch_v2"
+  predecessor_falsified_ids:
+    - "bm02d_part1_squat_plantar_clutch_v1"
+    - "bm02d_part1_squat_plantar_clutch_v2"
+    - "bm02d_part1_squat_plantar_clutch_v3"
+    - "bm02d_part1_2d_plantar_clutch_v1"
+    - "bm02d_part1_2d_plantar_clutch_v2"
+    - "bm02d_part1_2d_plantar_clutch_v3"
+    - "bm02d_part1_2d_static_clutch_v1"
+  predecessor_learned_ids:
+    - "bm02c_aligned_dipole_squat_v1"
+    - "bm01n_4step_barefoot_trapezoid_walk_v4"
+  curriculum_stage: "BM-02d_Part1_2D_Static_Plantar_Clutch_Bite_Point (20/20 Gates PASS + Blender RSI2 Guard PASS)"
+  status: "gelernt"
+  rem_stack_seal: "[AB AUF DEN REM-STAPEL]"
+  routine_overlap: 0.0
+  corner_shave: 0.0
+  single_world_handshake:
+    organism_stack: "human.py_v1.2.8__hannah.py_v1.2.2__barefoot_rig.py_v1.1.0"
+    runtime_socket: "wake_runtime.py_v1.2.0_bio_3clock"
+    subconscious_index_version: "swm-7-subconscious-index-v1.7.0"
+    subconscious_index_sha256: "6fc401aa704955b100558d7d59a88c2a7a44a28279a4879333282e6c01546d65"
+    world_spec_filename: "implicit_flat_parquet_bm00_world"
+    world_spec_sha8: "6faff956"
+    trajectory_sha8: "8dfd1127"
+    pose: "neutral_stand"
+    footwear_mode: "barefoot"
+    tier: "baby"
+    floor_friction_mu: 0.8
+    inter_hip_span_m: 0.19
+    forefoot_ball_island_width_m: 0.035
+    audit_trace_ref: "mujoco_report_bm02d_part1_2d_static_clutch_v2.yaml, bio_runtime_bm02d_part1_2d_static_clutch_v2.json, wake_telemetry_bm02d_part1_2d_static_clutch_v2.yaml, plantar_qualia_bm02d_part1_2d_static_clutch_v2.yaml & blender_guard_render_bm02d_part1_2d_static_clutch_v2.yaml"
+  lab_autonomy_law: "1st-person barefoot contact and 2D balance biomechanics on flat parquet (zero world-coordinate peeks, zero skyhooks, all rotational Kp <= 57.0 Nm/rad, conscious ff_nm = 0.0)."
+  time_budget_feasibility:
+    fps: 24
+    max_seconds: 27.5
+    settle_seconds: 0.85
+    executed_duration_s: 19.875
+    sim_duration_s: 20.045
+    total_frames: 477
+    vestibular_comfort_cap_deg_per_frame: 2.3
+    measured_peak_head_vestibular_deg_per_frame: 1.06177
+    measured_peak_joint_delta_deg_per_frame: 2.58908
+    blender_rsi2_guard_verdict: "PASS"
+  innate_organism_invariants:
+    controlled_force_servant_cascade:
+      stage_0_top_boss_controlled_force: "Aperiodic (overdamped, zeta ~ 0.76) 2D reversible CoM glide from counterbalanced bottom squat (~182 N/heel) onto the static forefoot-ball fulcrum (25.58 N mean heel kiss in P3, 9.36 N min mean, 5.02 N min single heel, 0.03 mm max clearance), 1.092 s static P3 hold (3.484 s total bite dwell), >=140 N bilateral heel re-grounding, and CoM-locked Z-ascent."
+      stage_1_active_contact_pads: "10-pad barefoot SoleSense: ball_medial_L/R + ball_lateral_L/R carry 91.31% of total body weight in P3 (100.0% of forefoot load, 0.0% toe clawing), while heel_L/R maintain continuous tactile parquet contact >= 5.02 N across the entire 20.045 s trajectory."
+      stage_2_local_foot_and_hand_servants: "Unclamped sagittal ankle_rx dorsiflexion spring (Kp=57.0, Kd=10.6), bounded load-weighted frontal ankle_ry CoP trim (max |ankle_ry| = 0.0043 rad << 0.065 rad cap), soft unclawed mtp_rx toes (Kp 14->11), and parked_passive empty hands (0 N)."
+      stage_3_proximal_nullspace_servants: "Orthogonal fusion of 3-joint body-schema sagittal Jacobian truss (+j_ank, +j_knee, +j_hip) with closed-chain frontal 4-bar shear (hip_ry, ankle_ry) and CoP-causal pitch-neutral differential leg-length bracing (-0.50*dk_lat, +1.00*dk_lat, -0.50*dk_lat), plus actual-knee-gated counterbalance arm stow in P5 and Servo_PlumbedSpineAndNeck axial carrier."
+    cmc1_rotary_saddle_and_thumb_gate_law:
+      thumb_participation_gate: "parked_passive"
+      rationale: "Freestanding bimanual counterbalance squat with empty hands (0 N)."
+    data_space_collections:
+      - "00_Stage_Cams_and_Rig"
+      - "01_Space_Volume"
+      - "02_Space_Muscles"
+      - "03_Space_Extero_Tactile"
+      - "04_Space_Internal_Strain"
+  open_extensions:
+    newly_verified_qualia_id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+    reversibility_courage_law: "SWM-REVERSIBILITY-COURAGE-001"
+    dual_embodied_perspectives:
+      shared_physical_invariant: "Coupled 2D (sagittal + frontal) static and dynamic reversibility on twin 3.5 cm forefoot ball islands out of a 37-deg flexed-knee squat: (1) unloading heels from ~182 N/side to ~25.6 N/side requires relieving static quadriceps preload (+0.71*w_leg*fwd/Kp) so knees stay softly flexed (~33 deg) while pairing sagittal 3-joint Jacobian feedback with CoP-causal frontal 4-bar + pitch-neutral differential knee-length bracing (effective K_lat > 2*K_grav); (2) gating P3 on static fulcrum arrival (u_g >= 0.92, |vy| <= 1.8 cm/s) under overdamped approach (zeta ~ 0.76) separates dynamic deceleration unloading from true static balance; (3) overcoming Z-mode gravity-spring neutrality (d(tau_grav)/dq_knee ~ Kp_knee) during ascent requires closed-loop knee-lift drive and actual-knee-gated counterbalance arm stow."
+      human_carbon_embodiment: "Lowering barefoot into a calm arms-forward chair squat, pausing until all sway disappears, then gliding the knees and hips slowly and visco-elastically over the wide metatarsal balls until both heels lighten to a warm ~25 N feather kiss without ever losing wood contact or clawing the toes. An inner A-frame brace across both hips and thighs holds lateral sway under 2 mm; after hovering effortlessly at that clutch bite point for a full breath, the heels press solidly back down and the thighs drive actively upward while the arms lower strictly in step with the straightening knees."
+      silicon_3clock_embodiment: "1000 Hz dual-antagonist Hill muscle pairs (94.84% slew-spike reduction, 0 muscle sign flips) driven by 200 Hz FOH pure-spring spindles (ff_nm = 0.0, all Kp <= 57.0 Nm/rad, kd_ank = 10.6, kd_knee = 8.6) across 22 leg/arm DOFs while Servo_PlumbedSpineAndNeck carries 6 axial DOFs (0.0% conscious delta). A 20..24 Hz cortical bridge runs a 4.40 s monotonic _glide_tau_s clock with fulcrum-tapered 76 Ns/m viscous braking, Static-Fulcrum Arrival Gate, 20 N P3 vernier, and CoM-locked P5 Z-ascent before releasing all spindles at 2.0 Hz Fensterblick to Atom_QuietBipedalReset."
+"1_epistemic_context":
+  sources_consulted:
+    llm_priors: "2D inverted-pendulum CoP causality, closed-chain 4-bar virtual work, pure-vertical 3-joint leg-length nullspace (-0.5*dk, +dk, -0.5*dk), and Z-mode gravity-spring neutrality."
+    conscious_episodes:
+      - "bm02d_part1_squat_plantar_clutch_v1..v3__FALSIFIED (1D sagittal triad isolating Achilles limit, NMP runaway, and frontal 4-bar drift)"
+      - "bm02d_part1_2d_plantar_clutch_v1..v3__FALSIFIED (2D triad solving 1.5..2.3 mm frontal lock, monotonic _glide_tau_s, and CoM-locked P5 Z-ascent at 19/20 PASS)"
+      - "bm02d_part1_2d_static_clutch_v1__FALSIFIED (Static-Fulcrum Arrival Gate centering P3 at 23.66 N, isolating 84 ms underdamped P2 approach dip)"
+    subconscious_oo_classes:
+      - "Servo_PlumbedSpineAndNeck (v1.7.0, sha8 6c5c51c3, PROVEN_REM_STAIR, 1.000 equality)"
+      - "Atom_BilateralBarefootSquat (v1.7.0, sha8 dcb8b44b, PROVEN_REM_STAIR, 1.000 equality)"
+      - "Atom_QuietBipedalReset (v1.7.0, sha8 a87cea1a, PROVEN_REM_STAIR, 1.000 equality)"
+    observed_video_inversion: null
+  oo_gap_bindings:
+    - subconscious_class: "Atom_BilateralBarefootSquat"
+      provenance_status: "PROVEN_REM_STAIR"
+      closed_gap: "P0 dipole counterbalance descent and bottom-hold stitch handoff at 2.0 Hz base attention."
+      trust_capture_basin: "neutral_stand -> bilateral_squat_bottom_hold_node (~182 N/heel, 6.51 mm CoM drift)."
+    - subconscious_class: "Servo_PlumbedSpineAndNeck"
+      provenance_status: "PROVEN_REM_STAIR"
+      closed_gap: "Continuous 200 Hz 6-DOF trunk plumb and auto_counterbalance_lean_gain=0.048 chair-lean carrier."
+      trust_capture_basin: "Active across P0..P6 with 0.0% conscious delta; max plumb 39.343 mm <= 45.0 mm."
+    - subconscious_class: "Atom_QuietBipedalReset"
+      provenance_status: "PROVEN_REM_STAIR"
+      closed_gap: "P6 2.0 Hz final symmetric bipedal stand settle and 0 Nm arm relaxation."
+      trust_capture_basin: "Entered cleanly from P5 upright capture basin."
+    - subconscious_class: "CANDIDATE_REM9_2D_PLANTAR_CLUTCH_AND_ASCENT"
+      provenance_status: "NEWLY_LEARNED_WAKE11_ANCHOR"
+      closed_gap: "Overdamped 2D anterior forefoot-ball clutch glide, static [8..38] N heel-kiss hold, heel re-grounding, and CoM-locked closed-loop Z-ascent."
+      trust_capture_basin: "Verified across P1..P5 at 20/20 gates PASS, ready for REM-9 consolidation into 200 Hz subconscious."
+  body_state:
+    entity_id: "Hannah"
+    laterality_RL:
+      axial: [0.5, 0.5]
+      legs: [0.7, 0.3]
+      hands: [0.9, 0.1]
+    pre_fatigue: 0.0
+    measured_peak_strain_04: 0.6276
+"2_intentional_chain":
+  why: "Master 3D/2D reversibility on the barefoot Plantar Clutch Bite Point (SWM-REVERSIBILITY-COURAGE-001) without fear stiffening (all Kp <= 57.0 Nm/rad), creating the physical foundation for BM-02d Part 2 (1 cm bilateral heel-off) and BM-03b dynamic single-ball pass-over courage."
+  what: "Complete freestanding barefoot squat -> 2D plantar clutch bite hold (25.58 N mean heel kiss, 91.31% ball share, 0.03 mm max clearance, 1.9 mm max lateral drift) -> heel re-grounding (>=140 N) -> CoM-locked Z-ascent -> quiet upright stand."
+  how_phases:
+    - "P0_subconscious_dipole_squat (2.0 Hz base, Atom_BilateralBarefootSquat return_to_stand=False)"
+    - "P1_pre_glide_2d_stillness (24.0 Hz, pure-spring latch ff_nm=0.0 & >=0.25 s 2D stillness)"
+    - "P2_anterior_2d_ball_glide (24.0 Hz, 4.40 s overdamped monotonic _glide_tau_s + Static-Fulcrum Arrival Gate)"
+    - "P3_plantar_clutch_bite_hold (24.0 Hz, 1.092 s static 2D bite-point dwell at 25.58 N mean heel kiss)"
+    - "P4_posterior_heel_reground (22.0 Hz, 2.20 s min_jerk posterior CoM return until heels >= 140 N)"
+    - "P5_controlled_squat_ascent_and_arm_stow (20.0 Hz, 3.60 s CoM-locked closed-loop knee extension + u_k_act arm stow)"
+    - "P6_final_quiet_bipedal_reset (2.0 Hz, Atom_QuietBipedalReset is_final_stand=True, 0 Nm arms)"
+"3_active_sensor_gates":
+  all_20_gates_green_pass:
+    gate_no_fall_pelvis_above_080m: true
+    gate_zero_anschlag_lila_strain_lt_095: true
+    gate_friction_cone_slip_lt_095: true
+    gate_lumbar_facet_twist_le_8deg: true
+    gate_visor_horizon_tilt_le_12deg: true
+    gate_9_torso_plumb_le_45mm: true
+    gate_nyquist_joint_le_10deg_per_f: true
+    p0_squat_handoff_clean: true
+    p1_pre_glide_2d_stillness_250ms: true
+    anterior_glide_in_corridor: true
+    bilateral_heel_kiss_8_to_38n: true
+    zero_heel_liftoff_0mm: true
+    forefoot_ball_share_ge_82pct: true
+    passive_toes_unclawed: true
+    bite_point_dwell_0p80_to_1p40s: true
+    frontal_com_centered_le_25mm: true
+    frontal_ankle_ry_safe_le_0p18rad: true
+    p4_heels_regrounded_ge_140n: true
+    p6_final_upright_quiet_stand: true
+    achilles_and_body_strain_lt_0p95: true
+  blender_rsi2_24fps_guard:
+    overall_guard_verdict: "PASS"
+    max_joint_delta_deg_per_frame: 2.58908
+    max_head_vestibular_delta_deg_per_frame: 1.06177
+"4_force_and_physics":
+  gravity_relation: "gegen_g_vertical_squat_truss_coupled_with_quer_zu_g_2d_inverted_pendulum_on_twin_ball_pivots"
+  rotational_kp_cap_nm_per_rad: 57.0
+  conscious_ff_nm: 0.0
+  measured_force_envelope:
+    p0_bottom_hold_mean_heel_n: 182.01
+    min_dy_glide_cm: -5.78
+    min_bilateral_heel_mean_n: 9.36
+    min_single_heel_kiss_n: 5.02
+    p3_mean_heel_n: 25.58
+    p3_mean_forefoot_ball_share: 0.9131
+    metatarsal_ball_share_of_forefoot: 1.0
+    p3_mean_passive_toe_share: 0.0
+    max_foot_clearance_m: 3e-05
+    max_abs_cx_cm: 0.19
+    max_abs_ankle_ry_rad: 0.0043
+    peak_slip_ratio: 0.4477
+    peak_strain_04: 0.6276
+"5_expected_feeling":
+  exteroceptive_skin:
+    qualia_id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+    qualia_experienced: true
+    tactile_signature: "Continuous 10-pad barefoot contact (0.03 mm max clearance, >=5.02 N on each heel at all times) where heel load melts smoothly from 182 N down to a steady 25.58 N P3 feather kiss (9.36 N min mean) while 91.31% of body weight (100.0% of forefoot load) rests cleanly on medial + lateral metatarsal balls with 0.0% toe clawing."
+  proprioceptive_body:
+    muscle_effort_02: "Smooth amber quadriceps, calf-spring, and anterior-deltoid dipole recruitment with 0 muscle sign flips and 94.84% Hill slew reduction."
+    tissue_strain_04: "Calm sage-green to mild-amber joint cuffs peaking at 0.6276 (34% biomechanical reserve below 0.95 Anschlag Lila)."
+"6_ist_and_delta":
+  audit_status: "SEALED_LEARNED_20_OF_20_PASS_AND_TIER2_VIDEO_VERIFIED"
+  forensik_vor_versiegelung_gate: "PASSED (mujoco_report, bio_runtime, wake_telemetry, plantar_qualia, blender_guard, and 19.9s 3-view ai_proxy video inspected)"
+  ist_mensch:
+    verdict: "DUNKELGRUEN_MENSCHLICH_ABGENOMMEN"
+    summary: "Verified across all 3 synchronous Blender views (01_Volume, 02_Muscles, 03_Tactile+04_Strain): Hannah lowers smoothly with forward counterbalance arms, glides unhurriedly onto her forefoot balls as heel pads dim from yellow-green to soft cyan without flickering off while metatarsal balls glow warm amber, holds dead-still 2D equilibrium with softly bent knees and level cyan sightline, re-grounds both heels brightly, rises upright with arms stowing strictly in sync with extending knees (zero sit-back, zero twitch), and finishes in a calm 0 Nm-arm stand."
+    human_qs_timeline:
+      - "f001..f137 (0.0..5.75 s): DUNKELGRUEN [Quiet tare & counterbalanced chair-squat descent/hold, 6.51 mm CoM drift]"
+      - "f138..f290 (5.80..12.1 s): DUNKELGRUEN [250 ms 2D stillness & overdamped 4.4 s anterior ball glide; heels never drop below 5.02 N]"
+      - "f291..f317 (12.1..13.2 s): DUNKELGRUEN [1.092 s static P3 Plantar Clutch Bite-Point Hold at 25.58 N heel kiss, 91.31% ball share, 0.0% toe clawing]"
+      - "f318..f453 (13.3..18.9 s): DUNKELGRUEN [Smooth P4 heel re-grounding >= 140 N & P5 CoM-locked Z-ascent with u_k_act-coupled arm stow, max 2.59 deg/f]"
+      - "f454..f477 (18.9..19.9 s): DUNKELGRUEN [2.0 Hz Atom_QuietBipedalReset upright stand with relaxed 0 Nm arms and sage-green strain cuffs]"
+  ist_physik:
+    overall_verdict: "HELLGRUEN_20_OF_20_PASS"
+    min_pelvis_z_m: 0.8374
+    max_torso_plumb_span_mm: 39.343
+    min_dy_glide_cm: -5.78
+    p3_mean_heel_n: 25.58
+    min_heel_mean_n: 9.36
+    min_single_heel_n: 5.02
+    p3_bite_dwell_s: 1.092
+    total_bite_dwell_s: 3.484
+    max_abs_cx_cm: 0.19
+    max_abs_ankle_ry_rad: 0.0043
+    peak_strain_04: 0.6276
+    peak_slip_ratio: 0.4477
+    cortical_energy_and_effortlessness:
+      wake_mean_attention_hz: 16.663
+      wake_attention_cycles: 334
+      wake_peak_vigilance: 0.4729
+      wake_peak_boundary_stress: 0.7628
+      wake_slew_reduction_pct: 94.84
+      wake_muscle_sign_flips: 0
+      biomechanical_reserve_frac: 0.3394
+      rem9_consolidation_target_hz: [2.0, 5.5]
+  ist_taktil:
+    qualia_id: "FEEL_PLANTAR_CLUTCH_BITE_POINT_001"
+    qualia_experienced: true
+    p3_mean_forefoot_ball_share: 0.9131
+    metatarsal_ball_share_of_forefoot: 1.0
+    p3_mean_passive_toe_share: 0.0
+    max_foot_clearance_m: 3e-05
+  four_layer_cot_root_cause:
+    primary_layer: "none_all_gates_green"
+    layer_1_kopfbild_denkfehler: "Resolved: coupled 2D Jacobian/4-bar stabilization + Static-Fulcrum Arrival Gate + overdamped P2 approach + CoM-locked P5 Z-ascent."
+    layer_2_welt_geometriefehler: "None."
+    layer_3_physik_mapper_artefakt: "None."
+    layer_4_darstellungs_artefakt: "None."
+  oo_utility_evaluation:
+    Atom_BilateralBarefootSquat:
+      utility_delta: "++"
+      context: "DIRECT_HIT_WHITELIST_BOOST (1.000 equality, clean bottom-hold stitch handoff)."
+    Servo_PlumbedSpineAndNeck:
+      utility_delta: "++"
+      context: "DIRECT_HIT_WHITELIST_BOOST (1.000 equality, <= 39.34 mm plumb throughout)."
+    Atom_QuietBipedalReset:
+      utility_delta: "++"
+      context: "DIRECT_HIT_WHITELIST_BOOST (1.000 equality, clean 2.0 Hz final stand)."
+  delta_by_block:
+    "0_meta": "Promote FEEL_PLANTAR_CLUTCH_BITE_POINT_001 (Quasi-Static 2D Forefoot-Ball Clutch Bite Point) as candidate Barefoot Qualia #7 in REM-9."
+    "2_intentional_chain": "Distill 3 laws into REM-9 subconscious squat/heel-off extension: (1) CoP-causal frontal 4-bar + pitch-neutral (-0.5*dk, +dk, -0.5*dk) differential knee bracing holds lateral cx <= 2 mm on twin 3.5 cm ball islands; (2) Static-Fulcrum Arrival Gate (u_g >= 0.92, |vy| <= 1.8 cm/s) + overdamped spinal kd (10.6/8.6) prevents mid-glide dynamic contact loss; (3) Closed-loop knee-lift + actual-knee-gated (u_k_act) arm stow overcomes Z-mode pure-spring gravity neutrality during ascent."
+  schema_extension_needed: false

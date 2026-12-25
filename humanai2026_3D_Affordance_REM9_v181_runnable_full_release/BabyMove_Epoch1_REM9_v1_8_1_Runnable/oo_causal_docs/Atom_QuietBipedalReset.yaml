@@ -1,0 +1,50 @@
+# SWM-7a Outsourced Causal Memory v1.5.1 — Atom_QuietBipedalReset (0 Bytes Runtime Load)
+schema_version: "swm-7-causal-doc-v1.7.1"
+rem_cycle_updated: 9
+class_id: "Atom_QuietBipedalReset"
+kind: "sequential_phase_atom"
+motion_maturity: "invariante_multi_move"
+morphology_maturity: "kandidat_1_body"
+provenance_status: "PROVEN_REM_STAIR"
+trust_capture_basin:
+  front_sole_load_n: [88.0, 240.0]
+  rear_heel_min_n: 25.0
+  max_front_clearance_m: 0.0022
+  preceding_pillar_x_goal_cap_m: 0.053
+  release_attention_hz: 2.0
+inheritance_split:
+  Human: "Bilateral standing reflex, exponential controller-integrator bleed to 0.0, passive 0-Nm arm relaxation check, tactile self-weighing (W_tot = soles.total_n), immutable anatomical parallel `ctx['p0_baseline']` vs live 2D stance `ctx['stance_2d_tare']` separation (`re_tare_from_current=True`), AND REM-6 live geometry dispatch (`abs(dy_lr) > 0.06`): routes post-step staggered footprints from `neutral_stand` directly to the 200 Hz `compute_2d_diagonal_bipedal_suspension_cmd` sprung-mass suspension controller (all Kp <= 57 Nm/rad, soft knees >= 0.135 rad, lateral-driven diagonal projection, closed-chain differential knee force allocator `dk_alloc`, bilateral +12.4 Nm plantarflexion tripod seating, and ZOH-safe `max_force_diff_n - 5.0 N` completion band held >= 80 ms)."
+  Female: "Plumbed sagittal equilibrium over midfoot (cy ~ -0.042 m) and level 2-link cosine-law hip height across barefoot, socks, and flat_shoe wrappers."
+  Hannah: "Personal P0 neutral signature (dx_lr0 ~ 0.188 m) with >= 0.88..0.95 s calm 10-pad parallel tare and verified post-step 2D diagonal 50/50 settle (`313.57 N / 274.95 N`, `38.62 N` diff, `17.89 mm` plumb, `0` muscle flips in REM-6 Test D2)."
+dual_embodied_perspectives:
+  human_carbon_embodiment: "During Part 1 of a forward step (0% -> 50/50 weight acceptance), both heels stay flat on the floor while knees remain softly bent ('sprung mass' shock absorber, never locked at 0 deg); MTP heel-off belongs strictly to Part 2 (>50% forward transfer)."
+  silicon_3clock_embodiment: "Detects staggered foot geometry proprioceptively (`abs(dy_lr) > 0.06`) independent of static `_pose_mode`, runs 200 Hz closed-chain differential knee suspension (`dk_alloc`) + local-tripod sagittal ankle split (`t_sag_s = w_s_ctrl * W_tot * (y_ank_ctrl - ycop)`), and allows the 2.0 Hz cortex to release all conscious spindles upon entering the >= 88 N capture basin."
+  shared_physical_invariant: "Whole-body lateral CoM acceleration `M*h*cx_ddot = W*(cx - X_CoP)` in a 2-foot diagonal stance is governed >80% by vertical normal-force allocation `(F_L - F_R)/W * x_L` rather than narrow +/-2.2 cm single-sole ankle-edge roll."
+why_this_cut_exists: "True zero-momentum, zero-windup equilibrium bottleneck allowing drift-free concatenation of parallel, unipedal, and post-step 2D diagonal skills without ankle-edge roll or straight-knee rebound."
+empirical_contrast_anchor:
+  learned_refs:
+    - "bm01n_stepdown_early_subconscious_handover_v1 (fe555bf9): 13/13 PASS on bio_3clock, 131.39 N handover -> 301.64 N / 286.65 N (14.98 N diff), 20.39 mm plumb, 0.39 mm clearance."
+    - "smoke_rem6_diag_d2_post_step_retare_seam (REM-6 D2, 13/13 suite PASS): Post-step from `neutral_stand` (+16.43 cm) -> 91.27 N handover -> 313.57 N / 274.95 N (38.62 N diff), 17.89 mm plumb, 0.1355 rad min knee, 0 flips."
+    - "bm01e_barefoot_out_in_tactile_brush_v3 (7503a55e): 3.007 N final L/R force difference in parallel barefoot stand."
+  falsified_contrasts:
+    - "Wake-6 bm01p..bm01r (v1.5.0 bug): Static `_pose_mode == 'neutral_stand'` triggered 340 Nm/rad 0.025-rad knee snap and -0.402 rad ankle_ry edge-roll crash on post-step diagonal geometry -> cured in v1.5.1."
+    - "REM-6 D2 v6: Per-foot `W*(-cy_L)` sagittal formula commanded -10.3 Nm dorsiflexion on front foot (peeling toes >2.5 mm) because global CoM sits 2.9 cm behind front ankle -> cured via `w_s_ctrl * W*(y_ank_ctrl - ycop)`."
+    - "BM-01d v1 (cdda8a24): Entering cold from >92% single-leg load (<88 N partner sole) exceeds capture basin -> bridge to >=88 N first."
+wakeup_interrupt_diagnostics:
+  - symptom: "Front forefoot peels >2.5 mm or saddle-tips forward-right during diagonal settle"
+    root_cause: "Sagittal CoM progressed ahead of lateral CoM off the diagonal support line, or front ankle used global `cy - ank_L_y` instead of local tripod arch lever."
+  - symptom: "Final force diff lands at 45.1..46.0 N just above 45 N gate"
+    root_cause: "200 Hz ZOH force-diff threshold lacked margin below 1000 Hz post-step gate -> fixed in v1.5.1 via `fd_lim = max_force_diff_n - 5.0 N` + `80 ms` dwell."
+silent_sensory_assumptions:
+  - "Both soles planted on level ground (parallel >35 N/pad; post-step diagonal >=88 N front capture basin with rear heel >=25 N)."
+late_binding_llm_meta_questions:
+  - "Can Atom_QuietBipedalReset serve as both the Wake-7 full-lunge terminal anchor and the top-of-squat tare for BM-02?"
+
+rem7_heading_update:
+  verified_in_rem7_step1: "Ankle-relaxed 1st-person FootYaw-preserving parallel re-tare (relax_ankle=True when not is_diag) keeps chained multi-step pelvis yaw within 1.5 deg without twisting bent diagonal knees."
+
+rem8_squat_and_walk_whitelist_update:
+  verified_in_rem8_v170: "Confirmed 0.12 N (M14a pure_minimal) and 0.80 N (M14b arm_counterbalance) post-squat P4 final symmetry alongside heading-preserving post-walk parallel re-tare (re_tare_from_current=True)."
+
+rem9_sprung_parallel_retare_update:
+  verified_in_rem9_v171: "Cures bm01n_v3 f2260 post-walk parallel straight-knee snap (-44.3 Nm jump -> 0.00 Nm bumpless crossfade): when re_tare_from_current=True enters parallel stance (not is_diag, not capture_p0_baseline) with sprung knees (>0.105 rad) or closed-chain yaw (|hip_rz|>0.06 rad), holds sprung bilateral knee height (Kp=56<=58 Nm/rad) with dk_lr force equalizer and 0.22 s muscle crossfade."
